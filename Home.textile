@@ -1,1 +1,3 @@
 Welcome to the active_admin wiki!
+
+Content coming soon.
