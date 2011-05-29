@@ -16,7 +16,7 @@ h2. Index
 
 Loading [[http://localhost:3000/admin/admin_users/]] will show a pretty noisy default index page. So our first step will be to clean it up:
 
-bc. #app/admin/admin_user.rb
+bc. #app/admin/admin_users.rb
 ActiveAdmin.register AdminUser do
   index do
     column :email
@@ -33,7 +33,7 @@ h2. Form
 
 Now comes the time to create your first real administrator. The "New Admin User" button also leads to a page with too many fields. Let's simplify it as well:
 
-bc. #app/admin/admin_user.rb
+bc. #app/admin/admin_users.rb
 ActiveAdmin.register AdminUser do
   #...
   form do |f|
@@ -48,7 +48,7 @@ The current form doesn't let you create a valid admin user instance because it d
 
 This approach requires that your admin model is @devise ... :recoverable@ (this is the case by default). We'll make the password for new admin users optional for when creating a new user and we'll send the password recovery email to let the new user set his own password:
 
-bc. #/app/models/admin_user.rb
+bc. #/app/models/admin_users.rb
   after_create { |admin| admin.send_reset_password_instructions }
   def password_required?
     new_record? ? false : super
