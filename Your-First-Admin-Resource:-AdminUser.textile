@@ -48,7 +48,7 @@ The current form doesn't let you create a valid admin user instance because it d
 
 This approach requires that your admin model is @devise ... :recoverable@ (this is the case by default). We'll make the password for new admin users optional for when creating a new user and we'll send the password recovery email to let the new user set his own password:
 
-bc. #/app/models/admin_users.rb
+bc. #/app/models/admin_user.rb
   after_create { |admin| admin.send_reset_password_instructions }
   def password_required?
     new_record? ? false : super
