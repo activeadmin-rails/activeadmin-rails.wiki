@@ -4,3 +4,4 @@ Welcome to the Active Admin wiki.
 
 * [[Your First Admin Resource: AdminUser]]
 * [[How to add instance variable for the Dashboard]]
+* [[Add custom actions and buttons]]
