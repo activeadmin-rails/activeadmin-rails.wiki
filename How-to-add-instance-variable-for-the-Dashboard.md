@@ -4,7 +4,7 @@ Active Admin **does not support** this functionality. The instance variables are
  section "Stats" do
    @accounts_count = Account.count
    div do
-     render 'stats', locals => { :accounts_count => @accounts_count }
+     render 'stats', { :accounts_count => @accounts_count }
    end
  end
 ```
