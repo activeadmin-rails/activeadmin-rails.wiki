@@ -21,7 +21,7 @@ Looking at this code am tempted to believe you can add another namespace like fo
     # To set no namespace by default, use:
     #   config.default_namespace = false
     config.default_namespace = :admin
-    config.namespace = :account
+    config.namespace = :user
 
 Is this True?
     
