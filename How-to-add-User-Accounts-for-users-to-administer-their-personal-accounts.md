@@ -1,0 +1,2 @@
+### In many apps, you will want customers to create and manage their own accounts. How do you go about it?
+I am investigating how to do this, but in case someone out there knows better, please edit and share your knowledge. I am just new to Ruby and Rials.
