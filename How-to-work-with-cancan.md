@@ -19,7 +19,7 @@ class Ability
 end  
 ```
 
-2. application_controller.rb
+2. app/helpers/application_controller.rb
    
 ```ruby
     def current_ability
@@ -27,7 +27,7 @@ end
     end
 ```
 
-3.admin/admin_user.rb
+3.app/admin/admin_user.rb
 
 ```ruby
 # encoding: UTF-8
