@@ -1,0 +1,39 @@
+Active_admin can works well with cancan 1.6.6.
+
+1.app/models/ability.rb
+
+```ruby
+class Ability
+  include CanCan::Ability
+
+  def initialize(user)
+    user ||= AdminUser.new       
+    case user.role      
+      when "admin"
+        can :manage, :all
+      when "editor"
+        can :manage,Post   
+        cannot [:destroy,:edit], Post   
+      end
+  end 
+end  
+```
+
+2. application_controller.rb
+   
+```ruby
+    def current_ability
+      @current_ability ||= Ability.new(current_admin_user)
+    end
+```
+
+3.admin/admin_user.rb
+
+```ruby
+# encoding: UTF-8
+ActiveAdmin.register AdminUser do    
+  menu :if => proc{can? :manage,AdminUser}     
+  controller.authorize_resource 
+end 
+```
+
