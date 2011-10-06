@@ -1,4 +1,4 @@
-Active_admin can works well with cancan 1.6.6.
+Active_admin can works well with cancan 1.6.7. (1.6.6 was removed)
 
 1.app/models/ability.rb
 
@@ -22,6 +22,10 @@ end
 2. app/helpers/application_controller.rb
    
 ```ruby
+    rescue_from CanCan::AccessDenied do |exception|
+      redirect_to admin_dashboard_path, :alert => exception.message
+    end
+
     def current_ability
       @current_ability ||= Ability.new(current_admin_user)
     end
