@@ -1,4 +1,4 @@
-Active_admin can works well with cancan 1.6.7. (1.6.6 was removed)
+Active_admin works well with CanCan 1.6.7. (1.6.6 was removed)
 
 1.app/models/ability.rb
 
