@@ -6,3 +6,4 @@ Welcome to the Active Admin wiki.
 * [[How to add instance variable for the Dashboard]]
 * [[Add custom actions and buttons]]
 * [[Auditing via paper_trail (change history)]]
+* [[How to work with cancan]]
