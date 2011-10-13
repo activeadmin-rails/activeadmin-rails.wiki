@@ -12,7 +12,7 @@ class Ability
       when "admin"
         can :manage, :all
       when "editor"
-        can :manage,Post   
+        can :manage, Post   
         cannot [:destroy,:edit], Post   
       end
   end 
@@ -36,7 +36,7 @@ end
 ```ruby
 # encoding: UTF-8
 ActiveAdmin.register AdminUser do    
-  menu :if => proc{can? :manage,AdminUser}     
+  menu :if => proc{ can?(:manage, AdminUser) }     
   controller.authorize_resource 
 end 
 ```
