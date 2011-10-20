@@ -1,5 +1,8 @@
 paper_trail is a gem used for auditing and versioning of your models. We can easily use it with active_admin to show a list of recently modified items in the admin screen.
 
+Example:
+![](http://i.imgur.com/q6LGP.png)
+
 ## Integration instructions
 
 1. Install PaperTrail as a gem via your `Gemfile`:
