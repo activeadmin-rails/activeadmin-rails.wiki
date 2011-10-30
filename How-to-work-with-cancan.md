@@ -19,7 +19,7 @@ class Ability
 end  
 ```
 
-2. app/helpers/application_controller.rb
+2. app/controllers/application_controller.rb
    
 ```ruby
     rescue_from CanCan::AccessDenied do |exception|
