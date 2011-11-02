@@ -83,4 +83,48 @@ column "Item" do |v| link_to v.item, v.item.admin_permalink end
 
 ### Versioning models
 
-**TODO**
+in `app/admin/posts.rb`:
+
+```ruby
+controller do
+  def show
+      @post = Post.find(params[:id])
+      @versions = @post.versions 
+      @post = @post.versions[params[:version].to_i].reify if params[:version]
+    end
+  end
+  sidebar :versionate, :partial => "layouts/version", :only => :show
+```
+then create the partial in `app/views/layouts/_version.html.erb` with this:
+
+```ruby
+<h3>Current Version: <%= @versions.length %></h3>
+
+<b>Created At:</b>
+<%= @versions.last.created_at%>
+<br>
+<b>Admin</b>: <%= @versions.last.whodunnit %>
+<br>
+
+<br>
+
+
+<% if @versions.length.to_i > 1 %>
+  <% if params[:version].to_i > 1 || !params[:version] %>
+    <%= link_to "Previous version", {:version => (params[:version] || @versions.length).to_i - 1}%>
+    <br>
+  <% end %>
+  <% if params[:version] %>
+    <h3>This is <%= "#{params[:version]}"%> version</h3>
+
+    <b>Modify at:</b>
+    <%= @versions[(params[:version].to_i - 1)].created_at %>
+    <br>
+    <b>Admin</b>:
+    <%= @versions[(params[:version].to_i - 1)].whodunnit %>
+    <br>
+
+    <%= link_to "Go to current version"%>
+  <% end %>
+<% end %>
+```
