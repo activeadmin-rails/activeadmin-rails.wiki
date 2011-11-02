@@ -105,10 +105,6 @@ then create the partial in `app/views/layouts/_version.html.erb` with this:
 <br>
 <b>Admin</b>: <%= @versions.last.whodunnit %>
 <br>
-
-<br>
-
-
 <% if @versions.length.to_i > 1 %>
   <% if params[:version].to_i > 1 || !params[:version] %>
     <%= link_to "Previous version", {:version => (params[:version] || @versions.length).to_i - 1}%>
