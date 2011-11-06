@@ -147,5 +147,5 @@ panel "Historia" do
   table_for assigns[:versions]
 end
 ```
-
+Visit `/admin/post/:id/history` to see history for a particular post.
 
