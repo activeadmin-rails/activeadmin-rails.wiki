@@ -124,3 +124,28 @@ then create the partial in `app/views/layouts/_version.html.erb` with this:
   <% end %>
 <% end %>
 ```
+
+###Adding a history page.
+you can add it including a member action. like this
+in 
+```admin/posts.rb```
+add
+```ruby
+...
+  member_action :history do
+    @post = Post.find(params[:id])
+    @versions = @post.versions
+    render "layouts/history"
+  end
+...
+```
+Then create the file
+```app/views/layouts/history.html.arb```
+with
+```
+panel "Historia" do
+  table_for assigns[:versions]
+end
+```
+
+
