@@ -91,8 +91,9 @@ controller do
       @post = Post.find(params[:id])
       @versions = @post.versions 
       @post = @post.versions[params[:version].to_i].reify if params[:version]
-    end
+      show! #it seems to need this
   end
+end
   sidebar :versionate, :partial => "layouts/version", :only => :show
 ```
 then create the partial in `app/views/layouts/_version.html.erb` with this:
