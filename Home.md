@@ -7,3 +7,4 @@ Welcome to the Active Admin wiki.
 * [[Add custom actions and buttons]]
 * [[Auditing via paper_trail (change history)]]
 * [[How to work with cancan]]
+* [[Creating dynamic scopes]]
