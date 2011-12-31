@@ -8,7 +8,7 @@ ActiveAdmin.register Post do
 end
 ```
 
-## Enable the destroy action without update
+## Enable the destroy action without update action
 ```ruby
 ActiveAdmin.register Post do
   # Disable the new action and edit actions, but now you can delete records
