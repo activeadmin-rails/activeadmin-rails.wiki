@@ -8,3 +8,4 @@ Welcome to the Active Admin wiki.
 * [[Auditing via paper_trail (change history)]]
 * [[How to work with cancan]]
 * [[Creating dynamic scopes]]
+* [[Enable-and-disable-CRUD-actions]]
