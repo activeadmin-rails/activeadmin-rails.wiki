@@ -1,9 +1,9 @@
-You just need to set I18n.locale in a before_filter.
+You just need to set I18n.locale in a `before_filter`.
 
-Add the following line to @config/initializers/active_admin.rb@:
+Add the following line to `config/initializers/active_admin.rb`:
 
-bc. #config/initializers/active_admin.rb
 ```ruby
+#config/initializers/active_admin.rb
 config.before_filter :set_admin_locale
 ```
 
