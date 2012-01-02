@@ -9,3 +9,4 @@ Welcome to the Active Admin wiki.
 * [[How to work with cancan]]
 * [[Creating dynamic scopes]]
 * [[Enable and disable CRUD actions]]
+* [[Specifiying locale]]
