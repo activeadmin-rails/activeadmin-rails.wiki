@@ -20,7 +20,7 @@ ActiveAdmin.register Post do
     redirect_to(:back)
   end
   
-  # Buttons
+  # Buttons on the top right bar, next to the "New #{model_name}" button.
   # show this button only at :published_items action
   action_item :only => :published_items do
     link_to "button label", action_path(resource)
