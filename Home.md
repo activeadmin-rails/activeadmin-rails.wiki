@@ -10,3 +10,4 @@ Welcome to the Active Admin wiki.
 * [[Creating dynamic scopes]]
 * [[Enable and disable CRUD actions]]
 * [[Specifiying locale]]
+* [[How to modify pagination size]]
