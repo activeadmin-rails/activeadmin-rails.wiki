@@ -11,3 +11,4 @@ Welcome to the Active Admin wiki.
 * [[Enable and disable CRUD actions]]
 * [[Specifiying locale]]
 * [[How to modify pagination size]]
+* [[Custom index action]]
