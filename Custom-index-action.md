@@ -1,4 +1,4 @@
-To create a custom index action for a resource, follow this pattern:
+To create a custom index action for a resource, follow this pattern - however, note that this will disable any filters:
 
 ```
 controller do
