@@ -1,11 +1,9 @@
-To create a custom index action for a resource, follow this pattern - however, note that this will disable any filters:
+To scope the collection returned in the index action, follow this pattern:
 
 ```
 controller do
-  def index
-    index! do |format|
-      format.html { @users = User.where(:phone => 00000000).page(params[:page]).per(10) }
-    end
+  def scoped_collection
+    end_of_association_chain.scoped_by_something
   end
 end
 ```
