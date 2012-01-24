@@ -52,7 +52,7 @@ section "Recently updated content" do
     column "Item" do |v| v.item end
     column "Type" do |v| v.item_type.underscore.humanize end
     column "Modified at" do |v| v.created_at.to_s :long end
-    column "Admin" do |v| link_to AdminUser.find(v.whodunnit), admin_admin_path(v.whodunnit) end
+    column "Admin" do |v| link_to AdminUser.find(v.whodunnit).email, admin_admin_user_path(AdminUser.find(v.whodunnit)) end
   end
 end
 ```
