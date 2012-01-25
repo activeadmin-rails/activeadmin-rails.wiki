@@ -12,3 +12,4 @@ Welcome to the Active Admin wiki.
 * [[Specifiying locale]]
 * [[How to modify pagination size]]
 * [[Scoped index resource]]
+* [[Conditionally showing / hiding form fields]]
