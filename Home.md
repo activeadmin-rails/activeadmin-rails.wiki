@@ -14,5 +14,5 @@ Welcome to the Active Admin wiki.
 
 ### CanCan
 * [[How to work with cancan]]
-* [[Conditionally showing and hiding form fields|CanCan and forms]]
+* [[CanCan and forms|Conditionally showing and hiding form fields]]
 * [[CanCan and action items (buttons)]]
