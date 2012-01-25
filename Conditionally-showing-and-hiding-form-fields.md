@@ -16,7 +16,7 @@ _(users.rb)_
 ActiveAdmin.setup do |config|
   form :partial => "user_form"
 ```
-_(_user_form.html.haml)_
+And _(_user_form.html.haml)_
 ```
 = semantic_form_for [:admin, @user] do |f|
   = f.inputs "General" do
