@@ -12,7 +12,7 @@ Welcome to the Active Admin wiki.
 * [[Scoped index resource]]
 * [[Conditionally showing and hiding form fields]]
 
-### CanCan
+### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
 * [[How to work with cancan]]
 * [[CanCan and forms|Conditionally showing and hiding form fields]]
 * [[CanCan and action items (buttons)]]
