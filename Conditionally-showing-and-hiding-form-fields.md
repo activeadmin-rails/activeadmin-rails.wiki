@@ -2,13 +2,21 @@ As described in https://github.com/gregbell/active_admin/issues/609,
 in order to show / hide form fields (e.g. based on CanCan rules), you need to extract the form into a partial. However, this is very easy and clean:
 
 Thus:
+_(users.rb)_
 ```
-form do |f|
-  f.inputs "General"
-    f.input :name
-  f.buttons
+ActiveAdmin.setup do |config|
+  form do |f|
+    f.inputs "General"
+      f.input :name
+    f.buttons
 ```
 Becomes (in HAML):
+_(users.rb)_
+```
+ActiveAdmin.setup do |config|
+  form :partial => "user_form"
+```
+_(_user_form.html.haml)_
 ```
 = semantic_form_for [:admin, @user] do |f|
   = f.inputs "General" do
