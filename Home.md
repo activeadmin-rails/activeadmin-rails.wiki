@@ -17,6 +17,7 @@ Welcome to the Active Admin wiki.
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
 * [[CKEditor integration]]
+* [[DatePicker in form partial]]
 
 ### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
 * [[How to work with cancan]]
