@@ -16,6 +16,7 @@ Welcome to the Active Admin wiki.
 * [[Conditionally showing and hiding form fields]]
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
+* [[CKEditor integration]]
 
 ### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
 * [[How to work with cancan]]
