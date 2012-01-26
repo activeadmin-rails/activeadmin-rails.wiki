@@ -1,0 +1,20 @@
+To use [CKEDitor](http://ckeditor.com/) in Active Admin, you need to do two things:
+
+1. Add [Ckeditor](https://github.com/galetahub/ckeditor) to your Gemfile
+```
+gem 'ckeditor'
+```
+2. Add the ckeditor stylesheet to active admin (in _config/initializers/active_admin.rb_)
+```
+config.register_javascript 'ckeditor/ckeditor.js'
+```
+3. Change your form to a partial
+```
+ActiveAdmin.register User do
+  form :partial => "user_form"
+```
+4. Add the ckeditor class to your input field in the partial (in __user_form.html.haml_)
+```
+= f.input :description, :input_html => {:class => :ckeditor}
+```
+Presto! You're done :-)
