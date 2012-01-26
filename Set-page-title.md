@@ -3,10 +3,11 @@ If you'd like to override the page titles, follow this pattern (from [#184](http
 ```
 
 ActiveAdmin.register Post do
+    # DO THIS
   show :title => :my_title_method do
     # ...
   end
-  # OR
+  # OR THIS
   show :title => proc{ post.title } do
      # ...
   end
