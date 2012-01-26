@@ -1,4 +1,4 @@
-To use [CKEDitor](http://ckeditor.com/) in Active Admin, you need to do two things:
+To use [CKEDitor](http://ckeditor.com/) in Active Admin, you need to do four things:
 
 1. Add [Ckeditor](https://github.com/galetahub/ckeditor) to your Gemfile
 ```
