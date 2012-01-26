@@ -13,8 +13,9 @@ config.register_javascript 'ckeditor/ckeditor.js'
 ActiveAdmin.register User do
   form :partial => "user_form"
 ```
-4. Add the ckeditor class to your input field in the partial (in __user_form.html.haml_)
+4. Add the ckeditor class to your input field in the partial (in __user_form.html.haml_) ([HAML](http://haml-lang.com/) style code)
 ```
-= f.input :description, :input_html => {:class => :ckeditor}
+= semantic_form_for [:admin, @user] do |f|
+  = f.input :description, :input_html => {:class => :ckeditor}
 ```
 Presto! You're done :-)
