@@ -15,4 +15,5 @@ Welcome to the Active Admin wiki.
 ### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
 * [[How to work with cancan]]
 * [[CanCan and forms|Conditionally showing and hiding form fields]]
-* [[CanCan and action items (buttons)]]
+* [[Cancan and single resource action items (buttons)]]
+* [[Cancan and collection resource action items (buttons)]]
