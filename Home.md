@@ -11,9 +11,11 @@ Welcome to the Active Admin wiki.
 * [[How to modify pagination size]]
 * [[Scoped index resource]]
 * [[Set page title]]
+
 ### Forms
 * [[Conditionally showing and hiding form fields]]
 * [[Showing an uploaded image in the form]]
+
 ### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
 * [[How to work with cancan]]
 * [[CanCan and forms|Conditionally showing and hiding form fields]]
