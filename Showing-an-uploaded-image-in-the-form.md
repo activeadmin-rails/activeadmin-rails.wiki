@@ -16,4 +16,4 @@ f.inputs "Attachment", :multipart => true do
   f.input :cover_page_cache, :as => :hidden 
 end
 ```
-Remember the _cache input field to get previews in non-saved records with e.g. CarrierWave. See Ryans [[Railscast on CarrierWave]](http://railscasts.com/episodes/253-carrierwave-file-uploads) for more information
+Remember the _cache input field to get previews in non-saved records with e.g. CarrierWave. See Ryans [Railscast on CarrierWave](http://railscasts.com/episodes/253-carrierwave-file-uploads) for more information
