@@ -11,6 +11,7 @@ Welcome to the Active Admin wiki.
 * [[How to modify pagination size]]
 * [[Scoped index resource]]
 * [[Conditionally showing and hiding form fields]]
+* [[Set page title]]
 
 ### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
 * [[How to work with cancan]]
