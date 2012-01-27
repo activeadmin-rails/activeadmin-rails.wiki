@@ -1,4 +1,4 @@
-If, for some reason or another, you had to use a form partial, and oyu want to add a datepicker, you have to go about it a little differently, as :as => :datepicker won't work. Instead, do this ([HAML](http://haml-lang.com/) style):
+If, for some reason or another, you had to use a form partial, and you want to add a datepicker, you have to go about it a little differently, as :as => :datepicker won't work. Instead, do this ([HAML](http://haml-lang.com/) style):
 
 ```
 
