@@ -11,6 +11,7 @@ Welcome to the Active Admin wiki.
 * [[How to modify pagination size]]
 * [[Scoped index resource]]
 * [[Set page title]]
+* [[Add a menu entry for a collection action]]
 
 ### Forms
 * [[Conditionally showing and hiding form fields]]
