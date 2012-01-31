@@ -40,4 +40,4 @@ ActiveAdmin.register AdminUser do
   controller.authorize_resource 
 end 
 ```
-**NOTE: It is _very_ important that you do not use the normal cancan load_and_authorize_controller, as this will cause ActiveAdmin to fail**
+**NOTE: It is _very_ important that you do not use the normal cancan load_and_authorize_resource, as this will cause ActiveAdmin to fail**
