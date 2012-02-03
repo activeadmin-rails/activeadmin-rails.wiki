@@ -12,7 +12,7 @@ Welcome to the Active Admin wiki.
 * [[Scoped index resource]]
 * [[Set page title]]
 * [[Add a menu entry for a collection action]]
-* [[Define a resource in an engine]]
+* [[Define a resource inside an engine]]
 
 ### Forms
 * [[Conditionally showing and hiding form fields]]
