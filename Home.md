@@ -13,6 +13,7 @@ Welcome to the Active Admin wiki.
 * [[Set page title]]
 * [[Add a menu entry for a collection action]]
 * [[Define a resource inside an engine]]
+* [[Use Spork]]
 
 ### Forms
 * [[Conditionally showing and hiding form fields]]
