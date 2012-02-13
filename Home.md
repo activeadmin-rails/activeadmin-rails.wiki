@@ -14,6 +14,7 @@ Welcome to the Active Admin wiki.
 * [[Add a menu entry for a collection action]]
 * [[Define a resource inside an engine]]
 * [[Use Spork]]
+* [[How to disable sidebar]]
 
 ### Forms
 * [[Conditionally showing and hiding form fields]]
