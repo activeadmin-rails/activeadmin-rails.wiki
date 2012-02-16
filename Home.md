@@ -28,3 +28,6 @@ Welcome to the Active Admin wiki.
 * [[CanCan and forms|Conditionally showing and hiding form fields]]
 * [[Cancan and existing resource action items (buttons)]]
 * [[Cancan and collection resource action items (buttons)]]
+
+### Integrating with other gems
+* [[How-to-work-with-AASM]]
