@@ -31,7 +31,7 @@ end
     end
 ```
 
-3.app/admin/admin_user.rb
+3.app/admin/admin_users.rb
 
 ```ruby
 # encoding: UTF-8
