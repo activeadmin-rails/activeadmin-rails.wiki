@@ -30,4 +30,4 @@ Welcome to the Active Admin wiki.
 * [[Cancan and collection resource action items (buttons)]]
 
 ### Integrating with other gems
-* [[How-to-work-with-AASM]]
+* [[How to work with AASM]]
