@@ -3,6 +3,7 @@ This is a list of the epics that may or may not be added to Active Admin.
 ## Currently Working On
 
 * Multi ORM Support
+* Extract arbre into a separate gem
 
 ## Priorities
 
