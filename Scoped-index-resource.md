@@ -7,3 +7,5 @@ controller do
   end
 end
 ```
+
+for a CanCan example see [[Enforce CanCan constraints]]
