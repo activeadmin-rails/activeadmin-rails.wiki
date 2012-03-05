@@ -1,4 +1,4 @@
-To extend existing controller method functionality this pattern can be used:
+To extend existing controller method functionality this pattern can be used: first alias the original method and then override the method, do some stuff and call the original method.
 
 ```
  controller do
