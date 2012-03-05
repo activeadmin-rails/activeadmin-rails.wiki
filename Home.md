@@ -15,7 +15,7 @@ Welcome to the Active Admin wiki.
 * [[Define a resource inside an engine]]
 * [[Use Spork]]
 * [[How to disable sidebar]]
-
+* [[Hide Default Actions or Sidebars]]
 ### Forms
 * [[Conditionally showing and hiding form fields]]
 * [[Showing an uploaded image in the form]]
