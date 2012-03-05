@@ -16,6 +16,7 @@ Welcome to the Active Admin wiki.
 * [[Use Spork]]
 * [[How to disable sidebar]]
 * [[Hide Default Actions or Sidebars]]
+* [[Extend default controller methods]]
 
 ### Forms
 * [[Conditionally showing and hiding form fields]]
