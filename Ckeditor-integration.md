@@ -4,6 +4,10 @@ To use [CKEDitor](http://ckeditor.com/) in Active Admin, you need to do four thi
 ```
 gem 'ckeditor'
 ```
+for rails 3.2 use this
+```
+gem "ckeditor", "3.7.0.rc3"
+```
 2. Add the ckeditor stylesheet to active admin (in _config/initializers/active_admin.rb_)
 ```
 config.register_javascript 'ckeditor/ckeditor.js'
