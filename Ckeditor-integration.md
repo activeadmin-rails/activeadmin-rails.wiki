@@ -21,12 +21,12 @@ ActiveAdmin.register User do
 ```
 = semantic_form_for [:admin, @user] do |f|
   = f.input :description, :input_html => {:class => :ckeditor}
+  = f.submit
 ```
 a) If you don't want to use haml-syntax, you could also do this (in admin/users/_user_form.html.erb)
 ```
-<%= semantic_form_for [:admin, @page] do |f| %>
-  <%= f.input :title %>
-  <%= f.input :body, :input_html => {:class => :ckeditor} %>
+<%= semantic_form_for [:admin, @user] do |f| %>
+  <%= f.input :description, :input_html => {:class => :ckeditor} %>
   <%= f.submit %>
 <% end %>
 ```
