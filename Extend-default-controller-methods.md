@@ -1,6 +1,6 @@
 To extend existing controller method functionality this pattern can be used: first alias the original method and then override the method, do some stuff and call the original method.
 
-```
+```ruby
  controller do
     def scoped_collection
       end_of_association_chain.accessible_by(current_ability)
