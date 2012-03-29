@@ -41,3 +41,11 @@ ActiveAdmin.register AdminUser do
 end 
 ```
 **NOTE: It is _very_ important that you do not use the normal cancan load_and_authorize_resource, as this will cause ActiveAdmin to fail**
+
+If you intend to use CanCan on every resource, you can use this (at the end of your initializer) instead of specifying it on every registration:
+
+```ruby
+ActiveAdmin::ResourceController.class_eval do
+  authorize_resource
+end
+```
