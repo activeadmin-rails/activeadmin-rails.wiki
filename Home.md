@@ -34,7 +34,7 @@ Welcome to the Active Admin wiki.
 * [[Enforce CanCan constraints]]
 
 ### Compatibility with [[will_paginate|https://github.com/mislav/will_paginate]]
-* [[How to work with will-paginate]]
+* [[How to work with will_paginate]]
 
 ### Integrating with other gems
 * [[How to work with AASM]]
