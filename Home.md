@@ -17,6 +17,7 @@ Welcome to the Active Admin wiki.
 * [[How to disable sidebar]]
 * [[Hide Default Actions or Sidebars]]
 * [[Extend default controller methods]]
+* [[Disable export (csv, xml, json) links]]
 
 ### Forms
 * [[Conditionally showing and hiding form fields]]
