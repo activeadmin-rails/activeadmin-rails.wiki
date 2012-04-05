@@ -31,3 +31,18 @@ a) If you don't want to use haml-syntax, you could also do this (in admin/users/
 <% end %>
 ```
 Presto! You're done :-)
+
+Or you can do in your ActiveAdmin model
+
+ActiveAdmin.register Product do
+
+    form do |f|
+      f.inputs "Details", :multipart => true do
+        f.input :title
+
+      f.inputs "Content" do
+        f.input :description, :input_html => { :class => "ckeditor" }
+      end
+      f.buttons
+    end
+end
