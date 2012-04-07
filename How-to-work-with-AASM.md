@@ -37,7 +37,9 @@ end
 
 # Here is an alternate way, using controller actions
 assuming you have aasm events defined,
+
 admin/your_models.rb
+
 ```ruby
 ActiveAdmin.register YourModel  do
   YourModel.aasm_events.each do |aasm_event|
@@ -48,10 +50,11 @@ ActiveAdmin.register YourModel  do
       redirect_to admin_collection_object_path(@your_model)
     end
   end
-
 ```
+
 views/admin/your_model/_show.haml
-````haml
+
+```haml
 = your_model.aasm_current_state
 - your_model.aasm_events_for_current_state.each do |event|
   =  link_to event.capitalize, send(event.to_s + "_admin_your_model_path")
