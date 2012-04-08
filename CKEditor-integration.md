@@ -1,6 +1,6 @@
-To use [CKEDitor](http://ckeditor.com/) in Active Admin, you need to do four things:
+To use [CKEditor](http://ckeditor.com/) in Active Admin, you need to do four things:
 
-1. Add [Ckeditor](https://github.com/galetahub/ckeditor) to your Gemfile
+1. Add [CKEditor](https://github.com/galetahub/ckeditor) to your Gemfile
 ```
 gem 'ckeditor'
 ```
@@ -8,7 +8,7 @@ for rails 3.2 use this
 ```
 gem "ckeditor", "3.7.0.rc3"
 ```
-2. Add the ckeditor stylesheet to active admin (in _config/initializers/active_admin.rb_)
+2. Add the CKEditor stylesheet to active admin (in _config/initializers/active_admin.rb_)
 ```
 config.register_javascript 'ckeditor/ckeditor.js'
 ```
@@ -17,7 +17,7 @@ config.register_javascript 'ckeditor/ckeditor.js'
 ActiveAdmin.register User do
   form :partial => "user_form"
 ```
-4. Add the ckeditor class to your input field in the partial (in admin/users/__user_form.html.haml_) ([HAML](http://haml-lang.com/) style code)
+4. Add the ```ckeditor``` class to your input field in the partial (in admin/users/__user_form.html.haml_) ([HAML](http://haml-lang.com/) style code)
 ```
 = semantic_form_for [:admin, @user] do |f|
   = f.input :description, :input_html => {:class => :ckeditor}
