@@ -13,3 +13,15 @@ ActiveAdmin.register Post do
   end
 end
 ```
+
+## Custom actions
+
+If you would like to set the title on a custom action, for example a `collection_action`, you can do this:
+
+``` ruby
+ActiveAdmin.register Post do
+  collection_action :import do
+    @page_title = "Import Posts"
+  end
+end
+```
