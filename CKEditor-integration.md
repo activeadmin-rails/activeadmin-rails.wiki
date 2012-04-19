@@ -43,7 +43,7 @@ ActiveAdmin.register Product do
     form do |f|
       f.inputs "Details", :multipart => true do
         f.input :title
-
+      end
       f.inputs "Content" do
         f.input :description, :input_html => { :class => "ckeditor" }
       end
