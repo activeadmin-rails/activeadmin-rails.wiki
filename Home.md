@@ -20,6 +20,7 @@ Welcome to the Active Admin wiki.
 * [[Disable export (csv, xml, json) links]]
 
 ### Forms
+* [[Submit and Cancel buttons in your form partial]]
 * [[Conditionally showing and hiding form fields]]
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
