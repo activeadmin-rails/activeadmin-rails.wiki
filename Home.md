@@ -41,3 +41,8 @@ Welcome to the Active Admin wiki.
 ### Integrating with other gems
 * [[How to work with AASM]]
 * [[How to work with sunspot-solr]]
+
+### Plugins
+* [[activeadmin-mongoid|https://github.com/elia/activeadmin-mongoid]]
+* [[activeadmin-mongomapper|https://github.com/doabit/activeadmin-mongomapper]]
+* [[activeadmin-cancan|https://github.com/11factory/activeadmin-cancan]]
