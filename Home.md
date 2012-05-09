@@ -26,6 +26,7 @@ Welcome to the Active Admin wiki.
 * [[Nested model form image upload]]
 * [[CKEditor integration]]
 * [[DatePicker in form partial]]
+* [[Combine datetime picker with active_admin]]
 
 ### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
 * [[How to work with cancan]]
