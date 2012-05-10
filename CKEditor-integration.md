@@ -39,7 +39,6 @@ Presto! You're done :-)
 Or you can do in your ActiveAdmin model
 
 ActiveAdmin.register Product do
-
     form do |f|
       f.inputs "Details", :multipart => true do
         f.input :title
