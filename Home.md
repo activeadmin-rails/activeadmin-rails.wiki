@@ -18,6 +18,7 @@ Welcome to the Active Admin wiki.
 * [[Hide Default Actions or Sidebars]]
 * [[Extend default controller methods]]
 * [[Disable export (csv, xml, json) links]]
+* [[How do I prevent extra full table queries on my index pages?]]
 
 ### Forms
 * [[Submit and Cancel buttons in your form partial]]
