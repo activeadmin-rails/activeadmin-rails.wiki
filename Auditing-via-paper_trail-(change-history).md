@@ -98,7 +98,7 @@ end
 ```
 then create the partial in `app/views/layouts/_version.html.erb` with this:
 
-```ruby
+```erb
 <h3>Current Version: <%= @versions.length %></h3>
 
 <b>Created At:</b>
