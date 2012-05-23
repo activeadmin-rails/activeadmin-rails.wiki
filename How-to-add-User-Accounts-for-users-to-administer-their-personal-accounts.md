@@ -8,7 +8,7 @@ ActiveAdmin.register User, as: 'Account' do
 
   controller do
     def redirect_to_edit
-      redirect_to edit_admin_account_path current_user
+      redirect_to edit_admin_account_path current_admin_user
     end
 
     alias_method :index, :redirect_to_edit
@@ -37,7 +37,7 @@ describe Admin::AccountsController do
   let(:user) { mock_model(User) }
 
   before do
-    controller.should_receive(:current_user).and_return user
+    controller.should_receive(:current_admin_user).and_return user
     controller.should_receive(:authenticate_user!).and_return true
   end
 
