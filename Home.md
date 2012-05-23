@@ -22,12 +22,9 @@ Welcome to the Active Admin wiki.
 
 ### Forms
 * [[Form Partial Tricks]]
-* [[Submit and Cancel buttons in your form partial]]
-* [[Conditionally showing and hiding form fields]]
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
 * [[CKEditor integration]]
-* [[DatePicker in form partial]]
 * [[Combine datetime picker with active_admin]]
 
 ### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
