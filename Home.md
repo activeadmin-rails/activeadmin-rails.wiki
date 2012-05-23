@@ -21,6 +21,7 @@ Welcome to the Active Admin wiki.
 * [[How do I prevent extra full table queries on my index pages?]]
 
 ### Forms
+* [[Form Partial Tricks]]
 * [[Submit and Cancel buttons in your form partial]]
 * [[Conditionally showing and hiding form fields]]
 * [[Showing an uploaded image in the form]]
