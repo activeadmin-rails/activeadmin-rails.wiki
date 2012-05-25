@@ -10,11 +10,16 @@ end
 ```
 
 ``` ruby
-# lib/my_engine/engine.rb
 module MyEngine
-  class Engine < Rails::Engine
+  class Engine < ::Rails::Engine
+    isolate_namespace MyEngine
     config.after_initialize do
-      require 'my_engine/admin/articles'
+    end
+
+    initializer :my_engine do
+      ActiveAdmin.setup do |active_admin_config|
+        active_admin_config.load_paths += Dir[File.dirname(__FILE__) + '/my_engine/admin']
+      end
     end
   end
 end
