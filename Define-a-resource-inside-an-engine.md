@@ -13,8 +13,6 @@ end
 module MyEngine
   class Engine < ::Rails::Engine
     isolate_namespace MyEngine
-    config.after_initialize do
-    end
 
     initializer :my_engine do
       ActiveAdmin.setup do |active_admin_config|
