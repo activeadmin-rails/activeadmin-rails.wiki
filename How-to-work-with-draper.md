@@ -1,3 +1,7 @@
+# Coming Soon
+
+This feature is not yet available in Active Admin, it is still under process in [#1117](https://github.com/gregbell/active_admin/pull/1117), and still needs testing (hint, hint).
+
 # Example Usage with Draper
 
 Add [draper](http://github.com/jcasimir/draper) to the `Gemfile`.
