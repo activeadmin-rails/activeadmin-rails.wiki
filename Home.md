@@ -19,6 +19,7 @@ Welcome to the Active Admin wiki.
 * [[Extend default controller methods]]
 * [[Disable export (csv, xml, json) links]]
 * [[How do I prevent extra full table queries on my index pages?]]
+* [[Implement a custom decorator]]
 
 ### Forms
 * [[Form Partial Tricks]]
@@ -41,6 +42,7 @@ Welcome to the Active Admin wiki.
 ### Integrating with other gems
 * [[How to work with AASM]]
 * [[How to work with sunspot-solr]]
+* [[How to work with Draper]]
 
 ### Plugins
 * [[activeadmin-mongoid|https://github.com/elia/activeadmin-mongoid]]
