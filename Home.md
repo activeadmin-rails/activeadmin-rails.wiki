@@ -20,6 +20,7 @@ Welcome to the Active Admin wiki.
 * [[Disable export (csv, xml, json) links]]
 * [[How do I prevent extra full table queries on my index pages?]]
 * [[Implement a custom decorator]]
+* [[Heroku Cedar deployment with the Asset Pipeline]]
 
 ### Forms
 * [[Form Partial Tricks]]
@@ -43,6 +44,12 @@ Welcome to the Active Admin wiki.
 * [[How to work with AASM]]
 * [[How to work with sunspot-solr]]
 * [[How to work with Draper]]
+
+### Dependencies
+* [[InheritedResources|https://github.com/josevalim/inherited_resources]]
+* [[Formtastic|https://github.com/justinfrench/formtastic]]
+* [[Devise|https://github.com/plataformatec/devise]]
+* [[Kaminari|https://github.com/amatsuda/kaminari]]
 
 ### Plugins
 * [[activeadmin-mongoid|https://github.com/elia/activeadmin-mongoid]]
