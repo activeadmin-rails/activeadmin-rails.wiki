@@ -1,24 +1,29 @@
 Welcome to the Active Admin wiki.
 
 ## Guides
+
+### Resources
 * [[Your First Admin Resource: AdminUser]]
-* [[How to add instance variable for the Dashboard]]
 * [[Add custom actions and buttons]]
-* [[Auditing via paper_trail (change history)]]
-* [[Creating dynamic scopes]]
 * [[Enable and disable CRUD actions]]
-* [[Specifiying locale]]
-* [[How to modify pagination size]]
+* [[Creating dynamic scopes]]
 * [[Scoped index resource]]
+* [[How to modify pagination size]]
 * [[Set page title]]
 * [[Add a menu entry for a collection action]]
-* [[Define a resource inside an engine]]
-* [[Use Spork]]
 * [[How to disable sidebar]]
 * [[Hide Default Actions or Sidebars]]
 * [[Extend default controller methods]]
 * [[Disable export (csv, xml, json) links]]
 * [[How do I prevent extra full table queries on my index pages?]]
+
+### Dashboard
+* [[How to add instance variable for the Dashboard]]
+
+* [[Auditing via paper_trail (change history)]]
+* [[Specifiying locale]]
+* [[Define a resource inside an engine]]
+* [[Use Spork]]
 * [[Implement a custom decorator]]
 * [[Heroku Cedar deployment with the Asset Pipeline]]
 
@@ -40,18 +45,20 @@ Welcome to the Active Admin wiki.
 ### Compatibility with [[will_paginate|https://github.com/mislav/will_paginate]]
 * [[How to work with will_paginate]]
 
-### Integrating with other gems
+### Third-party
+
+#### Integrating with other gems
 * [[How to work with AASM]]
 * [[How to work with sunspot-solr]]
 * [[How to work with Draper]]
 
-### Dependencies
+#### Dependencies
 * [[InheritedResources|https://github.com/josevalim/inherited_resources]]
 * [[Formtastic|https://github.com/justinfrench/formtastic]]
 * [[Devise|https://github.com/plataformatec/devise]]
 * [[Kaminari|https://github.com/amatsuda/kaminari]]
 
-### Plugins
+#### Plugins
 * [[activeadmin-mongoid|https://github.com/elia/activeadmin-mongoid]]
 * [[activeadmin-mongomapper|https://github.com/doabit/activeadmin-mongomapper]]
 * [[activeadmin-cancan|https://github.com/11factory/activeadmin-cancan]]
