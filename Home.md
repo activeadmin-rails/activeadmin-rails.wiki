@@ -2,19 +2,25 @@ Welcome to the Active Admin wiki.
 
 ## Resources
 * [[Your First Admin Resource: AdminUser]]
-* [[Add custom actions and buttons]]
-* [[Enable and disable CRUD actions]]
+* [[How to add User Accounts for users to administer their personal accounts]]
 * [[Creating dynamic scopes]]
 * [[Scoped index resource]]
 * [[How to modify pagination size]]
 * [[Set page title]]
-* [[Add a menu entry for a collection action]]
 * [[How to disable sidebar]]
-* [[Hide Default Actions or Sidebars]]
-* [[Extend default controller methods]]
 * [[Disable export (csv, xml, json) links]]
 * [[How do I prevent extra full table queries on my index pages?]]
 * [[Define a resource inside an engine]]
+
+### Actions
+* [[Add custom actions and buttons]]
+* [[Enable and disable CRUD actions]]
+* [[Hide Default Actions or Sidebars]]
+* [[Extend default controller methods]]
+
+### Menus
+* [[Add a menu entry for a collection action]]
+* [[How to disable a resource page menu item]]
 
 ## Dashboard
 * [[How to add instance variable for the Dashboard]]
@@ -30,6 +36,7 @@ Welcome to the Active Admin wiki.
 * [[Specifiying locale]]
 * [[Implement a custom decorator]]
 * [[Heroku Cedar deployment with the Asset Pipeline]]
+* [[Site title options]]
 
 ## Third-party
 
@@ -60,3 +67,8 @@ Welcome to the Active Admin wiki.
 * [[Formtastic|https://github.com/justinfrench/formtastic]]
 * [[Devise|https://github.com/plataformatec/devise]]
 * [[Kaminari|https://github.com/amatsuda/kaminari]]
+
+## Internals
+
+* [[Feature Roadmap]]
+* [[Feature: Multi ORM Planning]]
