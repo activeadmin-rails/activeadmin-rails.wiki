@@ -5,6 +5,8 @@ The [default dashboard](https://github.com/gregbell/active_admin/blob/master/lib
     #
     # section "Membership Summary", :if => :memberships_enabled?
 
+but where do you define `:memberships_enabled?`?
+
 You can't get access to the dashboard controller by doing:
 
     ActiveAdmin::Dashboards.build do
