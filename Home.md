@@ -68,7 +68,8 @@ Welcome to the Active Admin wiki.
 * [[Devise|https://github.com/plataformatec/devise]]
 * [[Kaminari|https://github.com/amatsuda/kaminari]]
 
-## Internals
+## Active Admin development
 
 * [[Feature Roadmap]]
 * [[Feature: Multi ORM Planning]]
+* [[FAQ]]
