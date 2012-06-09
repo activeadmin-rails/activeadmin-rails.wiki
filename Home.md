@@ -24,6 +24,7 @@ Welcome to the Active Admin wiki.
 
 ## Dashboard
 * [[How to add instance variable for the Dashboard]]
+* [[How to add instance methods for the Dashboard]]
 
 ## Forms
 * [[Form Partial Tricks]]
