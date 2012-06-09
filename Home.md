@@ -1,8 +1,6 @@
 Welcome to the Active Admin wiki.
 
-## Guides
-
-### Resources
+## Resources
 * [[Your First Admin Resource: AdminUser]]
 * [[Add custom actions and buttons]]
 * [[Enable and disable CRUD actions]]
@@ -16,25 +14,24 @@ Welcome to the Active Admin wiki.
 * [[Extend default controller methods]]
 * [[Disable export (csv, xml, json) links]]
 * [[How do I prevent extra full table queries on my index pages?]]
+* [[Define a resource inside an engine]]
 
-### Dashboard
+## Dashboard
 * [[How to add instance variable for the Dashboard]]
 
-* [[Auditing via paper_trail (change history)]]
-* [[Specifiying locale]]
-* [[Define a resource inside an engine]]
-* [[Use Spork]]
-* [[Implement a custom decorator]]
-* [[Heroku Cedar deployment with the Asset Pipeline]]
-
-### Forms
+## Forms
 * [[Form Partial Tricks]]
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
 * [[CKEditor integration]]
 * [[Combine datetime picker with active_admin]]
 
-### Third-party
+## Other
+* [[Specifiying locale]]
+* [[Implement a custom decorator]]
+* [[Heroku Cedar deployment with the Asset Pipeline]]
+
+## Third-party
 
 ### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
 * [[How to work with cancan]]
@@ -44,19 +41,21 @@ Welcome to the Active Admin wiki.
 * [[Conditional Columns in the index page (CanCan)]]
 * [[Enforce CanCan constraints]]
 
-#### Integrating with other gems
+### Integrating with other gems
+* [[Auditing via paper_trail (change history)]]
+* [[Use Spork]]
 * [[How to work with will_paginate]]
 * [[How to work with AASM]]
 * [[How to work with sunspot-solr]]
 * [[How to work with Draper]]
 
-#### Plugins
+### Plugins
 * [[activeadmin-mongoid|https://github.com/elia/activeadmin-mongoid]]
 * [[activeadmin-mongomapper|https://github.com/doabit/activeadmin-mongomapper]]
 * [[activeadmin-cancan|https://github.com/11factory/activeadmin-cancan]]
 * [[active_admin_associations|https://github.com/vigetlabs/active_admin_associations]]
 
-#### Dependencies
+### Dependencies
 * [[InheritedResources|https://github.com/josevalim/inherited_resources]]
 * [[Formtastic|https://github.com/justinfrench/formtastic]]
 * [[Devise|https://github.com/plataformatec/devise]]
