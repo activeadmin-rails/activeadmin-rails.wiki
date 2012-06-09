@@ -4,7 +4,6 @@ The [default dashboard](https://github.com/gregbell/active_admin/blob/master/lib
     # Provide a method name or Proc object to conditionally render a section at run time.
     #
     # section "Membership Summary", :if => :memberships_enabled?
-    # section "Membership Summary", :if => Proc.new { current_admin_user.account.memberships.any? }
 
 You can't get access to the dashboard controller by doing:
 
