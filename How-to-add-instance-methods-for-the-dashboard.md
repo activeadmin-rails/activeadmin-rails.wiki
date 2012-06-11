@@ -9,30 +9,36 @@ but where do you define `:memberships_enabled?`?
 
 You can't get access to the dashboard controller by doing:
 
-    ActiveAdmin::Dashboards.build do
-      controller do
-        def memberships_enabled?
-          true
-        end
-      end
+``` ruby
+ActiveAdmin::Dashboards.build do
+  controller do
+    def memberships_enabled?
+      true
     end
+  end
+end
+```
 
 because [Dashboard](https://github.com/gregbell/active_admin/blob/master/lib/active_admin/views/pages/dashboard.rb) doesn't inherit from [DSL](https://github.com/gregbell/active_admin/blob/master/lib/active_admin/dsl.rb) like pages and resources do.
 
 This doesn't work either:
 
-    ActiveAdmin::Dashboards.build do
-      def memberships_enabled?
-        true
-      end
+``` ruby
+ActiveAdmin::Dashboards.build do
+  def memberships_enabled?
+    true
+  end
 
-      section "Membership Summary", :if => :memberships_enabled?
-    end
+  section "Membership Summary", :if => :memberships_enabled?
+end
+```
 
 Instead, you have to add the method to the dashboard controller directly:
 
-    class Admin::DashboardController
-      def memberships_enabled?
-        true
-      end
-    end
+``` ruby
+class Admin::DashboardController
+  def memberships_enabled?
+    true
+  end
+end
+```
