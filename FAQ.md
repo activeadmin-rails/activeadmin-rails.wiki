@@ -10,4 +10,4 @@ Q: Where can I find documentation on Arbre DSL ? I've solved my immediate needs 
 
 Q: I particularly want to change the view on the show screen, to have some fields output as "raw"  (ie so embedded html tags like `<br />` are respected.  Any pointers please?
 
-Q: I would like to return the user to their last URL if they try to go into the app without being logged in, and then sign up successfully.  Adding a before_filter in the ActiveAdmin config to capture the last_url doesn't accomplish that because the Admin controller never gets to that filter. So, what hook can I use?
+Q: I would like to return the user to their last URL if they try to go into the app without being logged in, and then sign in successfully.  Adding a before_filter in the ActiveAdmin config to capture the last_url doesn't accomplish that because the Admin controller never gets as far as that filter. I'm using Devise for authentication.  What hook can I use to prepend the requisite before_filter?
