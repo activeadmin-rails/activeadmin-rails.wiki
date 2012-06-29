@@ -42,3 +42,5 @@ class Admin::DashboardController
   end
 end
 ```
+
+where `Admin` is your namespace. **Note:** You may encounter errors about the namespace being undefined. In that case, you may want to defined your helper methods directly on the base dashboard controller class, `ActiveAdmin::Dashboards::DashboardController`.
