@@ -20,4 +20,5 @@ Of course, put whatever logic you want into the `set_admin_locale` method. If yo
 ```ruby
 def set_admin_locale
   I18n.locale = current_admin_user && current_admin_user.locale || I18n.default_locale
+end
 ```
