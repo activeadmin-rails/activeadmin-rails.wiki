@@ -8,4 +8,4 @@ Put it in your resource like this:
   end
 ```
 
-There seems to be a `skip_sidebar!` method but I have no idea how to call it. See [#257](https://github.com/gregbell/active_admin/issues/257)
+There seems to be a `skip_sidebar!` method (see [#257](https://github.com/gregbell/active_admin/issues/257)) but you can't call it in a `before_filter` until [#1454](https://github.com/gregbell/active_admin/pull/1454) is merged.
