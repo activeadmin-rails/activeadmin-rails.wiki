@@ -7,3 +7,11 @@ ActiveAdmin.register ClassName do
     menu false
 end
 ```
+
+To conditionally disable a menu (for example, if you use CanCan):
+
+```ruby
+ActiveAdmin.register ClassName do
+  menu if: proc{ can? :manage, ClassName }
+end
+```
