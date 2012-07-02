@@ -26,6 +26,12 @@ a) If you don't want to use haml-syntax, you could also do this (in admin/users/
   <%= f.submit %>
 <% end %>
 ```
+
+5. To compile ckeditor assets in production (if you get ckeditor/init.js not precompiled error) you should set these assets to precompile in config/application.rb
+```
+config.assets.precompile += ['active_admin.css', 'active_admin.js', 'ckeditor/init.js']
+```
+
 Presto! You're done :-)
 
 Or you can do in your ActiveAdmin model
