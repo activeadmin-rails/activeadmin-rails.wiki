@@ -8,4 +8,5 @@ ActiveAdmin.register ClassName do
       index!
     end
   end
-end```
+end
+```
