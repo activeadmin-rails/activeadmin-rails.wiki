@@ -40,4 +40,13 @@ ActiveAdmin.register AdminUser do
   controller.authorize_resource 
 end 
 ```
-**NOTE: It is _very_ important that you do not use the normal cancan load_and_authorize_resource, as this will cause ActiveAdmin to fail**
+
+**Note:** If you `load_resource` on an `index` action, ActiveAdmin will fail.
+
+If you want deep integration between CanCan and ActiveAdmin, put [this gist](https://gist.github.com/3040303) in an initializer. What it will do for you:
+
+* It will properly load and authorize all your resources.
+* Menus will only appear if the current user has the ability to access those resources.
+* On the index page, only the actions (links in rightmost column) that the current user has the ability to perform will appear.
+* On all resource pages, only the action items (buttons in top-right) that the current user has the ability to perform will appear.
+* If you use ActiveAdmin's [auto_link](https://github.com/gregbell/active_admin/blob/master/lib/active_admin/view_helpers/auto_link_helper.rb#L5) helper, it will only create a link if the current user has the ability to view that resource.
