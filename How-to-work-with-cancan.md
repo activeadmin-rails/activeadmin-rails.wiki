@@ -43,7 +43,7 @@ end
 
 **Note:** If you `load_resource` on an `index` action, ActiveAdmin will fail.
 
-If you want deep integration between CanCan and ActiveAdmin, put [this gist](https://gist.github.com/3040303) in an initializer. What it will do for you:
+If you want deep integration between CanCan and ActiveAdmin, put [this gist](https://gist.github.com/3040303) in a Rails initializer. What it will do for you:
 
 * It will properly load and authorize all your resources.
 * Menus will only appear if the current user has the ability to access those resources.
