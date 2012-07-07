@@ -60,10 +60,10 @@ Customizing the show form is left to your discretion :-)
 
 You should add this to your AdminUser Model too if you don't want to take the risk of deleting the last admin:
 
-
+bc.
 before_destroy :raise_if_last
-  def raise_if_last
-    if AdminUser.count < 2
+def raise_if_last
+  if AdminUser.count < 2
     raise "Can't delete last admin user"
-    end
   end
+end
