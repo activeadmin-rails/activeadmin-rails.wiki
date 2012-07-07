@@ -57,3 +57,13 @@ bc. #/app/models/admin_user.rb
 So when you create a new admin, an email is automatically sent to your new admin. Until the person clicks the link to set his password, it's impossible to log into the account.
 
 Customizing the show form is left to your discretion :-)
+
+You should add this to your AdminUser Model too if you don't want to take the risk of deleting the last admin:
+
+
+before_destroy :raise_if_last
+  def raise_if_last
+    if AdminUser.count < 2
+    raise "Can't delete last admin user"
+    end
+  end
