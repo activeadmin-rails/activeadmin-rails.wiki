@@ -9,8 +9,8 @@ bc. rails generate active_admin:resource AdminUser
 This will create an empty file:
 
 bc. #app/admin/admin_users.rb
-ActiveAdmin.register AdminUser do
-end
+    ActiveAdmin.register AdminUser do
+    end
 
 h2. Index
 
