@@ -50,3 +50,5 @@ If you want deep integration between CanCan and ActiveAdmin, put [this gist](htt
 * On the index page, only the actions (links in rightmost column) that the current user has the ability to perform will appear.
 * On all resource pages, only the action items (buttons in top-right) that the current user has the ability to perform will appear.
 * If you use ActiveAdmin's [auto_link](https://github.com/gregbell/active_admin/blob/master/lib/active_admin/view_helpers/auto_link_helper.rb#L5) helper, it will only create a link if the current user has the ability to view that resource.
+
+The gist has only been tested on the latest ActiveAdmin. It may not work if you are using version 0.4.4.
