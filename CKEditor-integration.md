@@ -6,7 +6,7 @@ gem 'ckeditor'
 ```
 2. Add the CKEditor stylesheet to active admin (in _config/initializers/active_admin.rb_)
 ```
-config.register_javascript 'ckeditor/init.js'
+config.register_javascript 'ckeditor/ckeditor.js'
 ```
 3. Change your form to a partial
 ```
