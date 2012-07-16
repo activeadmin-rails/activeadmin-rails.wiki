@@ -73,4 +73,3 @@ Welcome to the Active Admin wiki.
 
 * [[Feature Roadmap]]
 * [[Feature: Multi ORM Planning]]
-* [[FAQ]]
