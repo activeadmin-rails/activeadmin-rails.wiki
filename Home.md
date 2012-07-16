@@ -9,7 +9,7 @@ Welcome to the Active Admin wiki.
 * [[Set page title]]
 * [[How to disable sidebar]]
 * [[Disable export (csv, xml, json) links]]
-* [[How do I prevent extra full table queries on my index pages?]]
+* [[Preventing Extra Queries on Index Pages]]
 * [[Define a resource inside an engine]]
 
 ### Actions
