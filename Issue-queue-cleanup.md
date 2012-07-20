@@ -31,7 +31,7 @@ Issues that should probably be closed:
 Duplicates:
 
 * https://github.com/gregbell/active_admin/issues/1525
-* https://github.com/gregbell/active_admin/issues/1230
+* ~~https://github.com/gregbell/active_admin/issues/1230~~
 
 Issues that are support requests and should probably go to the mailing list:
 
