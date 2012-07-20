@@ -7,6 +7,10 @@ Should be closed, as they are fixed by pull requests referencing/referenced by t
 * ~~https://github.com/gregbell/active_admin/issues/1335~~
 * ~~https://github.com/gregbell/active_admin/issues/1315~~
 
+Fixed in master:
+
+* https://github.com/gregbell/active_admin/issues/925
+
 Issues that should probably be closed:
 
 * https://github.com/gregbell/active_admin/issues/1009
@@ -34,8 +38,10 @@ Duplicates:
 
 * https://github.com/gregbell/active_admin/issues/1525
 * ~~https://github.com/gregbell/active_admin/issues/1230~~
+* https://github.com/gregbell/active_admin/issues/918
+* https://github.com/gregbell/active_admin/issues/1086
 
-Issues that are support requests and should probably go to the mailing list:
+Issues that are support requests (most of them have been answered) and which should probably go to the mailing list anyway:
 
 * https://github.com/gregbell/active_admin/issues/1534
 * https://github.com/gregbell/active_admin/issues/1520
@@ -52,3 +58,11 @@ Issues that are support requests and should probably go to the mailing list:
 * https://github.com/gregbell/active_admin/issues/1540
 * https://github.com/gregbell/active_admin/issues/1037
 * https://github.com/gregbell/active_admin/issues/998
+* https://github.com/gregbell/active_admin/issues/970
+* https://github.com/gregbell/active_admin/issues/937
+* https://github.com/gregbell/active_admin/issues/916
+
+Non-issues?
+
+* https://github.com/gregbell/active_admin/issues/973
+* https://github.com/gregbell/active_admin/issues/919
