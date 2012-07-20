@@ -49,3 +49,4 @@ Issues that are support requests and should probably go to the mailing list:
 * https://github.com/gregbell/active_admin/issues/1266
 * https://github.com/gregbell/active_admin/issues/1195
 * https://github.com/gregbell/active_admin/issues/1540
+* https://github.com/gregbell/active_admin/issues/1037
