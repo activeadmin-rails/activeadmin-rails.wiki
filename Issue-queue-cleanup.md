@@ -1,9 +1,9 @@
 Should be closed, as they are fixed by pull requests referencing the issue:
 
-* https://github.com/gregbell/active_admin/issues/1464
-* https://github.com/gregbell/active_admin/issues/1371
-* https://github.com/gregbell/active_admin/issues/1335
-* https://github.com/gregbell/active_admin/issues/1315
+* ~~https://github.com/gregbell/active_admin/issues/1464~~
+* ~~https://github.com/gregbell/active_admin/issues/1371~~
+* ~~https://github.com/gregbell/active_admin/issues/1335~~
+* ~~https://github.com/gregbell/active_admin/issues/1315~~
 
 Issues that should probably be closed:
 
