@@ -1,3 +1,10 @@
+Should be closed, as they are fixed by pull requests referencing the issue:
+
+* https://github.com/gregbell/active_admin/issues/1464
+* https://github.com/gregbell/active_admin/issues/1371
+* https://github.com/gregbell/active_admin/issues/1335
+* https://github.com/gregbell/active_admin/issues/1315
+
 Issues that should probably be closed:
 
 * https://github.com/gregbell/active_admin/issues/1009
@@ -12,7 +19,31 @@ Issues that should probably be closed:
 * https://github.com/gregbell/active_admin/issues/1536
 * https://github.com/gregbell/active_admin/issues/1499
 * https://github.com/gregbell/active_admin/issues/1530
+* https://github.com/gregbell/active_admin/issues/1511
+* https://github.com/gregbell/active_admin/issues/1516
+* https://github.com/gregbell/active_admin/issues/1522
+* https://github.com/gregbell/active_admin/issues/1462
+* https://github.com/gregbell/active_admin/issues/1408
+* https://github.com/gregbell/active_admin/issues/1405 (see referenced issue)
+* https://github.com/gregbell/active_admin/issues/1374
+* https://github.com/gregbell/active_admin/issues/1190
+
+Duplicates:
+
+* https://github.com/gregbell/active_admin/issues/1525
+* https://github.com/gregbell/active_admin/issues/1230
 
 Issues that are support requests and should probably go to the mailing list:
 
 * https://github.com/gregbell/active_admin/issues/1534
+* https://github.com/gregbell/active_admin/issues/1520
+* https://github.com/gregbell/active_admin/issues/1426
+* https://github.com/gregbell/active_admin/issues/1428
+* https://github.com/gregbell/active_admin/issues/1392
+* https://github.com/gregbell/active_admin/issues/1384
+* https://github.com/gregbell/active_admin/issues/1322
+* https://github.com/gregbell/active_admin/issues/1331
+* https://github.com/gregbell/active_admin/issues/1355
+* https://github.com/gregbell/active_admin/issues/1304
+* https://github.com/gregbell/active_admin/issues/1266
+* https://github.com/gregbell/active_admin/issues/1195
