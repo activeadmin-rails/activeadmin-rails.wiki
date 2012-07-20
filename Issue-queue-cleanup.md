@@ -1,5 +1,6 @@
-Should be closed, as they are fixed by pull requests referencing the issue:
+Should be closed, as they are fixed by pull requests referencing/referenced by the issue:
 
+* https://github.com/gregbell/active_admin/issues/980
 * https://github.com/gregbell/active_admin/issues/1091
 * ~~https://github.com/gregbell/active_admin/issues/1464~~
 * ~~https://github.com/gregbell/active_admin/issues/1371~~
