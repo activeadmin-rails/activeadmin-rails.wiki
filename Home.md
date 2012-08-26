@@ -30,6 +30,7 @@ Welcome to the Active Admin wiki.
 * [[Form Partial Tricks]]
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
+* [[Embed namespaced nested form]]
 * [[CKEditor integration]]
 * [[Combine datetime picker with active_admin]]
 
