@@ -21,6 +21,8 @@ For example:
 * before: `f.input :start_at, :as => :datepicker`
 * after: `f.input :start_at, :as => :string, :input_html => {:class => "hasDatetimePicker"}`
 
+You may also be required to specify the following within your model to enable MetaSearch to act as a string on DateTime fields: `search_methods :<field_name>_contains`
+
 In app/assets/javascripts/active_admin.js, add the block shown below
 
     $(document).ready(function() {
