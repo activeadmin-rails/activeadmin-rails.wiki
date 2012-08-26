@@ -1,4 +1,3 @@
-
 For a namespaced nested resource:
 
     namespace :admin do
@@ -18,7 +17,7 @@ To embed `comment` form in show post page:
                     # show post here
                 end
                 column to
-                    # fist show comment tree ...
+                    # first show comment tree ...
                     # then the comment form
                     active_admin_form_for [:admin, post, post.comments.new] do |f|
                         f.inputs # ...
