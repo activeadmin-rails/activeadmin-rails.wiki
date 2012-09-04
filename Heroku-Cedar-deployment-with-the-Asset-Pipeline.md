@@ -1,8 +1,8 @@
 If you are getting precompile errors or missing styles on Heroku, try the following:
 
-1. Try adding the AA assets to the precompile list in `production.rb`
+1. Try adding the AA assets to the precompile list in `application.rb` (**NOTE:** you **CANNOT** add them in `production.rb`, Heroku does NOT read `production.rb` during precompile!)
 ```ruby
-# config/environments/production.rb
+# config/application.rb
 config.assets.precompile += %w( active_admin.css active_admin.js )
 ```
 2. Try placing `active_admin.css.scss` and `active_admin.js` in `vendor/assets` instead of `app/assets`. This prevents inadvertent inclusion of AA assets when you use the sprockets directive `require_tree .` This is the default sprockets directive in `application.css` for a new rails app and is why many people get confused about AA assets being required on all parts of their site. Putting the AA assets in `vendor/assets` prevents this problem but you could just as well put it in a subdirectory of `app/assets` and avoid using the `require_tree` directive (opting for `require_directory` instead).
