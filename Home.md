@@ -23,6 +23,7 @@ Welcome to the Active Admin wiki.
 * [[How to disable a resource page menu item]]
 
 ## Dashboard
+* [[New Dashboard with Page]]
 * [[How to add instance variable for the Dashboard]]
 * [[How to add instance methods for the Dashboard]]
 
