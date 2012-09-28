@@ -1,7 +1,6 @@
-
 According to [0.5.0
 release](http://reverbhq.com/blog/2012/08/activeadmin-0-5-0-is-released/),
-the old `Dashbolds` are deprecated from 0.5.0, and will be removed from
+the old `Dashboards` are deprecated from 0.5.0, and will be removed from
 0.6.0. The new way of creating dashboards is `register_page`. The
 following is the template generated when you firstly install it by
 `rails generate active_admin:install`.
