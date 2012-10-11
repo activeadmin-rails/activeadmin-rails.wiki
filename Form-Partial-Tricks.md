@@ -21,3 +21,13 @@ If, for some reason or another, you had to use a form partial, and you want to a
   = f.inputs "General" do
     = f.input :birth_date, :as => :string, :input_html => {:class => "datepicker"}
 ```
+
+##Use the default ActiveAdmin::FormBuilder
+You can access of the standard active_admin form builder addons by give semantic_form_for a builder arg like this:
+
+```haml
+= semantic_form_for [:admin, @user], builder: ActiveAdmin::FormBuilder do |f|
+  = f.inputs "General" do
+     f.input :birth_date, :as => :string, :input_html => {:class => "datepicker"}
+```
+It's a little tricky because they don't buffer output the same, you usually only need a <%= for the last top-level wrapper.
