@@ -1,7 +1,7 @@
 ### Create Account resource
 
 ```ruby
-ActiveAdmin.register User, as: 'Account' do
+ActiveAdmin.register AdminUser, as: 'Account' do
   actions :edit, :update
 
   menu parent: 'Users'
