@@ -4,6 +4,10 @@ To change the items per page for all resources, add the following to `config/ini
 
 To make changes on a per resource basis, use this:
 
+`config.per_page = 100`
+
+To make changes on a per action basis, use this:
+
 ```
 # increase items per page for pagination
 controller do
