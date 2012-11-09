@@ -24,3 +24,17 @@ module MyEngine
   end
 end
 ```
+
+The previous code will append your engine's resources to ActiveAdmin's load path. This forces ActiveAdmin to load your resources last, which will not allow them to be overwritten in the main application, but allows the engine creator to keep control over the resource. If you would like to allow the end user to be able to overwrite the resources in the main application, the following code will prepend your engine's resources to ActiveAdmin's load path and allow your resources to be overwritten by the main application. After placing this code in your engine.rb file, simple create the same resource in the main application and customize.
+
+``` ruby
+module MyEngine
+  class Engine < ::Rails::Engine
+    isolate_namespace MyEngine
+
+    initializer :my_engine do
+      ActiveAdmin.application.load_paths.unshift Dir[File.dirname(__FILE__) + '/my_engine/admin']
+    end
+  end
+end
+```
