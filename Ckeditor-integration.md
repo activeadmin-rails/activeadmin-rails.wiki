@@ -1,5 +1,5 @@
-### Integration with Ckeditor using the [galahub/ckeditor](https://github.com/galetahub/ckeditor/) gem:
-Follow the instructions for galahub/ckeditor (gem, mount in routes and rails generate for your file uploads if wanted), then add the following to /config/initializers/active_admin.rb
+### Integration with Ckeditor using the [galetahub/ckeditor](https://github.com/galetahub/ckeditor/) gem:
+Follow the instructions for galetahub/ckeditor (gem, mount in routes and rails generate for your file uploads if wanted), then add the following to /config/initializers/active_admin.rb
 
     # To load a javascript file:
     config.register_javascript 'ckeditor/init.js'
@@ -14,4 +14,4 @@ In your resource you'll need to add to your form:
       f.buttons
     end
 
-And your almost done, you can now use Ckeditor in active_admin, however everyone who manages to access Ckeditor can browse CKeditor uploads and add to them. galahub/Ckeditor has methods to restrict acces using CanCan, I advise you read through the documentation of CanCan integration both for Ckeditor and Active Admin to make this work.
+And your almost done, you can now use Ckeditor in active_admin, however everyone who manages to access Ckeditor can browse CKeditor uploads and add to them. galetahub/Ckeditor has methods to restrict acces using CanCan, I advise you read through the documentation of CanCan integration both for Ckeditor and Active Admin to make this work.
