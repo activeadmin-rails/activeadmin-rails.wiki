@@ -8,7 +8,7 @@ ActiveAdmin.register AdminUser, as: 'Account' do
 
   controller do
     def redirect_to_edit
-      redirect_to edit_admin_account_path current_admin_user
+      redirect_to edit_admin_account_path(current_admin_user), :flash => flash
     end
 
     alias_method :index, :redirect_to_edit
