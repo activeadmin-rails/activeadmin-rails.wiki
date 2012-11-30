@@ -15,3 +15,9 @@ In your resource you'll need to add to your form:
     end
 
 And your almost done, you can now use Ckeditor in active_admin, however everyone who manages to access Ckeditor can browse CKeditor uploads and add to them. galetahub/Ckeditor has methods to restrict acces using CanCan, I advise you read through the documentation of CanCan integration both for Ckeditor and Active Admin to make this work.
+
+I've also found it necessary to add to app/assets/stylesheets/active_admin.css.scss to fit it to on the form:
+
+    .cke_editor {
+      width: 80% important!;
+    }
