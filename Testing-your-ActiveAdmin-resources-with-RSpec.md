@@ -27,5 +27,5 @@ let(:resource)       { ActiveAdmin.application.namespaces[:admin].resources.find
 ### Verifying scope
 `resource.scope_to.should == :current_user`
 
-### Verifying page presenters
+### Verifying page details
 ???
