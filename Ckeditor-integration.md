@@ -21,3 +21,21 @@ I've also found it necessary to add to app/assets/stylesheets/active_admin.css.s
     .cke_editor {
       width: 80% important!;
     }
+
+
+### Integration with native Ckeditor 
+If you prefer to use the native Ckeditor directly (without a gem) [http://ckeditor.com](http://ckeditor.com)
+
+1. download ckeditor into vendor/assets/javascripts/ckeditor/
+
+2. edit config/initializers/active_admin.rb with
+    
+    config.register_javascript "ckeditor/ckeditor"  
+
+You can then override the ckeditor defaults, by adding the corresponding files to you app/assets, such as app/assets/javascripts/config.js and app/assets/stylesheets/contents.css
+
+One major caveat, the body.active_admin style (as in  < body class="active_admin" > ) bashes the cke styles in the toolbar. The only workaround I could find (so far) is to copy all the .css files from the skins (e.g. ckeditor/skins/moono/*.css to app/assets/stylesheets/ckeditor/skins/moono/*.css.scss , renaming them scss and then editing each file, wrapping the content with 
+
+    body.active_admin {
+    ...
+    }
