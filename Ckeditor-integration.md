@@ -18,8 +18,9 @@ And your almost done, you can now use Ckeditor in active_admin, however everyone
 
 I've also found it necessary to add to app/assets/stylesheets/active_admin.css.scss to fit it to on the form:
 
-    .cke_editor {
-      width: 80% important!;
+    .cke_chrome {
+      width: 76% !important;
+      overflow: hidden;
     }
 
 
