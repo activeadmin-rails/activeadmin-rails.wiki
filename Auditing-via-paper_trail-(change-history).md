@@ -99,30 +99,34 @@ end
 then create the partial in `app/views/layouts/_version.html.erb` with this:
 
 ```erb
-<h3>Current Version: <%= @versions.length %></h3>
+<% if !@versions.empty? %>
+  <h3>Current Version: <%= @versions.length %></h3>
 
-<b>Created At:</b>
-<%= @versions.last.created_at%>
-<br>
-<b>Admin</b>: <%= @versions.last.whodunnit %>
-<br>
-<% if @versions.length.to_i > 1 %>
-  <% if params[:version].to_i > 1 || !params[:version] %>
-    <%= link_to "Previous version", {:version => (params[:version] || @versions.length).to_i - 1}%>
-    <br>
+  <b>Created At:</b>
+  <%= @versions.last.created_at%>
+  <br>
+  <b>Admin</b>: <%= @versions.last.whodunnit %>
+  <br>
+  <% if @versions.length.to_i > 1 %>
+    <% if params[:version].to_i > 1 || !params[:version] %>
+      <%= link_to "Previous version", {:version => (params[:version] || @versions.length).to_i - 1}%>
+      <br>
+    <% end %>
+    <% if params[:version] %>
+      <h3>This is <%= "#{params[:version]}"%> version</h3>
+
+      <b>Modify at:</b>
+      <%= @versions[(params[:version].to_i - 1)].created_at %>
+      <br>
+      <b>Admin</b>:
+      <%= @versions[(params[:version].to_i - 1)].whodunnit %>
+      <br>
+
+      <%= link_to "Go to current version"%>
+    <% end %>
   <% end %>
-  <% if params[:version] %>
-    <h3>This is <%= "#{params[:version]}"%> version</h3>
-
-    <b>Modify at:</b>
-    <%= @versions[(params[:version].to_i - 1)].created_at %>
-    <br>
-    <b>Admin</b>:
-    <%= @versions[(params[:version].to_i - 1)].whodunnit %>
-    <br>
-
-    <%= link_to "Go to current version"%>
-  <% end %>
+<% else %>
+  <p>This item does not have any registered version.</p>
 <% end %>
 ```
 
@@ -149,4 +153,3 @@ panel "Historia" do
 end
 ```
 Visit `/admin/post/:id/history` to see history for a particular post.
-
