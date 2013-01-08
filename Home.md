@@ -40,7 +40,6 @@ Welcome to the Active Admin wiki.
 * [[Implement a custom decorator]]
 * [[Heroku Cedar deployment with the Asset Pipeline]]
 * [[Site title options]]
-* [[jQuery integration]]
 
 ## Third-party
 
