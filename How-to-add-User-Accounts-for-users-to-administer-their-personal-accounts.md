@@ -22,7 +22,7 @@ ActiveAdmin.register AdminUser, as: 'Account' do
       f.input :password_confirmation
     end
 
-    f.buttons
+    f.actions
   end
 end
 ```
