@@ -44,3 +44,24 @@ ActiveAdmin.register Post do
   end
 end
 ```
+
+# Upgrading to Draper 1.1
+
+What you need:
+
+1. Draper 1.1, obviously
+2. the patch https://github.com/gregbell/active_admin/pull/1896
+3. to delegate the ID column with `delegate :id` in your decorator
+4. to delegate `:reorder` and some Kaminari methods in your collection decorator, which can be achieved in 2 ways:
+
+for all collection decorators, in an initializer:
+
+    Draper::CollectionDecorator.delegate :reorder, :page, :current_page, :total_pages, :limit_value, :total_count, :num_pages
+
+or just for some ones, let's say for the admin ones:
+
+    class Admin::CollectionDecorator < Draper::CollectionDecorator
+      delegate :reorder, :page, :current_page, :total_pages, :limit_value, :total_count, :num_pages
+    end
+    class Admin::UsersDecorator < Admin::CollectionDecorator
+    end
