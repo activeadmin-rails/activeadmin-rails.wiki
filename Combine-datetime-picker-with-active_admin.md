@@ -1,8 +1,8 @@
-# Use existing gem
+## Use existing gem...
 
 See https://github.com/saepia/just-datetime-picker
 
-# Do it manually
+## ...or do it manually
 
 * Datetime picker plugin requires jQuery-UI.
     * ref: [Adding a Timepicker to jQuery UI Datepicker](http://trentrichardson.com/examples/timepicker/)
