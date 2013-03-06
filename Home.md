@@ -1,7 +1,6 @@
 Welcome to the Active Admin wiki.
 
 ## Resources
-* [[Your First Admin Resource: AdminUser]]
 * [[How to add User Accounts for users to administer their personal accounts]]
 * [[Creating dynamic scopes]]
 * [[Scoped index resource]]
