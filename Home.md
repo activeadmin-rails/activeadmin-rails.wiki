@@ -5,7 +5,6 @@ Welcome to the Active Admin wiki.
 * [[Creating dynamic scopes]]
 * [[Scoped index resource]]
 * [[How to modify pagination size]]
-* [[How to admin comments]]
 * [[Set page title]]
 * [[How to disable sidebar]]
 * [[Disable export (csv, xml, json) links]]
