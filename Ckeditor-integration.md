@@ -44,3 +44,13 @@ One major caveat, the body.active_admin style (as in  < body class="active_admin
     body.active_admin {
     ...
     }
+
+Or another quick fix would be to just add this:
+
+    body.active_admin {
+      .cke_toolbar {
+        .cke_button {
+          padding: 5px;
+        }
+      }
+    }
