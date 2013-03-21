@@ -45,7 +45,7 @@ One major caveat, the body.active_admin style (as in  < body class="active_admin
     ...
     }
 
-Or another quick fix would be to just add this:
+Or another quick fix would be to just add this (if you only need a quick fix for the buttons):
 
     body.active_admin {
       .cke_toolbar {
