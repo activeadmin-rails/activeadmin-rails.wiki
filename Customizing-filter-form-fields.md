@@ -17,3 +17,7 @@ end
 # In activeadmin
 filter :archived, as: :is_archived
 ```
+
+
+
+Read more about custom inputs in the [formtastic documentation](https://github.com/justinfrench/formtastic#modified--custom-inputs)
