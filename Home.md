@@ -33,6 +33,7 @@ Welcome to the Active Admin wiki.
 * [[Embed namespaced nested form]]
 * [[CKEditor integration]]
 * [[Combine datetime picker with active_admin]]
+* [[Customizing filter form fields]]
 
 ## Other
 * [[Specifiying locale]]
