@@ -20,4 +20,4 @@ filter :archived, as: :is_archived
 
 
 
-Read more about custom inputs in the [formtastic documentation](https://github.com/justinfrench/formtastic#modified--custom-inputs)
+Read more about custom inputs in the [formtastic documentation](https://github.com/justinfrench/formtastic#modified--custom-inputs) and check out the [other filter inputs in `lib/active_admin/inputs`](https://github.com/gregbell/active_admin/tree/master/lib/active_admin/inputs) to learn more.
