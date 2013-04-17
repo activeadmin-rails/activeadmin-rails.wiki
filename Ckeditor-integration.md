@@ -45,6 +45,14 @@ One major caveat, the body.active_admin style (as in  < body class="active_admin
     ...
     }
 
+To perform this in bash, please, use next commands
+
+```bash
+for i in $(ls *css) ; do mv $i $i.scss ; done
+sed -i '1s/^/body.active_admin { /' *scss
+sed -i -e "\$a}" *scss
+```
+
 Or another quick fix would be to just add this (if you only need a quick fix for the buttons):
 
     body.active_admin {
