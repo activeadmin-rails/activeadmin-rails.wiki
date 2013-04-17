@@ -45,7 +45,7 @@ One major caveat, the body.active_admin style (as in  < body class="active_admin
     ...
     }
 
-To perform this in bash, please, use next commands
+To achieve this with bash you can use following commands
 
 ```bash
 for i in $(ls *css) ; do mv $i $i.scss ; done
