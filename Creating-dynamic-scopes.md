@@ -2,7 +2,7 @@ We can create dynamic scopes which are defined at initialization time (so not co
 
 Here is an example where item_types are a category table and items belong to item_type through the item_type_id.
 
-```
+```ruby
 ActiveAdmin.register Item do
   scope :all, :default => true
   Category.all.each do |category|
