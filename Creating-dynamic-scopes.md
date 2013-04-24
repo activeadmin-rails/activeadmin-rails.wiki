@@ -6,7 +6,7 @@ Here is an example where item_types are a category table and items belong to ite
 ActiveAdmin.register Item do
   scope :all, :default => true
   Category.all.each do |category|
-    self.send(:scope, category.name) do |items|
+    scope category.name do |items|
       items.where(:category_id => category.id)
     end
   end
