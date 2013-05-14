@@ -9,7 +9,7 @@ In your resource you'll need to add to your form:
     form do |f|
       f.inputs do
         f.input   :foo
-        f.input	:bar, :input_html => {:class => "ckeditor"}
+        f.input	:bar, :as => :ckeditor
       end
       f.buttons
     end
