@@ -59,6 +59,7 @@ Welcome to the Active Admin wiki.
 * [[How to work with sunspot-solr]]
 * [[How to work with Draper]]
 * [[How to work with acts-as-taggable-on]]
+* [[How to invite users in Active Admin with devise_invitable]]
 
 ### Plugins
 * [[activeadmin-mongoid|https://github.com/elia/activeadmin-mongoid]]
