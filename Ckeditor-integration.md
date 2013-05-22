@@ -8,7 +8,7 @@ In your resource you'll need to add to your form:
 ```ruby
 form do |f|
   f.inputs do
-    f.input   :foo
+    f.input :foo
     f.input :bar, :as => :ckeditor
   end
   f.buttons
