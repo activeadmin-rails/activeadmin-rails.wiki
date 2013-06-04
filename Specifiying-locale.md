@@ -7,7 +7,7 @@ Add the following line to `config/initializers/active_admin.rb`:
 config.before_filter :set_admin_locale
 ```
 
-and define the folllowing method:
+and define the following method in your application_controller.rb:
 
 ```ruby
 def set_admin_locale
