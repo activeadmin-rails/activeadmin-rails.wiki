@@ -7,7 +7,7 @@ Spork.prefork do
   ...
   require "rails/application"
   Spork.trap_method(Rails::Application, :reload_routes!) # Rails 3.0
-  Spork.trap_method(Rails::Application::RoutesReloader, :reload!) # Rails 3.1
+  Spork.trap_method(Rails::Application::RoutesReloader, :reload!) # Rails 3.1 or 3.2
 
   require File.dirname(__FILE__) + "/../config/environment.rb"
   ...
