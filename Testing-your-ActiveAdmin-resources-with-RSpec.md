@@ -11,7 +11,7 @@ This wiki is a work in progress, but can be used as a reference.
 For the items below, assume the following:
 ```ruby
 let(:resource_class) { YourResource }
-let(:resource)       { ActiveAdmin.application.namespaces[:admin].resources.find_by_class(resource_class) }
+let(:resource)       { ActiveAdmin.application.namespaces[:admin].resources.find_by_resource_class(resource_class) }
 ```
 
 ### Verify resource name
