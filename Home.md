@@ -41,6 +41,7 @@ Welcome to the Active Admin wiki.
 * [[Heroku Cedar deployment with the Asset Pipeline]]
 * [[Site title options]]
 * [[Fixing I18n issues]]
+* [[Troubleshooting]]
 
 ## Third-party
 
