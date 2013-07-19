@@ -37,6 +37,7 @@ Welcome to the Active Admin wiki.
 
 ## Other
 * [[Specifiying locale]]
+* [[Switching locale]]
 * [[Implement a custom decorator]]
 * [[Heroku Cedar deployment with the Asset Pipeline]]
 * [[Site title options]]
