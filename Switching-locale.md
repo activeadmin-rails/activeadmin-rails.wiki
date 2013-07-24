@@ -18,7 +18,7 @@ Let's add a menu for selecting languages in ```active_admin.rb```:
 
 ```ruby
  config.namespace :admin do |admin|
-    app.build_menu :utility_navigation do |menu|
+    admin.build_menu :utility_navigation do |menu|
       menu.add :label => "Languages" do |lang|
         lang.add :label => "English",:url => proc { url_for(:locale => 'en') }, id: 'i18n-en', :priority => 1
         lang.add :label => "Mexican",:url => proc {  url_for(:locale => 'es') }, id: 'i18n-es', :priority => 2
@@ -27,7 +27,7 @@ Let's add a menu for selecting languages in ```active_admin.rb```:
                 :url => '#',
                 :id => 'current_user',
                 :if => proc{ current_active_admin_user? }
-      app.add_logout_button_to_menu menu
+      admin.add_logout_button_to_menu menu
     end
   end
 ```
