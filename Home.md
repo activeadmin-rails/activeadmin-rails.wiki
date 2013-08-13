@@ -43,6 +43,7 @@ Welcome to the Active Admin wiki.
 * [[Site title options]]
 * [[Fixing I18n issues]]
 * [[Troubleshooting]]
+* [[Rails 4 settings]]
 
 ## Third-party
 
