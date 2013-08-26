@@ -28,6 +28,7 @@ Welcome to the Active Admin wiki.
 
 ## Forms
 * [[Form Partial Tricks]]
+* [[Nested forms with polymorphic association in Active Admin Formtastic]]
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
 * [[Embed namespaced nested form]]
