@@ -12,18 +12,20 @@ The problem was multiple things:
 
 Initially, I’ve thought of just doing:
 
-ActiveAdmin.register Invoice do
-  form do |f|    
-    # ...
-    f.has_many :items do |item|
-      item.input :itemizable, collection: (Domain.all + Service.all)
-      item.input :quantity
-      item.input :price_per_piece
-    end
+```
+  ActiveAdmin.register Invoice do
+    form do |f|
+      # ...
+      f.has_many :items do |item|
+        item.input :itemizable, collection: (Domain.all + Service.all)
+        item.input :quantity
+        item.input :price_per_piece
+      end
 
-    f.actions
+      f.actions
+    end
   end
-end
+```
 
 But this fails because 1) domains and service can share the same id and 2) I have no way to tell what the item was.
 A few hours in and I was going nowhere. It’s surprisingly hard to look for anything related to polymorphic associations on Formtastic. This post gave me an idea however.
@@ -38,66 +40,68 @@ Maintenance-wise, everything here would add overhead for every new itemizable mo
 
 Here’s the complete code:
 
-# app/models/invoice.rb
-class Invoice < ActiveRecord::Base 
-  has_many :items
+```
+  # app/models/invoice.rb
+  class Invoice < ActiveRecord::Base 
+    has_many :items
 
-  accepts_nested_attributes_for :items
-end
-
-# app/models/item.rb
-class Item < ActiveRecord::Base
-  before_validation :assign_itemizable
-
-  belongs_to :invoice
-  belongs_to :itemizable, polymorphic: true
-  
-  validates :itemizable, presence: true
-
-  attr_accessor :itemizable_domain, :itemizable_service
-
-  def itemizable_domain
-    self.itemizable.id if self.itemizable.is_a? Domain
+    accepts_nested_attributes_for :items
   end
 
-  def itemizable_service
-    self.itemizable.id if self.itemizable.is_a? Service
-  end
+  # app/models/item.rb
+  class Item < ActiveRecord::Base
+    before_validation :assign_itemizable
 
-  protected
-  def assign_itemizable
-    if !itemizable_domain.empty? && !itemizable_service.empty?
-      errors.add(:itemizable, "can't have both a domain and a service") 
-    end
-
-    unless itemizable_domain.empty?
-      self.itemizable = Domain.find(itemizable_domain)
-    end
-
-    unless itemizable_service.empty?
-      self.itemizable = Service.find(itemizable_service)
-    end
-  end
-end
-
-# app/admin/invoice.rb
-ActiveAdmin.register Invoice do
-  form do |f|
-    f.inputs "Invoice" do 
-      f.input :customer
-      f.input :invoice_number
-      f.input :issuing_person
-      f.input :issued_on
-      f.input :remarks
-    end
+    belongs_to :invoice
+    belongs_to :itemizable, polymorphic: true
     
-    f.has_many :items do |item|
-      item.input :itemizable_domain, collection: Domain.all
-      item.input :itemizable_service, collection: Service.all
-      item.input :quantity
-      item.input :price_per_piece
+    validates :itemizable, presence: true
+
+    attr_accessor :itemizable_domain, :itemizable_service
+
+    def itemizable_domain
+      self.itemizable.id if self.itemizable.is_a? Domain
     end
 
-    f.actions
+    def itemizable_service
+      self.itemizable.id if self.itemizable.is_a? Service
+    end
+
+    protected
+    def assign_itemizable
+      if !itemizable_domain.empty? && !itemizable_service.empty?
+        errors.add(:itemizable, "can't have both a domain and a service") 
+      end
+
+      unless itemizable_domain.empty?
+        self.itemizable = Domain.find(itemizable_domain)
+      end
+
+      unless itemizable_service.empty?
+        self.itemizable = Service.find(itemizable_service)
+      end
+    end
   end
-end
+
+  # app/admin/invoice.rb
+  ActiveAdmin.register Invoice do
+    form do |f|
+      f.inputs "Invoice" do 
+        f.input :customer
+        f.input :invoice_number
+        f.input :issuing_person
+        f.input :issued_on
+        f.input :remarks
+      end
+      
+      f.has_many :items do |item|
+        item.input :itemizable_domain, collection: Domain.all
+        item.input :itemizable_service, collection: Service.all
+        item.input :quantity
+        item.input :price_per_piece
+      end
+
+      f.actions
+    end
+  end
+```
