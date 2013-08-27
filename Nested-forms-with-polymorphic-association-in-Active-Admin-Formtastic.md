@@ -1,9 +1,9 @@
 From [my blog post](http://rystraum.com/nested-forms-with-polymorphic-association-in-active-adminformtastic/).
 
-Given models:
-Invoice, has_many :items
-Item belongs_to :itemizable, polymorphic: true
-Domain & Service has_many :items, as: :itemizable
+Given models:   
+Invoice, has_many :items   
+Item belongs_to :itemizable, polymorphic: true   
+Domain & Service has_many :items, as: :itemizable   
 
 The problem was multiple things:
 
@@ -12,7 +12,7 @@ The problem was multiple things:
 
 Initially, I’ve thought of just doing:
 
-```
+```ruby
   ActiveAdmin.register Invoice do
     form do |f|
       # ...
@@ -27,8 +27,11 @@ Initially, I’ve thought of just doing:
   end
 ```
 
-But this fails because 1) domains and service can share the same id and 2) I have no way to tell what the item was.
-A few hours in and I was going nowhere. It’s surprisingly hard to look for anything related to polymorphic associations on Formtastic. This post gave me an idea however.
+But this fails because   
+1) domains and service can share the same id and    
+2) I have no way to tell what the item was.   
+
+A few hours in and I was going nowhere. It’s surprisingly hard to look for anything related to polymorphic associations on Formtastic. [This post](http://stackoverflow.com/questions/6856851/adding-a-custom-input-field-in-formtastic) gave me an idea however.
 
 So, I’ve thought, why not just hold the id temporarily on an accessor attribute and just do the assignment from a callback before validation kicks in based on which attribute it went into? Raise an error if both were filled up.
 
@@ -40,7 +43,7 @@ Maintenance-wise, everything here would add overhead for every new itemizable mo
 
 Here’s the complete code:
 
-```
+```ruby
   # app/models/invoice.rb
   class Invoice < ActiveRecord::Base 
     has_many :items
