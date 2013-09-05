@@ -1,1 +1,0 @@
-[See this post at stack overflow](http://stackoverflow.com/questions/17447164/activeadmin-formtastic-dynamic-select/17671681#17671681)
