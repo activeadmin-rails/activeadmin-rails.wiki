@@ -72,14 +72,6 @@ Welcome to the Active Admin wiki.
 * [[active_admin_associations|https://github.com/vigetlabs/active_admin_associations]]
 * [[activeadmin-translate|https://github.com/netzpirat/activeadmin-translate]]
 
-### Dependencies
-* [[InheritedResources|https://github.com/josevalim/inherited_resources]]
-* [[Formtastic|https://github.com/justinfrench/formtastic]]
-* [[Devise|https://github.com/plataformatec/devise]]
-* [[Kaminari|https://github.com/amatsuda/kaminari]]
-
 ## Active Admin development
 
-* [[Feature Roadmap]]
 * [[Feature: Multi ORM Planning]]
-* [[Issue queue cleanup]]
