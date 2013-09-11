@@ -11,15 +11,18 @@ This wiki is a work in progress, but can be used as a reference.
 For the items below, assume the following:
 ```ruby
 let(:resource_class) { YourResource }
-let(:resource)       { ActiveAdmin.application.namespaces[:admin].resources[resource_class] }
+let(:all_resources)  { ActiveAdmin.application.namespaces[:admin].resources }
+let(:resource)       { all_resources.find_by_key(resource_class) }
 ```
 
 ### Verify resource name
 `resource.resource_name.should == "YourResource"`
 
 ### Verifying menu display
-`resource.should be_include_in_menu`
-`resource.menu.label.should == "Your Resources"`
+```ruby
+resource.should be_include_in_menu
+resource.menu_item_menu_name.should == "Your Resources"
+```
 
 ### Verifying defined actions for a resource
 `resource.defined_actions.should =~ [:create, :new, :update, :edit, :index, :show, :destroy]`
@@ -28,4 +31,9 @@ let(:resource)       { ActiveAdmin.application.namespaces[:admin].resources[reso
 `resource.scope_to.should == :current_user`
 
 ### Verifying page details
-???
+```ruby
+subject { get :index }
+it { subject.should be_success }
+let(:partial) { "admin/Your Resource/_index" }
+it { subject.should render_template(:partial => partial) }
+```
