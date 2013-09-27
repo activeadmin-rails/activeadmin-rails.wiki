@@ -25,11 +25,6 @@ Welcome to the Active Admin wiki.
 
 ## Third-party
 
-### Integrating with [[CanCan|https://github.com/ryanb/cancan]]
-* [[How to work with cancan]]
-* [[Cancan and existing resource action items (buttons)]]
-* [[Cancan and collection resource action items (buttons)]]
-
 ### Integrating with other gems
 * [[Auditing via paper_trail (change history)]]
 * [[Use Spork]]
