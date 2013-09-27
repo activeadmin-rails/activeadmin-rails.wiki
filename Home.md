@@ -2,7 +2,6 @@ Welcome to the Active Admin wiki.
 
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
-* [[Scoped index resource]]
 * [[How to modify pagination size]]
 * [[Set page title]]
 * [[Preventing Extra Queries on Index Pages]]
