@@ -17,7 +17,6 @@ Welcome to the Active Admin wiki.
 ## Other
 * [[Specifiying locale]]
 * [[Switching locale]]
-* [[Implement a custom decorator]]
 
 ## Third-party
 
