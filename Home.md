@@ -26,7 +26,6 @@ Welcome to the Active Admin wiki.
 * [[How to work with will_paginate]]
 * [[How to work with AASM]]
 * [[How to work with sunspot-solr]]
-* [[How to work with Draper]]
 * [[How to work with acts-as-taggable-on]]
 * [[How to invite users in active admin with devise invitable]]
 
