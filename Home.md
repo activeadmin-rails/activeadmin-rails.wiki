@@ -4,7 +4,6 @@ Welcome to the Active Admin wiki.
 * [[How to add User Accounts for users to administer their personal accounts]]
 * [[How to modify pagination size]]
 * [[Set page title]]
-* [[Preventing Extra Queries on Index Pages]]
 * [[Define a resource inside an engine]]
 
 ## Forms
