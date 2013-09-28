@@ -32,7 +32,6 @@ Welcome to the Active Admin wiki.
 ### Plugins
 * [[activeadmin-mongoid|https://github.com/elia/activeadmin-mongoid]]
 * [[activeadmin-mongomapper|https://github.com/doabit/activeadmin-mongomapper]]
-* [[activeadmin-cancan|https://github.com/11factory/activeadmin-cancan]]
 * [[active_admin_associations|https://github.com/vigetlabs/active_admin_associations]]
 * [[activeadmin-translate|https://github.com/netzpirat/activeadmin-translate]]
 
