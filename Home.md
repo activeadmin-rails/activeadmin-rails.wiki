@@ -23,7 +23,6 @@ Welcome to the Active Admin wiki.
 ### Integrating with other gems
 * [[Auditing via paper_trail (change history)]]
 * [[Use Spork]]
-* [[How to work with will_paginate]]
 * [[How to work with AASM]]
 * [[How to work with sunspot-solr]]
 * [[How to work with acts-as-taggable-on]]
