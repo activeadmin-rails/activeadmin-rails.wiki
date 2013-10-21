@@ -21,12 +21,14 @@ Welcome to the Active Admin wiki.
 ## Third-party
 
 ### Integrating with other gems
+* [[Log in through OAuth providers]]
 * [[Auditing via paper_trail (change history)]]
 * [[Use Spork]]
 * [[How to work with AASM]]
 * [[How to work with sunspot-solr]]
 * [[How to work with acts-as-taggable-on]]
 * [[How to invite users in active admin with devise invitable]]
+
 
 ### Plugins
 * [[activeadmin-mongoid|https://github.com/elia/activeadmin-mongoid]]
