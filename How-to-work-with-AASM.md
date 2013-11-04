@@ -33,8 +33,6 @@ ActiveAdmin.register YourModel do
 end
 ```
 
-
-
 # Here is an alternate way, using controller actions
 assuming you have aasm events defined,
 admin/your_models.rb
@@ -49,7 +47,7 @@ ActiveAdmin.register YourModel  do
       redirect_to admin_collection_object_path(@your_model)
     end
   end
-
+end
 ```
 views/admin/your_model/_show.haml
 
