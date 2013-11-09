@@ -48,7 +48,7 @@ end
 ```ruby
 # app/admin/dashboard.rb
 section "Recently updated content" do
-  table_for Version.order('id desc').limit(20) do # Use PaperTrail::Version if this throws an error
+  table_for Papertrail::Version.order('id desc').limit(20) do # Use PaperTrail::Version if this throws an error
     column "Item" do |v| v.item end
     # column "Item" do |v| link_to v.item, [:admin, v.item] end # Uncomment to display as link
     column "Type" do |v| v.item_type.underscore.humanize end
