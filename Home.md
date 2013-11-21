@@ -35,7 +35,3 @@ Welcome to the Active Admin wiki.
 * [[activeadmin-mongomapper|https://github.com/doabit/activeadmin-mongomapper]]
 * [[active_admin_associations|https://github.com/vigetlabs/active_admin_associations]]
 * [[activeadmin-translate|https://github.com/netzpirat/activeadmin-translate]]
-
-## Active Admin development
-
-* [[Feature: Multi ORM Planning]]
