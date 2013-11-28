@@ -1,3 +1,26 @@
+# Including and Post 0.6.2
+
+The body tag no longer has an active_admin class added to after this change:
+https://github.com/gregbell/active_admin/pull/1952/files
+
+This means that active_admin no longer conflicts with the ckeditor styles.
+
+There are some problems with ckeditor working with the float: left css property set on the labels. 
+
+To quickly bypass this remove the float :
+$(document).ready(function(){
+  if ( $('#ckeditor').length ) 
+    CKEDITOR.replace( 'ckeditor' );
+  if ( $('#ckeditor').prev('label').length ) 
+    $('#ckeditor').prev('label').css('float','none');
+});
+
+You can also add 'margin-left: 20%' to the '#cke_ckeditor' and get close to the default active_admin layout.
+
+These are all hacks, and there are better ways to do this.
+
+# Pre 0.6.2
+
 ### Integration with Ckeditor using the [galetahub/ckeditor](https://github.com/galetahub/ckeditor/) gem:
 Follow the instructions for galetahub/ckeditor (gem, mount in routes and rails generate for your file uploads if wanted), then add the following to /config/initializers/active_admin.rb
 ```ruby
