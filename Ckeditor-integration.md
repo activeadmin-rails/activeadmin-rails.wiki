@@ -1,21 +1,23 @@
 # Including and Post 0.6.2
 
-The body tag no longer has an active_admin class added to after this change:
-https://github.com/gregbell/active_admin/pull/1952/files
+The body tag no longer has an active_admin class added to it, as of this change:
+* https://github.com/gregbell/active_admin/pull/1952/files
 
 This means that active_admin no longer conflicts with the ckeditor styles.
 
-There are some problems with ckeditor working with the float: left css property set on the labels. 
+There are some problems with ckeditor working with the `float: left` css property set on the formtastic labels. 
 
-To quickly bypass this remove the float :
+To quickly bypass this you can remove the float from the label:
+```js
 $(document).ready(function(){
   if ( $('#ckeditor').length ) 
     CKEDITOR.replace( 'ckeditor' );
   if ( $('#ckeditor').prev('label').length ) 
     $('#ckeditor').prev('label').css('float','none');
 });
+```
 
-You can also add 'margin-left: 20%' to the '#cke_ckeditor' and get close to the default active_admin layout.
+You can also add `margin-left: 20%` to the replacement tag `#cke_ckeditor` and get close to the default active_admin layout.
 
 These are all hacks, and there are better ways to do this.
 
