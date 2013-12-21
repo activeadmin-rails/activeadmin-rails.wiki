@@ -56,11 +56,43 @@ end
 
 #### ActiveAdmin::DSL
 
-* `action_item`
+* `action_item(options = {}, &block)`
+
+Adds a new action link to the resource (top bar). Available options: `:only`, `:except`, `:if`. For :if option you can pass block/lambda or string/symbol (name of method). :except and :only can symbol or array of symbols.
+
+```ruby
+action_item :only => :show, :if => :not_approved? do
+  link_to('Approve', [:approve, :admin, resource])
+end
+```
+
+Block passed to `action_item` will be executed once for page. If it "show" page - you can use `resource` variable. If you want to make custom controller action, make sure this route defined. You can use `member_action` and `collection_action` to define custom controller actions. Block executing inside `ActiveAdmin::Views::ActionItems` instance. [rdoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:action_item)
+
 * `config`
 * `include`
 * `navigation_menu`
-* `batch_action`
+* `batch_action(title, options = {}, &block)`
+
+Main article about [batch actions](http://www.activeadmin.info/docs/9-batch-actions.html).
+Add a new batch action item to the resource. By default batch_actions are enabled, and you need to make `selectable_column` in index page. To disable batch actions, put `config.batch_actions = false`.
+
+Available options: `:if`, `:sort_order`, `:confirm`, also can pass `false` to remove action.
+
+```ruby
+batch_action :flag do |selection|
+  Post.find(selection).each { |p| p.flag! }
+  redirect_to collection_path, :notice => "Posts flagged!"
+end
+
+batch_action :destroy, false
+
+index do
+  selectable_column
+  # ..
+end
+```
+[rdoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:batch_action)
+
 * `controller`
 * `run_registration_block`
 * `breadcrumb`
