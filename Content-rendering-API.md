@@ -56,7 +56,7 @@ end
 
 #### ActiveAdmin::DSL
 
-* `action_item(options = {}, &block)`
+* **`action_item(options = {}, &block)`**
 
 Adds a new action link to the resource (top bar). Available options: `:only`, `:except`, `:if`. For :if option you can pass block/lambda or string/symbol (name of method). :except and :only can symbol or array of symbols.
 
@@ -71,9 +71,10 @@ Block passed to `action_item` will be executed once for page. If it "show" page 
 * `config`
 * `include`
 * `navigation_menu`
-* `batch_action(title, options = {}, &block)`
+* **`batch_action(title, options = {}, &block)`**
 
 Main article about [batch actions](http://www.activeadmin.info/docs/9-batch-actions.html).
+
 Add a new batch action item to the resource. By default batch_actions are enabled, and you need to make `selectable_column` in index page. To disable batch actions, put `config.batch_actions = false`.
 
 Available options: `:if`, `:sort_order`, `:confirm`, also can pass `false` to remove action.
@@ -98,7 +99,17 @@ end
 * `breadcrumb`
 * `decorate_with`
 * `menu`
-* `sidebar`
+* **`sidebar(name, options = {}, &block)`**
+
+Add extra block (panel) to sidebar area. It will be shown on all pages by default. On index page it will appear below filters section. Reflect to class `ActiveAdmin::SidebarSection`. For title can be localised, see source code below.
+
+```ruby
+def title
+  I18n.t("active_admin.sidebars.#{name.to_s}", :default => name.to_s.titlecase)
+end
+```
+
+Available options: `:partial`, `:icon`, `:only`, `:except`, `:if`
 
 #### ActiveAdmin::Filters::DSL
 
