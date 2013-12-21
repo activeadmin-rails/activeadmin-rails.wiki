@@ -66,7 +66,7 @@ action_item :only => :show, :if => :not_approved? do
 end
 ```
 
-Block passed to `action_item` will be executed once for page. If it "show" page - you can use `resource` variable. If you want to make custom controller action, make sure this route defined. You can use `member_action` and `collection_action` to define custom controller actions. Block executing inside `ActiveAdmin::Views::ActionItems` instance. [rdoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:action_item)
+Block passed to `action_item` will be executed once for page. If it "show" page - you can use `resource` variable. If you want to make custom controller action, make sure this route defined. You can use `member_action` and `collection_action` to define custom controller actions. Block executing inside `ActiveAdmin::Views::ActionItems` instance. [RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:action_item)
 
 * `config`
 * `include`
@@ -92,7 +92,7 @@ index do
   # ..
 end
 ```
-[rdoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:batch_action)
+[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:batch_action)
 
 * `controller`
 * `run_registration_block`
@@ -109,7 +109,9 @@ def title
 end
 ```
 
-Available options: `:partial`, `:icon`, `:only`, `:except`, `:if`
+Available options: `:partial`, `:icon`, `:only`, `:except`, `:if`.
+
+[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:sidebar)
 
 #### ActiveAdmin::Filters::DSL
 
