@@ -56,7 +56,7 @@ end
 
 #### ActiveAdmin::DSL
 
-* **`action_item(options = {}, &block)`**
+##### **`action_item(options = {}, &block)`**
 
 Adds a new action link to the resource (top bar). Available options: `:only`, `:except`, `:if`. For :if option you can pass block/lambda or string/symbol (name of method). :except and :only can symbol or array of symbols.
 
@@ -66,7 +66,13 @@ action_item :only => :show, :if => :not_approved? do
 end
 ```
 
-Block passed to `action_item` will be executed once for page. If it "show" page - you can use `resource` variable. If you want to make custom controller action, make sure this route defined. You can use `member_action` and `collection_action` to define custom controller actions. Block executing inside `ActiveAdmin::Views::ActionItems` instance. [RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:action_item)
+Block passed to `action_item` will be executed once for page. If it "show" page - you can use `resource` variable. If you want to make custom controller action, make sure this route defined. You can use `member_action` and `collection_action` to define custom controller actions. Block executing inside `ActiveAdmin::Views::ActionItems` instance.
+
+To disable several actions use:
+```ruby
+actions :all, :except => [:new, :destroy]
+```
+[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:action_item)
 
 * `config`
 * `include`
