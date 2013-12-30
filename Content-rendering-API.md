@@ -40,7 +40,11 @@ end
 ```
 Becomes: `Admin::DashboardController` inherited from `ActiveAdmin::PageController`
 
-### DSLs
+##### How to extend?
+
+For pages you can extend `ActiveAdmin::PageController` and for resource controllers -- `ActiveAdmin::ResourceController`.
+
+## DSLs
 
 There is several types of DSLs in active admin.
 
@@ -54,9 +58,9 @@ end
 * `ActiveAdmin::Filters::DSL`
 * `ActiveAdmin::DSL`
 
-#### ActiveAdmin::DSL
+### ActiveAdmin::DSL
 
-##### **`action_item(options = {}, &block)`**
+#### **`action_item(options = {}, &block)`**
 
 Adds a new action link to the resource (top bar). Available options: `:only`, `:except`, `:if`. For :if option you can pass block/lambda or string/symbol (name of method). :except and :only can symbol or array of symbols.
 
@@ -74,10 +78,10 @@ actions :all, :except => [:new, :destroy]
 ```
 [RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:action_item)
 
-* `config`
-* `include`
-* `navigation_menu`
-* **`batch_action(title, options = {}, &block)`**
+#### **`config`**
+#### **`include`**
+#### **`navigation_menu`**
+#### **`batch_action(title, options = {}, &block)`**
 
 Main article about [batch actions](http://www.activeadmin.info/docs/9-batch-actions.html).
 
@@ -100,12 +104,12 @@ end
 ```
 [RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:batch_action)
 
-* `controller`
-* `run_registration_block`
-* `breadcrumb`
-* `decorate_with`
-* `menu`
-* **`sidebar(name, options = {}, &block)`**
+#### **`controller`**
+#### **`run_registration_block`**
+#### **`breadcrumb`**
+#### **`decorate_with`**
+#### **`menu`**
+#### **`sidebar(name, options = {}, &block)`**
 
 Add extra block (panel) to sidebar area. It will be shown on all pages by default. On index page it will appear below filters section. Reflect to class `ActiveAdmin::SidebarSection`. For title can be localised, see source code below.
 
@@ -121,9 +125,9 @@ Available options: `:partial`, `:icon`, `:only`, `:except`, `:if`.
 
 #### ActiveAdmin::Filters::DSL
 
-* `filter`
-* `preserve_default_filters!`
-* `remove_filter`
+#### **`filter`**
+#### **`preserve_default_filters!`**
+#### **`remove_filter`**
 
 #### ActiveAdmin::ResourceDSL
 
