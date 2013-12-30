@@ -207,8 +207,56 @@ end
 ```
 
 ---
-#### `include`
-#### `navigation_menu`
+#### `include(mod)`
+
+Include a module with this resource. The modules's `included` method is called with the instance of the `ActiveAdmin::DSL` passed into it.
+
+eg:
+```ruby
+module HelpSidebar
+
+  def self.included(dsl)
+    dsl.sidebar "Help" do
+      "Call us for Help"
+    end
+  end
+
+end
+
+ActiveAdmin.register Post do
+  include HelpSidebar
+end
+```
+
+[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL#include-instance_method)
+---
+
+#### `navigation_menu(menu_name = nil, &block)`
+
+Set the name of the navigation menu to display. This is mainly used in conjuction with the `#belongs_to` functionality.
+
+Pass a block returning the name of a menu you want rendered for the request, being executed in the context of the controller
+
+Parameters:
+menu_name (Symbol) (defaults to: nil) — The name of the menu to display as the global navigation when viewing this resource. Defaults to a menu named `:default`.
+
+```ruby
+ActiveAdmin.register Ticket do
+  belongs_to :project
+  navigation_menu :project
+end
+
+ActiveAdmin.register Milestone do
+  belongs_to :project
+  navigation_menu :project
+end
+```
+[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL#navigation_menu-instance_method)
+
+TODO: describe difference with `menu :parent`
+
+---
+
 #### `batch_action(title, options = {}, &block)`
 
 Main article about [batch actions](http://www.activeadmin.info/docs/9-batch-actions.html).
