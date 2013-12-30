@@ -227,8 +227,8 @@ ActiveAdmin.register Post do
   include HelpSidebar
 end
 ```
-
 [RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL#include-instance_method)
+
 ---
 
 #### `navigation_menu(menu_name = nil, &block)`
