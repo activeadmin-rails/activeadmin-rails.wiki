@@ -40,9 +40,11 @@ end
 ```
 Becomes: `Admin::DashboardController` inherited from `ActiveAdmin::PageController`
 
-##### How to extend?
+#### How to extend?
 
 For pages you can extend `ActiveAdmin::PageController` and for resource controllers -- `ActiveAdmin::ResourceController`.
+
+----
 
 ## DSLs
 
@@ -78,6 +80,8 @@ actions :all, :except => [:new, :destroy]
 ```
 [RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:action_item)
 
+----
+
 #### **`config`**
 #### **`include`**
 #### **`navigation_menu`**
@@ -104,6 +108,8 @@ end
 ```
 [RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:batch_action)
 
+----
+
 #### **`controller`**
 #### **`run_registration_block`**
 #### **`breadcrumb`**
@@ -123,7 +129,9 @@ Available options: `:partial`, `:icon`, `:only`, `:except`, `:if`.
 
 [RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:sidebar)
 
-#### ActiveAdmin::Filters::DSL
+----
+
+### ActiveAdmin::Filters::DSL
 
 #### **`filter`**
 #### **`preserve_default_filters!`**
