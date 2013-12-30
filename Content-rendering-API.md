@@ -83,6 +83,130 @@ actions :all, :except => [:new, :destroy]
 ----
 
 #### `config`
+
+The instance of `ActiveAdmin::Resource` that's being registered currently. You can use this within your registration blocks to modify options:
+
+```ruby
+ActiveAdmin.register Post do
+  config.sort_order = "id_desc"
+
+  config.belongs_to(target, options = {})
+  config.belongs_to?
+  config.belongs_to_config
+
+  config.clear_collection_actions!
+  config.clear_member_actions!
+  config.decorator_class
+  config.defined_actions
+  config.resource_class_name
+  config.namespace
+  config.member_actions
+  config.breadcrumb
+  config.collection_actions
+  config.csv_builder
+  config.decorator_class_name
+  config.dsl
+
+  # from ActiveAdmin::BatchActions::ResourceExtension
+  config.add_batch_action
+  config.batch_actions
+  config.clear_batch_actions!
+  config.add_default_batch_action
+  config.batch_actions=
+  config.batch_action_path
+  config.batch_actions_enabled?
+  config.remove_batch_action 
+
+  # from ActiveAdmin::Comments::ResourceHelper
+  config.comments?
+
+  # from ActiveAdmin::Filters::ResourceExtension
+  config.add_filter
+  config.filters_enabled?
+  config.add_filters_sidebar_section
+  config.filters_sidebar_section
+  config.default_association_filters
+  config.default_content_filters
+  config.preserve_default_filters!
+  config.default_filters
+  config.preserve_default_filters?
+  config.filter_lookup
+  config.remove_filter
+  config.filters
+  config.reset_filters!
+  config.filters=
+
+  # from ActiveAdmin::Resource::Routes
+  config.route_collection_path
+  config.route_instance_path
+  config.route_prefix
+  config.route_uncountable?
+
+  # from ActiveAdmin::Resource::Sidebars
+  config.clear_sidebar_sections!
+  config.sidebar_sections?
+  config.sidebar_sections
+  config.sidebar_sections_for
+
+  # from ActiveAdmin::Resource::ScopeTo
+  config.scope_to
+  config.scope_to_association_method
+  config.scope_to_method
+  config.scope_to?
+  config.scope_to_config
+
+  # from ActiveAdmin::Resource::Scopes
+  config.default_scope
+  config.get_scope_by_id
+  config.scope
+  config.scopes
+
+  # from ActiveAdmin::Resource::Pagination
+  config.paginate
+  config.paginate=
+  config.per_page
+  config.per_page=
+
+  # from ActiveAdmin::Resource::PagePresenters
+  config.default_index_class
+  config.get_page_presenter
+  config.set_index_presenter
+  config.find_index_class
+  config.page_presenters
+  config.set_page_presenter
+
+  # from ActiveAdmin::Resource::Naming
+  config.plural_resource_label
+  config.resource_label
+  config.resource_name
+
+  # from ActiveAdmin::Resource::Menu
+  config.add_to_menu
+  config.menu_item
+  config.navigation_menu
+  config.default_menu_options
+  config.menu_item_options
+  config.navigation_menu_name
+  config.include_in_menu?
+  config.menu_item_options=
+  config.navigation_menu_name=
+
+  # from ActiveAdmin::Resource::Controllers
+  config.controller
+  config.controller_name
+
+  # from ActiveAdmin::Resource::ActionItems
+  config.action_items
+  config.action_items_for
+  config.add_default_action_items
+  config.action_items?
+  config.add_action_item
+  config.clear_action_items!
+
+end
+```
+
+---
 #### `include`
 #### `navigation_menu`
 #### `batch_action(title, options = {}, &block)`
