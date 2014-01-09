@@ -3,7 +3,7 @@ To show a preview of a form image, use the :hint form parameter, like so (thank 
 ```
 
 f.inputs "Attachment", :multipart => true do 
-  f.input :cover_page, :as => :file, :hint => f.template.image_tag(f.object.image.url) 
+  f.input :cover_page, :as => :file, :hint => f.template.image_tag(f.object.cover_page.url) 
   f.input :cover_page_cache, :as => :hidden 
 end
 ```
@@ -12,7 +12,7 @@ Of course you can still do all the processing you are used to from PaperClip or 
 ```
 
 f.inputs "Attachment", :multipart => true do 
-  f.input :cover_page, :as => :file, :hint => f.template.image_tag(f.object.image.url(:thumb)) 
+  f.input :cover_page, :as => :file, :hint => f.template.image_tag(f.object.cover_page.url(:thumb)) 
   f.input :cover_page_cache, :as => :hidden 
 end
 ```
