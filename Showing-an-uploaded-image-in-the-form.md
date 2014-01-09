@@ -16,4 +16,14 @@ f.inputs "Attachment", :multipart => true do
 end
 ```
 
+Also you can prevent error if image not uploaded yet:
+
+```ruby
+f.inputs "Attachment", :multipart => true do 
+  f.input :cover_page, :as => :file, :hint => f.object.cover_page.present? \
+    ? f.template.image_tag(f.object.cover_page.url(:thumb))
+    : f.template.content_tag(:span, "no cover page yet")
+  f.input :cover_page_cache, :as => :hidden 
+end
+```
 Remember the _cache input field to get previews in non-saved records with e.g. CarrierWave. See Ryans [Railscast on CarrierWave](http://railscasts.com/episodes/253-carrierwave-file-uploads) for more information
