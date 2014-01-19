@@ -12,7 +12,7 @@ For the items below, assume the following:
 ```ruby
 let(:resource_class) { YourResource }
 let(:all_resources)  { ActiveAdmin.application.namespaces[:admin].resources }
-let(:resource)       { all_resources.find_by_key(resource_class) }
+let(:resource)       { all_resources[resource_class] }
 ```
 
 ### Verify resource name
