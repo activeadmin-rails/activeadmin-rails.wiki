@@ -32,3 +32,13 @@ ActiveAdmin.register Post do
   end
 end
 ```
+
+Or, for all pages at once do this (from [#2891](https://github.com/gregbell/active_admin/pull/2891)):
+
+```ruby
+ActiveAdmin.register Post do
+  controller do
+    before_filter { @page_title = "#{current_user} Posts" }
+  end
+end
+```
