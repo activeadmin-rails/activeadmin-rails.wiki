@@ -5,6 +5,7 @@ Welcome to the Active Admin wiki.
 * [[How to modify pagination size]]
 * [[Set page title]]
 * [[Define a resource inside an engine]]
+* [[How to display the version tag and commit hash of the currently deployed source on the dashboard]]
 
 ## Forms
 * [[Form Partial Tricks]]
