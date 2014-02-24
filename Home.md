@@ -18,6 +18,7 @@ Welcome to the Active Admin wiki.
 ## Other
 * [[Specifiying locale]]
 * [[Switching locale]]
+* [[Include javascript before the rest of the active_admin javascripts]]
 
 ## Third-party
 
