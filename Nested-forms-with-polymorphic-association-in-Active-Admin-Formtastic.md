@@ -108,3 +108,49 @@ Here’s the complete code:
     end
   end
 ```
+
+
+### Other possibility would be
+
+```ruby
+  ActiveAdmin.register Invoice do
+    form do |f|
+      # ...
+      f.has_many :items do |item|
+        item.input :itemizable_identifier, collection: (Domain.all + Service.all).map { |i| [ i.name, "#{i.class.to_s}-#{i.id}"] }
+        item.input :quantity
+        item.input :price_per_piece
+      end
+
+      f.actions
+    end
+  end
+```
+
+```ruby
+  # app/models/item.rb
+  class Item < ActiveRecord::Base
+
+    ...
+
+    belongs_to :itemizable, polymorphic: true
+
+    validates :itemizable, presence: true
+
+    ...
+
+    attr_accessible :itemizable_identifier
+
+    def itemizable_identifier
+      "#{itemizable.class.to_s}-#{itemizable.id}"
+    end
+
+    def itemizable_identifier=(itemizable_data)
+      if itemizable_data.present?
+        itemizable_data = itemizable_data.split('-')
+        self.itemizable_type = itemizable_data[0]
+        self.itemizable_id = itemizable_data[1]
+      end
+    end
+
+```
