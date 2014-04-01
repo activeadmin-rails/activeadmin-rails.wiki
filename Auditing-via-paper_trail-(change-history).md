@@ -49,11 +49,11 @@ end
 # app/admin/dashboard.rb
 section "Recently updated content" do
   table_for PaperTrail::Version.order('id desc').limit(20) do # Use PaperTrail::Version if this throws an error
-    column "Item" do |v| v.item end
-    # column "Item" do |v| link_to v.item, [:admin, v.item] end # Uncomment to display as link
-    column "Type" do |v| v.item_type.underscore.humanize end
-    column "Modified at" do |v| v.created_at.to_s :long end
-    column "Admin" do |v| link_to AdminUser.find(v.whodunnit).email, admin_admin_user_path(AdminUser.find(v.whodunnit)) end
+    column "Item" { |v| v.item }
+    # column "Item" { |v| link_to v.item, [:admin, v.item] } # Uncomment to display as link
+    column "Type" { |v| v.item_type.underscore.humanize }
+    column "Modified at" { |v| v.created_at.to_s :long }
+    column "Admin" { |v| link_to AdminUser.find(v.whodunnit).email, [:admin, AdminUser.find(v.whodunnit)] }
   end
 end
 ```
