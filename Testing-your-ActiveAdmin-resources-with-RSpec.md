@@ -21,7 +21,6 @@ let(:resource)       { all_resources[resource_class] }
 ### Verifying menu display
 ```ruby
 resource.should be_include_in_menu
-resource.menu_item_menu_name.should == "Your Resources"
 ```
 
 ### Verifying defined actions for a resource
