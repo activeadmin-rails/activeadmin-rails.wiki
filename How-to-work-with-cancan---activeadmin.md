@@ -12,7 +12,6 @@ Install cancan gem
 
    UnCommnet this line
    #config.authentication_method = :authenticate_admin_user!
-**  config.authentication_method = :authenticate_admin_user!**
 
 
 5.**rake db:migrate**
