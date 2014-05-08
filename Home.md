@@ -19,6 +19,7 @@ Welcome to the Active Admin wiki.
 * [[Specifiying locale]]
 * [[Switching locale]]
 * [[Include javascript before the rest of the active_admin javascripts]]
+* [[Monkey patching ActiveAdmin internals to display images by default in tables, forms, and shows]]
 
 ## Third-party
 
