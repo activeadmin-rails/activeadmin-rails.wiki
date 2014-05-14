@@ -11,7 +11,7 @@ ActiveAdmin.register Post do
     # ...
   end
   # execute some code
-  show :title => proc{ post.title } do
+  show :title => proc{|post| post.title } do
      # ...
   end
   # Custom actions
