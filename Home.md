@@ -16,7 +16,6 @@ Welcome to the Active Admin wiki.
 * [[Combine datetime picker with active_admin]]
 
 ## Other
-* [[Specifiying locale]]
 * [[Switching locale]]
 * [[Include javascript before the rest of the active_admin javascripts]]
 * [[Monkey patching ActiveAdmin internals to display images by default in tables, forms, and shows]]
