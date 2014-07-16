@@ -154,3 +154,48 @@ Here’s the complete code:
     end
 
 ```
+
+### Other possibility with a twist and support for UUID
+
+```ruby
+  ActiveAdmin.register Invoice do
+    form do |f|
+      # ...
+      f.has_many :items do |item|
+        item.input :itemizable_identifier, collection: (Domain.all + Service.all).map { |i| [ i.name, "#{i.class}-#{i.id}"] }
+        item.input :quantity
+        item.input :price_per_piece
+      end
+
+      f.actions
+    end
+  end
+```
+
+```ruby
+  # app/models/item.rb
+  class Item < ActiveRecord::Base
+
+    ...
+
+    belongs_to :itemizable, polymorphic: true
+
+    validates :itemizable, presence: true
+
+    ...
+
+    attr_accessible :itemizable_identifier
+
+    def itemizable_identifier
+      "#{itemizable.class}-#{itemizable.id}"
+    end
+
+    def itemizable_identifier=(itemizable_data)
+      return unless itemizable_data.present?
+      match = itemizable_data.match(/^(?<itemizable_type>Domain|Service)-(?<itemizable_id>.*)$/)
+      return unless match
+      self.itemizable_id = match[:itemizable_id]
+      self.itemizable_type = match[:itemizable_type]
+    end
+
+```
