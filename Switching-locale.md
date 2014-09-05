@@ -32,12 +32,20 @@ Let's add a menu for selecting languages in ```active_admin.rb```:
   end
 ```
 
-Prefix url with the locale in ```routes.rb```:
+Prefix url with the locale in `routes.rb`:
 
 ```ruby
   scope ":locale", :path_prefix => '/:locale' do
     ActiveAdmin.routes(self)
   end
+```
+
+Edit: I had to use this syntax instead for a rails 4 app
+
+```ruby
+scope ':locale', locale: I18n.locale do
+  ActiveAdmin.routes(self)
+end 
 ```
 
 You now have an active admin app that persists locale between queries and permits the user to choose his locale.
