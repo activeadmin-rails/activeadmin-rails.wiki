@@ -27,5 +27,3 @@ f.inputs "Attachment", :multipart => true do
 end
 ```
 Remember the `:image_cache` input to get previews in non-saved records with e.g. CarrierWave. See Ryan's [Railscast on CarrierWave](http://railscasts.com/episodes/253-carrierwave-file-uploads) for more information.
-
-In CarrierWave you must add `:image_cache` to the attr_accessible list as necessary.
