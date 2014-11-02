@@ -43,7 +43,7 @@ Prefix url with the locale in `routes.rb`:
 Edit: I had to use this syntax instead for a rails 4 app
 
 ```ruby
-scope ':locale', locale: I18n.locale do
+scope ':locale', defaults: { locale: I18n.locale } do
   ActiveAdmin.routes(self)
 end 
 ```
