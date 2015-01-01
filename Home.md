@@ -26,7 +26,6 @@ Welcome to the Active Admin wiki.
 * [[Auditing via paper_trail (change history)]]
 * [[Use Spork]]
 * [[How to work with AASM]]
-* [[How to work with sunspot-solr]]
 * [[How to work with acts-as-taggable-on]]
 * [[How to Add In Page Editing Using Gem 'Best in Place']]
 * [[How to invite users in active admin with devise invitable]]
