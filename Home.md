@@ -2,7 +2,6 @@ Welcome to the Active Admin wiki.
 
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
-* [[How to modify pagination size]]
 * [[Set page title]]
 * [[Define a resource inside an engine]]
 * [[How to display the version tag and commit hash of the currently deployed source on the dashboard]]
