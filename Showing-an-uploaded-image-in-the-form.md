@@ -2,7 +2,7 @@ To show a preview of a form image, use the :hint form parameter, like so (thank 
 
 ```ruby
 f.inputs "Attachment", :multipart => true do 
-  f.input :cover_page, :as => :file, :hint => f.template.image_tag(f.object.cover_page.url) 
+  f.input :cover_page, :as => :file, :hint => image_tag(f.object.cover_page.url) 
   f.input :cover_page_cache, :as => :hidden 
 end
 ```
@@ -11,7 +11,7 @@ Of course you can still do all the processing you are used to from PaperClip or 
 
 ```ruby
 f.inputs "Attachment", :multipart => true do 
-  f.input :cover_page, :as => :file, :hint => f.template.image_tag(f.object.cover_page.url(:thumb)) 
+  f.input :cover_page, :as => :file, :hint => image_tag(f.object.cover_page.url(:thumb)) 
   f.input :cover_page_cache, :as => :hidden 
 end
 ```
@@ -21,8 +21,8 @@ Also you can prevent error if image not uploaded yet:
 ```ruby
 f.inputs "Attachment", :multipart => true do 
   f.input :cover_page, :as => :file, :hint => f.object.cover_page.present? \
-    ? f.template.image_tag(f.object.cover_page.url(:thumb))
-    : f.template.content_tag(:span, "no cover page yet")
+    ? image_tag(f.object.cover_page.url(:thumb))
+    : content_tag(:span, "no cover page yet")
   f.input :cover_page_cache, :as => :hidden 
 end
 ```
