@@ -27,7 +27,7 @@ class ApplicationController < ActionController::Base
   protected
 
   def user_for_paper_trail
-    admin_user_signed_in? ? current_admin_user : 'Unknown user'
+    admin_user_signed_in? ? current_admin_user.try(:id) : 'Unknown user'
   end
   # ...
 end
@@ -106,7 +106,7 @@ then create the partial in `app/views/layouts/_version.html.erb` with this:
   <b>Created At:</b>
   <%= @versions.last.created_at%>
   <br>
-  <b>Admin</b>: <%= @versions.last.whodunnit %>
+  <b>Admin</b>: <%= AdminUser.find(@versions.last.whodunnit).email %>
   <br>
   <% if @versions.length.to_i > 1 %>
     <% if params[:version].to_i > 1 || !params[:version] %>
@@ -120,7 +120,7 @@ then create the partial in `app/views/layouts/_version.html.erb` with this:
       <%= @versions[(params[:version].to_i - 1)].created_at %>
       <br>
       <b>Admin</b>:
-      <%= @versions[(params[:version].to_i - 1)].whodunnit %>
+      <%= AdminUser.find(@versions[(params[:version].to_i - 1)].whodunnit).email %>
       <br>
 
       <%= link_to "Go to current version"%>
