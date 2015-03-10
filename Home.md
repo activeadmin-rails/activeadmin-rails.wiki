@@ -41,4 +41,5 @@ Welcome to the Active Admin wiki.
 * [[activeadmin-axlsx|https://github.com/randym/activeadmin-axlsx]]
 * [[activeadmin-sortable-tree|https://github.com/nebirhos/activeadmin-sortable-tree]]
 * [[activeadmin-globalize3|https://github.com/stefanoverna/activeadmin-globalize3]]
+* [[active_admin_jcrop|https://github.com/Ricardonacif/active_admin_jcrop]]
 * [[Even more...|https://github.com/search?q=active_admin+activeadmin&type=Repositories]]
