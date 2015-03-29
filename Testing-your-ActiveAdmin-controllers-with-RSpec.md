@@ -1,5 +1,3 @@
-# Testing your ActiveAdmin controllers with RSpec
-
 ## The problem
 
 During the creation of the gem [ActiveTrail](github.com/fernandes/activetrail) integrating ActiveAdmin with Trailblazer the controller was customized, something like this:
