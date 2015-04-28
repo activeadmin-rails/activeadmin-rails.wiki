@@ -62,7 +62,7 @@ If you prefer to use the native Ckeditor directly (without a gem) [http://ckedit
     
     var CKEDITOR_BASEPATH = '/assets/ckeditor/';
 
-You can then override the ckeditor defaults, by adding the corresponding files to you app/assets, such as app/assets/javascripts/config.js and app/assets/stylesheets/contents.css
+You can then override the ckeditor defaults, by adding the corresponding files to your app/assets, such as app/assets/javascripts/config.js and app/assets/stylesheets/contents.css
 
 One major caveat, the body.active_admin style (as in  < body class="active_admin" > ) bashes the cke styles in the toolbar. The only workaround I could find (so far) is to copy all the .css files from the skins (e.g. ckeditor/skins/moono/*.css to app/assets/stylesheets/ckeditor/skins/moono/*.css.scss , renaming them scss and then editing each file, wrapping the content with 
 ```scss
