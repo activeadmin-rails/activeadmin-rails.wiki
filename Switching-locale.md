@@ -12,7 +12,7 @@ You set a default locale in a before filter by adding the following lines to ```
     { :locale => I18n.locale }
   end
 ```
-or follow [Specifying locale](https://github.com/activeadmin/activeadmin/wiki/Specifying-locale)
+or follow the [Specifying locale guide.](https://github.com/activeadmin/activeadmin/wiki/Specifying-locale)
 
 Let's add a menu for selecting languages in ```active_admin.rb```:
 
@@ -40,7 +40,7 @@ Prefix url with the locale in `routes.rb`:
   end
 ```
 
-Edit: I had to use this syntax instead for a rails 4 app
+Edit: For a rails 4, use this instead:
 
 ```ruby
 scope ':locale', defaults: { locale: I18n.locale } do
@@ -50,19 +50,21 @@ end
 
 You now have an active admin app that persists locale between queries and permits the user to choose his locale.
 
-_Anyway you will notice that all links keep the default locale of your app._  
+__You will notice, however, that all links keep the default locale of your app.__  
 
 You set the default locale in ```application.rb```:
 ```ruby
  config.before_configuration do
-      I18n.load_path += Dir[Rails.root.join('config', 'locales', '*.{rb,yml}').to_s]
-      I18n.default_locale = :en
-      I18n.reload!
+    I18n.load_path += Dir[Rails.root.join('config', 'locales', '*.{rb,yml}').to_s]
+    I18n.default_locale = :en
+    I18n.reload!
  end
 ```
 
-You can override this default locale in links in you active admin pages by passing the locale.
-The example below reproduce the default actions of active admin including cancan authorization and the locale selected by the user. Let's say we have a AA page ```customers.rb```:
+You can override this default locale by passing the locale to all `_path` methods.
+
+The example below reproduces the default actions of active admin including cancan authorization and the locale selected by the user. Let's say we have a AA page ```customers.rb```:
+
 ```ruby
 ActiveAdmin.register Customer do
   menu :priority => 2, url: ->{ app_customers_path(locale: I18n.locale) } # Pass the locale to the menu link
