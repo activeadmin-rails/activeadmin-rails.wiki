@@ -36,7 +36,7 @@ form do |f|
     f.input :foo
     f.input :bar, :as => :ckeditor
   end
-  f.buttons
+  f.actions
 end
 ```
 And your almost done, you can now use Ckeditor in active_admin, however everyone who manages to access Ckeditor can browse CKeditor uploads and add to them. galetahub/Ckeditor has methods to restrict acces using CanCan, I advise you read through the documentation of CanCan integration both for Ckeditor and Active Admin to make this work.
