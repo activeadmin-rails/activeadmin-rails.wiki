@@ -199,3 +199,81 @@ Here’s the complete code:
     end
 
 ```
+
+### Create polymorphic child with custom form
+
+I needed to create any posible polymorphic one-to-one child, each with it's different sub-form, here's what i came with.
+
+```ruby
+   # app/models/item.rb
+  class Item < ActiveRecord::Base
+
+    ...
+
+    belongs_to :itemizable, polymorphic: true
+
+    accepts_nested_attributes_for :itemizable
+
+    ITEMIZABLE_TYPES = %w(Domain Service)
+
+    def build_itemizable(params)
+      raise "Unknown itemizable_type: #{itemizable_type}" unless ITEMIZABLE_TYPES.include?(itemizable_type)
+      self.itemizable = itemizable_type.constantize.new(params)
+    end
+```
+
+```scss
+   # app/assets/stylesheets/active_admin.css.scss
+   .polyform {display: none}
+```
+
+```coffee
+   # app/assets/javascripts/active_admin.js.coffee
+    ready = ->
+      $(".polyselect").on "change", ->
+        $('.polyform').hide()
+        $('#' + $(@).val() + '_poly').show()
+    
+      $('.polyform').first().parent('form').on "submit", (e) ->
+        $('.polyform').each (index, element) =>
+          $e = $(element)
+          if $e.css('display') != 'block'
+            $e.remove()
+    
+    $(document).ready(ready)
+    $(document).on('page:load', ready)
+```
+
+```ruby
+    # app/admin/item.rb
+
+   permit_params :itemizable_type, :itemizable_id, itemizable_attributes: [:all, :posible, :permitted, :fields]
+
+   form do |f|
+
+   ...
+
+     f.inputs 'Type' do
+       f.input :itemizable_type, input_html: {class: 'polyselect'},
+         collection: Item::ITEMIZABLE_TYPES
+     end
+ 
+     f.inputs 'Domain', for: [:itemizable, f.object.itemizable || Domain.new],
+       id: 'Domain_poly', class: 'inputs polyform' do |fc|
+       fc.input :this
+       fc.input :posible
+       fc.input :child
+       fc.input :fields
+    end
+
+    ...
+    end
+
+   controller do
+     def create
+       @tramo = Tramo.new permitted_params[:tramo]
+       if @tramo.save
+         redirect_to collection_path
+       end
+     end
+   end
