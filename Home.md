@@ -13,6 +13,7 @@ Welcome to the Active Admin wiki.
 * [[Nested model form image upload]]
 * [[CKEditor integration]]
 * [[Combine datetime picker with active_admin]]
+* [[Change datepicker I18n]]
 
 ## Other
 * [[Switching locale]]
