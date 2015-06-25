@@ -227,7 +227,7 @@ ActiveAdmin.register Post do
   include HelpSidebar
 end
 ```
-[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL#include-instance_method)
+[RDoc](http://rdoc.info/github/activeadmin/activeadmin/master/ActiveAdmin/DSL#include-instance_method)
 
 ---
 
@@ -251,7 +251,7 @@ ActiveAdmin.register Milestone do
   navigation_menu :project
 end
 ```
-[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL#navigation_menu-instance_method)
+[RDoc](http://rdoc.info/github/activeadmin/activeadmin/master/ActiveAdmin/DSL#navigation_menu-instance_method)
 
 TODO: describe difference with `menu :parent`
 
@@ -278,7 +278,7 @@ index do
   # ..
 end
 ```
-[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:batch_action)
+[RDoc](http://rdoc.info/github/activeadmin/activeadmin/master/ActiveAdmin/DSL:batch_action)
 
 ----
 
@@ -299,7 +299,7 @@ end
 
 Available options: `:partial`, `:icon`, `:only`, `:except`, `:if`.
 
-[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:sidebar)
+[RDoc](http://rdoc.info/github/activeadmin/activeadmin/master/ActiveAdmin/DSL:sidebar)
 
 ----
 
