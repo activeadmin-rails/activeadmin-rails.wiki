@@ -78,7 +78,7 @@ To disable several actions use:
 ```ruby
 actions :all, :except => [:new, :destroy]
 ```
-[RDoc](http://rdoc.info/github/gregbell/active_admin/master/ActiveAdmin/DSL:action_item)
+[RDoc](http://rdoc.info/github/activeadmin/activeadmin/master/ActiveAdmin/DSL:action_item)
 
 ----
 
