@@ -74,14 +74,14 @@ Here’s the complete code:
     def assign_itemizable
       if !@itemizable_domain.blank? && !@itemizable_service.blank?
         errors.add(:itemizable, "can't have both a domain and a service") 
-      end
+      else
+        unless @itemizable_domain.blank?
+          self.itemizable = Domain.find(@itemizable_domain)
+        end
 
-      unless @itemizable_domain.blank?
-        self.itemizable = Domain.find(@itemizable_domain)
-      end
-
-      unless @itemizable_service.blank?
-        self.itemizable = Service.find(@itemizable_service)
+        unless @itemizable_service.blank?
+          self.itemizable = Service.find(@itemizable_service)
+        end
       end
     end
   end
