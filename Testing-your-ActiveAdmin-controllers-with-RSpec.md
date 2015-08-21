@@ -11,13 +11,13 @@ ActiveAdmin.register Book do
 end
 ```
 
-And how to test the controller and make some requests? The routes created dinamically by AA wasn't available when running the test suite, so I inspected AA test suite to see how its done, and here is how the problem was solved:
+And how to test the controller and make some requests? The routes created dynamically by AA wasn't available when running the test suite, so I inspected AA test suite to see how its done, and here is how the problem was solved:
 
 ## The solution
 
 This solution can be checked on this [commit](https://github.com/fernandes/activetrail/commit/064729d533a17263d69503186e987040ae02ecba)
 
-Supposing we wanna make a simple test like this:
+Supposing that we want to make a simple test like this:
 
 ```ruby
 RSpec.describe Admin::BooksController, :type => :controller do 
@@ -33,7 +33,7 @@ end
 
 ### Combustion
 
-As we are testing a gem that uses rails, we used Pat's [Combustion](github.com/pat/combustion) gem to create a dummy rails application inside our gem so we can make controllers and requests tests, check the gem page and our commit how to setup it.
+As we are testing a gem that uses Rails, we used Pat's [Combustion](github.com/pat/combustion) gem to create a dummy Rails application inside our gem so we can make controllers and requests tests, check the gem page and our commit how to set it up.
 
 1. Setup Combustion
 2. Add a `spec/internal/config/initializers/activeadmin.rb` file
