@@ -1,5 +1,7 @@
 Welcome to the Active Admin wiki.
 
+NOTE: This Wiki is written by the community and not maintained by the ActiveAdmin team, that means thinks can be outdated, broken oder wrong!
+
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
 * [[Set page title]]
