@@ -1,6 +1,6 @@
 Welcome to the Active Admin wiki.
 
-_NOTE: This Wiki is written by the community and not maintained by the ActiveAdmin team, that means thinks can be outdated, broken oder wrong!_
+_NOTE: This Wiki is written by the community and not maintained by the ActiveAdmin team, that means things can be outdated, broken or wrong!_
 
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
