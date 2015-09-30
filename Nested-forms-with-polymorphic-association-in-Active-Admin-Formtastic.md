@@ -1,9 +1,10 @@
 From [my blog post](http://rystraum.com/nested-forms-with-polymorphic-association-in-active-adminformtastic/).
 
 Given models:   
-Invoice, `has_many :items`
-Item `belongs_to :itemizable, polymorphic: true`
-Domain & Service `has_many :items, as: :itemizable`
+
+* Invoice, `has_many :items`
+* Item `belongs_to :itemizable, polymorphic: true`
+* Domain & Service `has_many :items, as: :itemizable`
 
 The problem was multiple things:
 
