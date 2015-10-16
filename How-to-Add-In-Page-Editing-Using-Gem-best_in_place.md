@@ -19,7 +19,7 @@ Best in place is a jQuery based Ajax plug in that can help us to add in place ed
 	```
 3. Now you can add inline editing to our active admin pages
 
-	To make text field editable in active admin show page
+    To make text field editable in active admin show page
     ```ruby
 	# app/admin/project.rb
 	row :name do |project|
@@ -33,7 +33,7 @@ Best in place is a jQuery based Ajax plug in that can help us to add in place ed
 	  best_in_place project, :status, :type => :select,:path =>[:admin,project],:collection => Project.statuses.map{|status| [status,status]}
 	end
 	```
-	Textarea can be make editable using following code
+	Textarea can be made editable using following code
     ```ruby
 	# app/admin/project.rb
 	row :status_description  do |project|
