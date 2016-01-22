@@ -23,26 +23,26 @@ Best in place is a jQuery based Ajax plug in that can help us to add in place ed
     ```ruby
 	# app/admin/project.rb
 	row :name do |project|
-	  best_in_place project, :name, :type => :input,:path =>[:admin,project]
+	  best_in_place project, :name, as: input, url: [:admin,project]
 	end
 	```
     To make select field editable
     ```ruby
 	# app/admin/project.rb
 	row :status do |project|
-	  best_in_place project, :status, :type => :select,:path =>[:admin,project],:collection => Project.statuses.map{|status| [status,status]}
+	  best_in_place project, :status, as: :select, url: [:admin,project],:collection => Project.statuses.map{|status| [status,status]}
 	end
 	```
 	Textarea can be made editable using following code
     ```ruby
 	# app/admin/project.rb
 	row :status_description  do |project|
-	  best_in_place project, :status_description, :type => :textarea,:path =>[:admin,project]
+	  best_in_place project, :status_description, as: :textarea, url: [:admin,project]
 	end
 	```
 	For Editable Datepicker with formated output use display_with
 	```ruby
 	# app/admin/project.rb
     row "Planned Start Date" do |project|
-	  best_in_place project, :planned_start_date , :type => :date ,:path =>[:admin,project],  :display_with => lambda { |v| v.try(:strftime,'%b %d, %Y') }
+	  best_in_place project, :planned_start_date , as: :date , url: [:admin,project],  :display_with => lambda { |v| v.try(:strftime,'%b %d, %Y') }
 	end
