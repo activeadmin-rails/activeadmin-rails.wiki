@@ -23,7 +23,7 @@ Best in place is a jQuery based Ajax plug in that can help us to add in place ed
     ```ruby
 	# app/admin/project.rb
 	row :name do |project|
-	  best_in_place project, :name, as: input, url: [:admin,project]
+	  best_in_place project, :name, as: :input, url: [:admin,project]
 	end
 	```
     To make select field editable
