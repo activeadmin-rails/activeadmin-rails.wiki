@@ -12,6 +12,7 @@ Best in place is a jQuery based Ajax plug in that can help us to add in place ed
 	```js
 	# app/assets/javascripts/active_admin.js.coffee
 	#= require best_in_place
+        #= require jquery.purr
 	#= require best_in_place.purr
 
 	$(document).ready ->
