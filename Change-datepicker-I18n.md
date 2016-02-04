@@ -8,7 +8,7 @@ To change the translation of the datepicker, just add this require in active_adm
 List of available translations : 
 https://github.com/joliss/jquery-ui-rails/tree/master/app/assets/javascripts/jquery-ui
 
-# Custom date format
+#### Custom date format
 
     f.input :my_date_field, as: :datepicker, datepicker_options: {dateFormat: 'dd/mm/yy'}
 
