@@ -7,7 +7,6 @@ _NOTE: This Wiki is written by the community and not maintained by the ActiveAdm
 * [[Set page title]]
 * [[Define a resource inside an engine]]
 * [[How to display the version tag and commit hash of the currently deployed source on the dashboard]]
-* [Cool Ruby Guy](https://github.com/kirillweb)
 
 ## Forms
 * [[Form Partial Tricks]]
