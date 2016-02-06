@@ -2,6 +2,8 @@ Welcome to the Active Admin wiki.
 
 _NOTE: This Wiki is written by the community and not maintained by the ActiveAdmin team, that means things can be outdated, broken or wrong!_
 
+_NOTE: The ActiveAdmin [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md), which is maintained by the ActiveAdmin team, recommends checking out the [github docs](https://github.com/activeadmin/activeadmin/tree/master/docs#activeadmin-documentation) and this wiki for the latest documentation._
+
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
 * [[Set page title]]
