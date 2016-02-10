@@ -13,7 +13,7 @@ ActiveAdmin.register YourModel do
     event = params[:your_model][:active_admin_requested_event]
     unless event.blank?
       # whitelist to ensure we don't run an arbitrary method
-      safe_event = (your_model.aasm_events_for_current_state & [event.to_sym]).first
+      safe_event = (your_model.aasm.events(permitted: true).map(&:name) & [event.to_sym]).first
       raise "Forbidden event #{event} requested on instance #{your_model.id}" unless safe_event
       # launch the event with bang
       your_model.send("#{safe_event}!")
@@ -23,13 +23,15 @@ ActiveAdmin.register YourModel do
   form do |f|
     # your form ...
 
-    # display current status as disabled to avoid modifying it directly
-    f.input :status, :input_html => { :disabled => true }, :label => 'Current status'
+    # display current state as disabled to avoid modifying it directly
+    f.input :aasm_state, input_html: { disabled: true }, label: 'Current state'
 
     # use the attr_accessor to pass the data
-    f.input :active_admin_requested_event, :label => 'Change status', :as => :select, :collection => f.object.aasm_events_for_current_state
-
+    f.input :active_admin_requested_event, label: 'Change state', as: :select, collection: f.object.aasm.events(permitted: true).map(&:name)
   end
+
+  # whitelist attribute with strong parameters
+  permit_params :active_admin_requested_event, ...
 end
 ```
 
@@ -39,8 +41,8 @@ admin/your_models.rb
 
 ```ruby
 ActiveAdmin.register YourModel  do
-  YourModel.aasm_events.each do |aasm_event|
-    action = aasm_event[0]
+  YourModel.aasm.events.each do |aasm_event|
+    action = aasm_event.name
     member_action action do
       @your_model = YourModel.find(params[:id])
       @your_model.send(action.to_s + "!")
@@ -53,7 +55,7 @@ views/admin/your_model/_show.haml
 
 ````haml
 = your_model.aasm_current_state
-- your_model.aasm_events_for_current_state.each do |event|
+- your_model.aasm.events(permitted: true).map(&:name) do |event|
   =  link_to event.capitalize, send(event.to_s + "_admin_your_model_path")
 
 ```
