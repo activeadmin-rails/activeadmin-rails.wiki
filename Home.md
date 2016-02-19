@@ -36,7 +36,7 @@ _NOTE: The ActiveAdmin [README file](https://github.com/activeadmin/activeadmin/
 * [[How to invite users in active admin with devise invitable]]
 
 ### Plugins
-* [[activeadmin-addons|https://github.com/platanus/activeadmin_addons]
+* [[activeadmin-addons|https://github.com/platanus/activeadmin_addons]]
 * [[activeadmin-ajax_forms|https://github.com/bys-control/activeadmin-ajax_forms]]
 * [[active_admin_associations|https://github.com/vigetlabs/active_admin_associations]]
 * [[activeadmin-axlsx|https://github.com/randym/activeadmin-axlsx]]
