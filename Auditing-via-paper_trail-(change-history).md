@@ -60,26 +60,10 @@ end
 
 ### Linking to model
 
-To link the `item` column to your model in active_admin, I added the following method to my model:
+To link the `item` column to your model in active_admin use:
 
-```ruby
-# app/models/post.rb
-class Post < ActiveRecord::Base
-  include Rails.application.routes.url_helpers # neeeded for _path helpers to work in models
-      
-  has_paper_trail
-  # ...
-  def admin_permalink
-    admin_post_path(self)
-  end
-  # ...
-end
 ```
-
-Then in `app/admin/dashboard.rb`:
-
-```ruby
-column "Item" do |v| link_to v.item, v.item.admin_permalink end
+column ("Item") { |v| link_to v.item, [:admin, v.item] } # Uncomment to display as link
 ```
 
 ### Versioning models
