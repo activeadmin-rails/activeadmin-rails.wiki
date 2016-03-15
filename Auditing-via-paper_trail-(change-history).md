@@ -63,7 +63,7 @@ end
 To link the `item` column to your model in active_admin use:
 
 ```
-column ("Item") { |v| link_to v.item, [:admin, v.item] } # Uncomment to display as link
+column ("Item") { |v| link_to v.item, [:admin, v.item] }
 ```
 
 ### Versioning models
