@@ -47,6 +47,9 @@ _NOTE: The ActiveAdmin [README file](https://github.com/activeadmin/activeadmin/
 * [[activeadmin-mongomapper|https://github.com/doabit/activeadmin-mongomapper]]
 * [[activeadmin-sortable|https://github.com/neo/activeadmin-sortable]]
 * [[activeadmin-sortable-tree|https://github.com/nebirhos/activeadmin-sortable-tree]]
+* [[activeadmin_sortable_table|https://github.com/bolshakov/activeadmin_sortable_table]]
+* [[activeadmin-reform|https://github.com/bolshakov/activeadmin-reform]]
 * [[activeadmin-translate|https://github.com/netzpirat/activeadmin-translate]]
+
 
 * [[Even more...|https://github.com/search?q=active_admin+activeadmin&type=Repositories]]
