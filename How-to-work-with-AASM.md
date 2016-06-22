@@ -54,8 +54,7 @@ end
 views/admin/your_model/_show.haml
 
 ````haml
-= your_model.aasm_current_state
+= your_model.aasm.current_state
 - your_model.aasm.events(permitted: true).map(&:name).each do |event|
-  =  link_to event.capitalize, send(event.to_s + "_admin_your_model_path")
-
+  =  link_to event.capitalize, send("#{event}_admin_your_model_path", your_model)
 ```
