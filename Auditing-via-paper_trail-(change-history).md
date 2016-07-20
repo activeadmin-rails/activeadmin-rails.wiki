@@ -1,4 +1,4 @@
-paper_trail is a gem used for auditing and versioning of your models. We can easily use it with active_admin to show a list of recently modified items in the admin screen.
+paper_trail is a gem used for auditing and versioning your models. We can easily use it with active_admin to show a list of recently modified items in the admin screen.
 
 Example:
 
@@ -120,7 +120,7 @@ then create the partial in `app/views/layouts/_version.html.erb` with this:
 ```
 
 ###Adding a history page.
-you can add it including a member action. like this
+you can add it by including a member action. like this
 in 
 `admin/posts.rb`
 add
