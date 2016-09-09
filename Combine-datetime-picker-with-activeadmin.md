@@ -1,3 +1,11 @@
+## Formtastic
+
+You can use formtastics existing datetime picker
+```ruby 
+input :start_date, as: :datetime_picker
+```
+
+
 ## Use existing gem...
 
 See https://github.com/saepia/just-datetime-picker
