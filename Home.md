@@ -16,7 +16,7 @@ _NOTE: The ActiveAdmin [README file](https://github.com/activeadmin/activeadmin/
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
 * [[CKEditor integration]]
-* [[Combine datetime picker with active_admin]]
+* [[Combine datetime picker with activeadmin]]
 * [[Change datepicker I18n]]
 
 ## Other
