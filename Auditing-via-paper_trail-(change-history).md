@@ -18,11 +18,13 @@ Example:
 
     `rake db:migrate`
 
-4. Add `user_for_paper_trail` to controller so paper_trail knows which user updated the item. (optional)
+4. Add `user_for_paper_trail` to controller so paper_trail knows which user updated the item and the `before_action :set_paper_trail_whodunnit` (see https://git.io/vrTsk why you need to do this). (optional)
 
 ```ruby
 # app/controllers/application_controller.rb
 class ApplicationController < ActionController::Base
+  before_action :set_paper_trail_whodunnit
+
   # ...
   protected
 
