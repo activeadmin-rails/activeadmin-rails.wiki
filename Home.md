@@ -54,4 +54,5 @@ _NOTE: The ActiveAdmin [README file](https://github.com/activeadmin/activeadmin/
 * [[activeadmin_versioning|https://github.com/yhirano55/active_admin_versioning]]
 * [[activeadmin_role|https://github.com/yhirano55/active_admin_role]]
 
+
 * [[Even more...|https://github.com/search?q=active_admin+activeadmin&type=Repositories]]
