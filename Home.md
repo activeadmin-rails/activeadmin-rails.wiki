@@ -50,6 +50,8 @@ _NOTE: The ActiveAdmin [README file](https://github.com/activeadmin/activeadmin/
 * [[activeadmin_sortable_table|https://github.com/bolshakov/activeadmin_sortable_table]]
 * [[activeadmin-reform|https://github.com/bolshakov/activeadmin-reform]]
 * [[activeadmin-translate|https://github.com/netzpirat/activeadmin-translate]]
-
+* [[activeadmin_menu|https://github.com/yhirano55/active_admin_menu]]
+* [[activeadmin_versioning|https://github.com/yhirano55/active_admin_versioning]]
+* [[activeadmin_role|https://github.com/yhirano55/active_admin_role]]
 
 * [[Even more...|https://github.com/search?q=active_admin+activeadmin&type=Repositories]]
