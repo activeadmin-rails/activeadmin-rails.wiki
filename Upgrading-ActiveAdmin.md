@@ -1,5 +1,3 @@
-# Upgrading ActiveAdmin
-
 ## General Advice
 
 If you are upgrading Rails be sure to review the [Upgrading Rails Guide](http://guides.rubyonrails.org/upgrading_ruby_on_rails.html).
