@@ -130,7 +130,8 @@ add
 ...
   member_action :history do
     @post = Post.find(params[:id])
-    @versions = @post.versions
+    # @versions = @post.versions # <-- Sadly, versions aren't available in this scope, so use:
+    @versions = PaperTrail::Version.where(item_type: 'YourModelName', item_id: @your_model_name.id)
     render "layouts/history"
   end
 ...
@@ -139,8 +140,17 @@ Then create the file
 `app/views/layouts/history.html.arb`
 with
 ```ruby
-panel "Historia" do
-  table_for assigns[:versions]
+panel "History" do
+  table_for assigns[:versions] do
+	column ("Item") do |v| 
+		if v.item
+		   link_to v.item.jb_id, [:admin, v.item]
+		end
+	end      
+	column ("Type") { |v| v.item_type.underscore.humanize }
+	column ("Modified at") { |v| v.created_at.to_s :long }
+	column ("Admin") { |v| link_to AdminUser.find(v.whodunnit).email, [:admin, AdminUser.find(v.whodunnit)] }
+  end
 end
 ```
 Visit `/admin/post/:id/history` to see history for a particular post.
