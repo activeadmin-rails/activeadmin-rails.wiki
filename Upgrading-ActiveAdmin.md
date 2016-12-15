@@ -4,9 +4,13 @@ If you are upgrading Rails be sure to review the [Upgrading Rails Guide](http://
 
 Do yourself a favor and make sure your test coverage is good before you start an upgrade.
 
+## Upgrading from ActiveAdmin 1.0.0.pre2 to 1.0.0.pre4
+
+pre3 and pre4 were released the same day, Jun 30, 2016.  pre4 has preliminary support for Rails 5.
+
 ## Upgrading from ActiveAdmin 1.0.0.pre1 to 1.0.0.pre2
 
-No breaking changes.
+pre2 was released on Mar 11, 2015.  No breaking changes.
 
 ## Upgrading from ActiveAdmin 0.6 to 1.0.0.pre1
 
