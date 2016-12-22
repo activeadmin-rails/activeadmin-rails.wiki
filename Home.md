@@ -4,6 +4,9 @@ _NOTE: This Wiki is written by the community and not maintained by the ActiveAdm
 
 _NOTE: The ActiveAdmin [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md), which is maintained by the ActiveAdmin team, recommends checking out the [github docs](https://github.com/activeadmin/activeadmin/tree/master/docs#activeadmin-documentation) and this wiki for the latest documentation._
 
+## Articles
+* [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) with [sample code](https://github.com/echessa/active_admin_example)
+ 
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
 * [[Set page title]]
