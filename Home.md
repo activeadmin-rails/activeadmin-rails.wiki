@@ -1,12 +1,17 @@
-Welcome to the Active Admin wiki.
-
 _NOTE: This Wiki is written by the community and not maintained by the ActiveAdmin team, that means things can be outdated, broken or wrong!_
 
-_NOTE: The ActiveAdmin [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md), which is maintained by the ActiveAdmin team, recommends checking out the [github docs](https://github.com/activeadmin/activeadmin/tree/master/docs#activeadmin-documentation) and this wiki for the latest documentation._
+Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/activeadmin/activeadmin/commit/5f24d8084ead27db2782e1d02243569f61ce90ee) the '1.0.0.pre' gems are stable and usable with Rails 4.2, see [Upgrading](Upgrading-ActiveAdmin). 1.0.0.pre4 also allows use with Rails 5.0.
 
 ## Articles
 * [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) with [sample code](https://github.com/echessa/active_admin_example)
- 
+
+## Documentation
+* [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md)
+* [Official Documentation](https://github.com/activeadmin/activeadmin/tree/master/docs#activeadmin-documentation) (master)
+* [Unofficial Documentation](http://www.activeadmin.org/docs/) (1.0.0.pre4)
+* [Original documentation](http://activeadmin.info/docs/documentation.html) (v0.6, out of date)
+* [YARD](http://www.rubydoc.info/github/activeadmin/activeadmin) (master)
+
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
 * [[Set page title]]
