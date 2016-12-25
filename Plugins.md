@@ -1,4 +1,6 @@
-See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organization (@Fivell).
+See also
+* [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organization (@Fivell).
+* [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activeadmin-plugins)
 
 # Gem Integration
 * [ActiveAdmin Reform](https://github.com/bolshakov/activeadmin-reform) Integrate Trailblazer Reform form objects (@Bolshakov).
@@ -22,6 +24,7 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 
 # UI Components
 * [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).
+* [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin Menu](https://github.com/yhirano55/active_admin_menu) Manageable menu with YAML.
 * [ActiveAdmin Sidebar](https://github.com/activeadmin-plugins/active_admin_sidebar) Provides ability to manipulate sidebar position (@Fivell).
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
@@ -39,8 +42,10 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 [Search GitHub for more ActiveAdmin repositories...](https://github.com/search?o=desc&q=active_admin+activeadmin&s=stars&type=Repositories)
 
 # Unmaintained
+* [ActiveAdmin Generator](https://github.com/unmantained-activeadmin-plugins/activeadmin-generator)
 * [ActiveAdmin Globalize](https://github.com/stefanoverna/activeadmin-globalize3) Translate resource fields.
 * [ActiveAdmin Mongoid](https://github.com/elia/activeadmin-mongoid) Mongoid support, see #2716
 * [ActiveAdmin Mongomapper](https://github.com/doabit/activeadmin-mongomapper)
 * [ActiveAdmin Pagination](https://github.com/activeadmin-plugins/active_admin_pagination) merged as #3748
+* [ActiveAdmin Settings](https://github.com/slate-studio/activeadmin-settings) Settings backend.
 * [ActiveAdmin Sortable](https://github.com/jcuervo/activeadmin-sortable)
