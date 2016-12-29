@@ -3,7 +3,9 @@ _NOTE: This Wiki is written by the community and not maintained by the ActiveAdm
 Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/activeadmin/activeadmin/commit/5f24d8084ead27db2782e1d02243569f61ce90ee) the '1.0.0.pre' gems are stable and usable with Rails 4.2, see [Upgrading](Upgrading-ActiveAdmin). 1.0.0.pre4 also allows use with Rails 5.0.
 
 ## Articles
-* [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) with [sample code](https://github.com/echessa/active_admin_example)
+* [GoRails episode](https://gorails.com/episodes/using-activeadmin-to-build-an-admin-ui) (2016)
+* [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) ([sample code](https://github.com/echessa/active_admin_example)) (2014)
+* [Railscasts #284](http://railscasts.com/episodes/284-active-admin) (2011)
 
 ## Documentation
 * [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md)
@@ -11,6 +13,14 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 * [Unofficial Documentation](http://www.activeadmin.org/docs/documentation.html) (1.0.0.pre4)
 * [Original documentation](http://activeadmin.info/docs/documentation.html) (v0.6, out of date)
 * [YARD](http://www.rubydoc.info/github/activeadmin/activeadmin) (master)
+
+## Help Forums
+* [StackOverflow](http://stackoverflow.com/questions/tagged/activeadmin) (Recommended)
+* [Google Groups](http://groups.google.com/group/activeadmin) (Inactive)
+* IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) (Inactive)
+* [Gitter](https://gitter.im/activeadmin/activeadmin) (Inactive)
+
+Please open issues for bugs and enhancements only, not general help requests.
 
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
@@ -44,3 +54,10 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 * [[How to invite users in active admin with devise invitable]]
 
 See also [[Plugins]]
+
+## Alternatives
+* [RailsAdmin](https://github.com/sferik/rails_admin), see this [comparison article](http://batsov.com/articles/2011/11/20/admin-interfaces-for-rails-apps-railsadmin-vs-activeadmin/).
+* [Administrate](https://github.com/thoughtbot/administrate) Newer project by Thoughtbot.
+* [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
+* [Ember CLI Admin](http://ember-admin.com/) for Ember.
+* [Forest](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted commercial solution.
