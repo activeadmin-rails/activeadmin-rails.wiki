@@ -14,7 +14,7 @@ pre2 was released on Mar 11, 2015.  No breaking changes.
 
 ## Upgrading from ActiveAdmin 0.6 to 1.0.0.pre1
 
-ActiveAdmin 0.6 supports Rails 3.x.
+ActiveAdmin 0.6.6 released February 2015 supports Rails 3.2.14 with Ruby 1.9.3-2.2.
 
 No gem releases were made during 2014.  The following commits on master are 
 suggested as intermediate steps during an upgrade. Review the CHANGELOG.md,
