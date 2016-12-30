@@ -2,10 +2,12 @@ _NOTE: This Wiki is written by the community and not maintained by the ActiveAdm
 
 Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/activeadmin/activeadmin/commit/5f24d8084ead27db2782e1d02243569f61ce90ee) the '1.0.0.pre' gems are stable and usable with Rails 4.2, see [Upgrading](Upgrading-ActiveAdmin). 1.0.0.pre4 also allows use with Rails 5.0.
 
-## Articles
+## Tutorials
 * [GoRails episode](https://gorails.com/episodes/using-activeadmin-to-build-an-admin-ui) (2016)
 * [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) ([sample code](https://github.com/echessa/active_admin_example)) (2014)
 * [Railscasts #284](http://railscasts.com/episodes/284-active-admin) (2011)
+
+See also tutorials on [LibHunt Awesome Ruby](https://ruby.libhunt.com/project/activeadmin/tutorials).
 
 ## Documentation
 * [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md)
@@ -56,8 +58,13 @@ Please open issues for bugs and enhancements only, not general help requests.
 See also [[Plugins]]
 
 ## Alternatives
+### Ruby on Rails
 * [RailsAdmin](https://github.com/sferik/rails_admin), see this [comparison article](http://batsov.com/articles/2011/11/20/admin-interfaces-for-rails-apps-railsadmin-vs-activeadmin/).
 * [Administrate](https://github.com/thoughtbot/administrate) Newer project by Thoughtbot.
+
+See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
+and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
+### Other
 * [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
 * [Ember CLI Admin](http://ember-admin.com/) for Ember.
 * [Forest](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted commercial solution.
