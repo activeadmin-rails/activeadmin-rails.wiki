@@ -3,6 +3,7 @@ See also
 * [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activeadmin-plugins)
 
 # Gem Integration
+* [ActiveAdmin Audit](https://github.com/holyketzer/activeadmin-audit) [PaperTrail](https://github.com/airblade/paper_trail) based audit for ActiveAdmin (@holyketzer)
 * [ActiveAdmin Reform](https://github.com/bolshakov/activeadmin-reform) Integrate Trailblazer Reform form objects (@Bolshakov).
 * [ActiveAdmin Role](https://github.com/yhirano55/active_admin_role) Role based authorization with CanCanCan.
 * [ActiveAdmin Settings Cached](https://github.com/artofhuman/activeadmin_settings_cached) UI interface for rails-settings-cached.
@@ -24,6 +25,7 @@ See also
 
 # UI Components
 * [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).
+* [ActiveAdmin AjaxFilter](https://github.com/holyketzer/activeadmin-ajax_filter) Filters with AJAX-powered input, uses [selectize.js](http://selectize.github.io/selectize.js/) (@holyketzer)
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin Menu](https://github.com/yhirano55/active_admin_menu) Manageable menu with YAML.
 * [ActiveAdmin Sidebar](https://github.com/activeadmin-plugins/active_admin_sidebar) Provides ability to manipulate sidebar position (@Fivell).
