@@ -21,6 +21,7 @@ Moved [here](Themes.md)
 
 # UI Components
 * [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).
+* [ActiveAdmin Async Panel](https://github.com/holyketzer/activeadmin-async_panel) AJAX-powered async panels.
 * [ActiveAdmin AjaxFilter](https://github.com/holyketzer/activeadmin-ajax_filter) Filters with AJAX-powered input, uses [selectize.js](http://selectize.github.io/selectize.js/) (@holyketzer)
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin Menu](https://github.com/yhirano55/active_admin_menu) Manageable menu with YAML.
