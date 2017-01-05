@@ -17,11 +17,7 @@ See also
 * [ActiveAdmin Import](https://github.com/activeadmin-plugins/active_admin_import) CSV import with validations, bulk insert and encodings handling (@Fivell).
 
 # Themes
-* [Face of ActiveAdmin](https://github.com/kvokka/face_of_active_admin) Based on Flattened Active Admin and ActiveSkin.
-* [Flattened ActiveAdmin](https://github.com/Papercloud/flattened_active_admin) Allows change of color schemes with ease.
-* [Responsive ActiveAdmin](https://github.com/ball-hayden/responsive_active_admin) Responsive design for ActiveAdmin.
-* [ActiveSkin](https://github.com/rstgroup/active_skin) Flat skin for ActiveAdmin.
-* [ActiveAdmin Theme](https://github.com/activeadmin-plugins/active_admin_theme) Flat skin for ActiveAdmin (@Fivell).
+Moved [here](Themes.md)
 
 # UI Components
 * [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).
