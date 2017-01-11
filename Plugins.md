@@ -1,6 +1,4 @@
-See also
-* [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organization (@Fivell).
-* [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activeadmin-plugins)
+See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organization (@Fivell).
 
 # Gem Integration
 * [ActiveAdmin Audit](https://github.com/holyketzer/activeadmin-audit) [PaperTrail](https://github.com/airblade/paper_trail) based audit for ActiveAdmin (@holyketzer)
@@ -18,6 +16,10 @@ See also
 * [ActiveAdmin Import Anything](https://github.com/kimenye/active_admin_import_anything) Imports any type of file.
 * [ActiveAdmin Import](https://github.com/activeadmin-plugins/active_admin_import) CSV import with validations, bulk insert and encodings handling (@Fivell).
 
+# Layouts
+* [ActiveAdmin Custom Layout](https://github.com/bys-control/activeadmin_custom_layout) Use tags to customize application layout as with any non-ActiveAdmin Rails application.
+* [ActiveAdmin Sidebar](https://github.com/activeadmin-plugins/active_admin_sidebar) Provides ability to manipulate sidebar position (Fivell).
+
 # Themes
 Moved [here](Themes.md)
 
@@ -31,7 +33,6 @@ Moved [here](Themes.md)
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
 * [ActiveAdmin Menu](https://github.com/yhirano55/active_admin_menu) Manageable menu with YAML.
 * [ActiveAdmin Select2](https://github.com/mfairburn/activeadmin-select2) Integrate jQuery [Select2](https://select2.github.io/) replacement for select boxes.
-* [ActiveAdmin Sidebar](https://github.com/activeadmin-plugins/active_admin_sidebar) Provides ability to manipulate sidebar position (@Fivell).
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
 * [ActiveAdmin Sortable Tree](https://github.com/zorab47/active_admin-sortable_tree) Adds tree and list views to resource index, sortable via drag'n'drop (@Zorab47).
 * [ActiveAdmin Subnav](https://github.com/zorab47/active_admin-subnav) Enhanced sub-navigation for nested resources (@Zorab47).
@@ -41,12 +42,14 @@ Moved [here](Themes.md)
 * [ActiveAdmin Associations](https://github.com/vigetlabs/active_admin_associations) Better editing of associations.
 * [ActiveAdmin Jcrop](https://github.com/Ricardonacif/active_admin_jcrop) Enables cropping image fields when editing.
 * [ActiveAdmin Jobs](https://github.com/platanus/activeadmin_jobs) Play nice with Active Job, providing user feedback .
+* [ActiveAdmin Logins](https://github.com/kollegorna/activeadmin-logins) Logs login details after a user signs in, it stores IP address, user agent, country and city.
 * [ActiveAdmin Magicfields](https://github.com/Silvaire/activeadmin-magicfields) Bring some of Wordpress' Advanced Custom Fields plugin features to ActiveAdmin (@Platanus).
 * [ActiveAdmin Scoped Collection Actions](https://github.com/activeadmin-plugins/active_admin_scoped_collection_actions) Provides batch Update and Delete for Filters + Scope (@Fivell).
 
 [Search GitHub for more ActiveAdmin repositories...](https://github.com/search?o=desc&q=active_admin+activeadmin&s=stars&type=Repositories)
 
 # Unmaintained
+See also [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activeadmin-plugins)
 * [ActiveAdmin Generator](https://github.com/unmantained-activeadmin-plugins/activeadmin-generator)
 * [ActiveAdmin Globalize](https://github.com/stefanoverna/activeadmin-globalize3) Translate resource fields.
 * [ActiveAdmin Mongoid](https://github.com/elia/activeadmin-mongoid) Mongoid support, see #2716
