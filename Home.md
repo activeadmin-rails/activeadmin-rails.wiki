@@ -122,7 +122,7 @@ See also [[Plugins]]
 ## Alternatives
 ### Ruby on Rails
 * [RailsAdmin](https://github.com/sferik/rails_admin), see this [comparison article](http://batsov.com/articles/2011/11/20/admin-interfaces-for-rails-apps-railsadmin-vs-activeadmin/).
-* [Administrate](https://github.com/thoughtbot/administrate) Newer project by Thoughtbot.
+* Thoughtbot's Grayson Wright [announcing Administrate](https://robots.thoughtbot.com/announcing-administrate), 'a better way'.
 
 See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
 and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
