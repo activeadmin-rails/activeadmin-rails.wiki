@@ -65,6 +65,11 @@ Please open issues for bugs and enhancements only, not general help requests.
 * [[Combine datetime picker with activeadmin]]
 * [[Change datepicker I18n]]
 
+## Charts
+* [Adding Google Charts to your Active Admin Application](https://spin.atomicobject.com/2016/11/23/adding-google-charts-active-admin-application/) uses Chartkick
+* [Custom activeadmin pages with charts](http://juanda.me/create-custom-activeadmin-pages-with-charts)
+http://juanda.me/create-custom-activeadmin-pages-with-charts
+
 ## Other
 * [[Switching locale]]
 * [[Include javascript before the rest of the active_admin javascripts]]
@@ -73,13 +78,11 @@ Please open issues for bugs and enhancements only, not general help requests.
 ## Third-party
 
 ### Integrating with other gems
-* [[Log in through OAuth providers]]
 * [[Auditing via paper_trail (change history)]]
 * [[Use Spork]]
 * [[How to work with AASM]]
 * [[How to work with acts-as-taggable-on]]
 * [[How to Add In Page Editing Using Gem best_in_place]]
-* [[How to invite users in active admin with devise invitable]]
 
 See also [[Plugins]]
 
