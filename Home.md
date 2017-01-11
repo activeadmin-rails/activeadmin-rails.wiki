@@ -2,12 +2,12 @@ _NOTE: This Wiki is written by the community and not maintained by the ActiveAdm
 
 Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/activeadmin/activeadmin/commit/5f24d8084ead27db2782e1d02243569f61ce90ee) the '1.0.0.pre' gems are stable and usable with Rails 4.2, see [Upgrading](Upgrading-ActiveAdmin). 1.0.0.pre4 also allows use with Rails 5.0.
 
-## Tutorials
+## Introductory Tutorials
 * [GoRails episode](https://gorails.com/episodes/using-activeadmin-to-build-an-admin-ui) (2016)
 * [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) ([sample code](https://github.com/echessa/active_admin_example)) (2014)
+* [Getting Started with Rails... Adding ActiveAdmin and Markdown](https://reinteractive.net/posts/43-activeadmin-and-markdown-on-your-15-minute-blog-part-4) (2013)
 * [Railscasts #284](http://railscasts.com/episodes/284-active-admin) (2011)
-
-See also tutorials on [LibHunt Awesome Ruby](https://ruby.libhunt.com/project/activeadmin/tutorials).
+* [ActiveAdmin Cheat Sheet](http://engineering.coachup.com/activeadmin-cheat-sheet/)
 
 ## Documentation
 * [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md)
@@ -28,6 +28,11 @@ See also tutorials on [LibHunt Awesome Ruby](https://ruby.libhunt.com/project/ac
 * [Gitter](https://gitter.im/activeadmin/activeadmin) (Inactive)
 
 Please open issues for bugs and enhancements only, not general help requests.
+
+## Architecture, Design
+* [Building Web Apps with Active Admin](http://reverbhq.com/blog/2012/08/building-web-apps-with-activeadmin/) (Philippe Creux, 2012)
+* [Mastering ActiveAdmin](http://staal.io/blog/2013/02/26/mastering-activeadmin/) (Boris Staal, 2013)
+* [UI Components in Rails](https://medium.com/@alessandro1997/ui-components-in-rails-7f9373f0f2f) Arbre? Cells? PORO+Docile.
 
 ## Resources
 * [[How to add User Accounts for users to administer their personal accounts]]
