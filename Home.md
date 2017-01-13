@@ -22,12 +22,15 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 * [Active Invoices](https://github.com/ianmurrays/active_invoices). Very simple invoicing application unmaintained since 2012.
 
 ## Help Forums
-* [StackOverflow](http://stackoverflow.com/questions/tagged/activeadmin) (Recommended)
-* [Google Groups](http://groups.google.com/group/activeadmin) (Inactive)
-* IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) (Inactive)
-* [Gitter](https://gitter.im/activeadmin/activeadmin) (Inactive)
+Please use [StackOverflow](http://stackoverflow.com/questions/tagged/activeadmin) for
+help requests and how-to questions.
 
-Please open issues for bugs and enhancements only, not general help requests.
+Please open GitHub issues for bugs and enhancements only, not general help requests.
+Please search previous issues (and Google and StackOverflow) before creating a new issue.
+
+[Google Groups](http://groups.google.com/group/activeadmin),
+IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
+[Gitter](https://gitter.im/activeadmin/activeadmin) are not active.
 
 ## Architecture, Design
 * [Building Web Apps with Active Admin](http://reverbhq.com/blog/2012/08/building-web-apps-with-activeadmin/) (Philippe Creux, 2012)
@@ -104,7 +107,6 @@ See also [[Plugins]]
 
 ## Other Awesome Posts
 * [8 Insanely Useful ActiveAdmin Customizations](http://viget.com/extend/8-insanely-useful-activeadmin-customizations)
-
 * [ActiveAdmin - Disable JSON/XML export](https://coderwall.com/p/qzlssg/activeadmin-disable-json-xml-export)
 * [Extending ActiveAdmin DSL](https://coderwall.com/p/wadeva/extending-activeadmin-dsl) macfanatic discusses acts_as_list
 * [How to Hide Your ActiveAdmin Path](https://coderwall.com/p/2luxig/how-to-hide-your-activeadmin-path) Random folder path for ActiveAdmin.
