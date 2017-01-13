@@ -21,6 +21,20 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 * [SprintApp](https://github.com/macfanatic/SprintApp). Project management and time tracking. Unmaintained since Oct. 2014, based on fork of ActiveAdmin 0.5.
 * [Active Invoices](https://github.com/ianmurrays/active_invoices). Very simple invoicing application unmaintained since 2012.
 
+## Projects using ActiveAdmin
+### Open Source on GitHub
+* [C2](https://cap.18f.gov/) Approval process automation tool ([source](https://github.com/18F/C2))
+* [Community Engine](http://communityengine.org/). A Social Networking Plugin for Ruby on Rails ([source](https://github.com/bborn/communityengine)).
+* [FeedBunch](https://www.feedbunch.com/). A simple and elegant feed reader ([source](https://github.com/amatriain/feedbunch)).
+* [Followr](http://followr.club). Twitter follow & unfollow bot ([source](https://github.com/kevinchandler/followr)).
+* [Lale.Help](http://lale.help/features). Online platform for organizing volunteers in refugee aid ([source](https://github.com/lale-help/lale-help)).
+* [PageFlow](http://pageflow.io/). Tool for the easy creation of multimedia reports ([source](https://github.com/codevise/pageflow)).
+* [Podemos](https://participa.podemos.info/es). Spanish political volunteer organization.
+* [SumOfUs Campaigns](https://www.sumofus.org/campaigns/). Online Campaign Platform ([source](https://github.com/SumOfUs/Champaign)).
+* [TimeOverflow](https://www.timeoverflow.org/pages/about). Time Bank, a form of alternative economics ([source](https://github.com/coopdevs/timeoverflow)).
+
+[Search for more...](https://github.com/activeadmin/activeadmin/network/dependents)
+
 ## Help Forums
 Please use [StackOverflow](http://stackoverflow.com/questions/tagged/activeadmin) for
 help requests and how-to questions.
