@@ -131,7 +131,7 @@ add
   member_action :history do
     @post = Post.find(params[:id])
     # @versions = @post.versions # <-- Sadly, versions aren't available in this scope, so use:
-    @versions = PaperTrail::Version.where(item_type: 'YourModelName', item_id: @your_model_name.id)
+    @versions = PaperTrail::Version.where(item_type: 'Post', item_id: @post.id)
     render "layouts/history"
   end
 ...
@@ -144,7 +144,7 @@ panel "History" do
   table_for assigns[:versions] do
 	column ("Item") do |v| 
 		if v.item
-		   link_to v.item.jb_id, [:admin, v.item]
+		   link_to v.item.id, [:admin, v.item]
 		end
 	end      
 	column ("Type") { |v| v.item_type.underscore.humanize }
