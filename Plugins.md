@@ -24,7 +24,6 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 Moved [here](Themes.md)
 
 # UI Components
-* [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).
 * [ActiveAdmin Async Panel](https://github.com/holyketzer/activeadmin-async_panel) AJAX-powered async panels.
 * [ActiveAdmin AjaxFilter](https://github.com/holyketzer/activeadmin-ajax_filter) Filters with AJAX-powered input, uses [selectize.js](http://selectize.github.io/selectize.js/) (@holyketzer)
 * [ActiveAdmin Date Range Preset](https://github.com/workgena/active_admin_date_range_preset) Preset links for date_range inputs.
@@ -36,6 +35,8 @@ Moved [here](Themes.md)
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
 * [ActiveAdmin Sortable Tree](https://github.com/zorab47/active_admin-sortable_tree) Adds tree and list views to resource index, sortable via drag'n'drop (@Zorab47).
 * [ActiveAdmin Subnav](https://github.com/zorab47/active_admin-subnav) Enhanced sub-navigation for nested resources (@Zorab47).
+## Combinations
+* [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).  Includes range filter, Select2, Paperclip integration, AASM integration, Enum integration, boolean values, number formatting, list, color picker and date time picker.
 
 # Other
 * [ActiveAdmin Ajax Forms](https://github.com/bys-control/activeadmin-ajax_forms) Edit related models using modal popup.
