@@ -19,6 +19,9 @@ Allows change of color schemes with ease.
 ## [Formaweb Formadmin](https://github.com/formaweb/formadmin)
 Modern and responsive theme.
 
+## [ActiveAdmin LTE](https://github.com/CapSens/activeadmin-lte)
+Mentioned in #3347.
+
 ## [ActiveMaterial](https://github.com/vigetlabs/active_material)
 Skin based on Google's Material Design (Viget Labs).
 
