@@ -1,5 +1,3 @@
-_NOTE: This Wiki is written by the community and not maintained by the ActiveAdmin team, that means things can be outdated, broken or wrong!_
-
 Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/activeadmin/activeadmin/commit/5f24d8084ead27db2782e1d02243569f61ce90ee) the '1.0.0.pre' gems are stable and usable with Rails 4.2, see [Upgrading](Upgrading-ActiveAdmin). 1.0.0.pre4 also allows use with Rails 5.0.
 
 ## Introductory Tutorials
