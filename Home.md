@@ -48,7 +48,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 
 ## Architecture, Design
 * [Building Web Apps with Active Admin](http://reverbhq.com/blog/2012/08/building-web-apps-with-activeadmin/) (Philippe Creux, 2012)
-* [Mastering ActiveAdmin](http://staal.io/blog/2013/02/26/mastering-activeadmin/) (Boris Staal, 2013)
+* [Mastering ActiveAdmin](http://staal.io/blog/2013/02/26/mastering-activeadmin/) (Boris Staal, 2013) ([source](https://github.com/inossidabile/mastering_aa))
 * [UI Components in Rails](https://medium.com/@alessandro1997/ui-components-in-rails-7f9373f0f2f) Arbre? Cells? PORO+Docile.
 
 ## Users, Authentication and Authorization
