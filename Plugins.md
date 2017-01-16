@@ -24,17 +24,24 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 Moved [here](Themes.md)
 
 ## UI Components
+### Menus
+* [ActiveAdmin Menu](https://github.com/yhirano55/active_admin_menu) Manageable menu with YAML.
+* [ActiveAdmin Subnav](https://github.com/zorab47/active_admin-subnav) Enhanced sub-navigation for nested resources.
+
+### Selects
+See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
+* [ActiveAdmin Select2](https://github.com/mfairburn/activeadmin-select2) Integrate jQuery [Select2](https://select2.github.io/) replacement for select boxes.
+* [ActiveAdmin AjaxFilter](https://github.com/holyketzer/activeadmin-ajax_filter) Filters with AJAX-powered input, uses [selectize.js](http://selectize.github.io/selectize.js/)
+
+### Other
 * [ActiveAdmin Async Panel](https://github.com/holyketzer/activeadmin-async_panel) AJAX-powered async panels.
-* [ActiveAdmin AjaxFilter](https://github.com/holyketzer/activeadmin-ajax_filter) Filters with AJAX-powered input, uses [selectize.js](http://selectize.github.io/selectize.js/) (@holyketzer)
 * [ActiveAdmin Date Range Preset](https://github.com/workgena/active_admin_date_range_preset) Preset links for date_range inputs.
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin HstoreEditor](https://github.com/wild5r/activeadmin_hstore_editor) Integrate jsoneditor.js to edit Postgresql hstore values.
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
-* [ActiveAdmin Menu](https://github.com/yhirano55/active_admin_menu) Manageable menu with YAML.
-* [ActiveAdmin Select2](https://github.com/mfairburn/activeadmin-select2) Integrate jQuery [Select2](https://select2.github.io/) replacement for select boxes.
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
 * [ActiveAdmin Sortable Tree](https://github.com/zorab47/active_admin-sortable_tree) Adds tree and list views to resource index, sortable via drag'n'drop (@Zorab47).
-* [ActiveAdmin Subnav](https://github.com/zorab47/active_admin-subnav) Enhanced sub-navigation for nested resources (@Zorab47).
+
 ### Combinations
 * [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).  Includes range filter, Select2, Paperclip integration, AASM integration, Enum integration, boolean values, number formatting, list, color picker and date time picker.
 
