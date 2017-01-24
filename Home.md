@@ -45,6 +45,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 [Gitter](https://gitter.im/activeadmin/activeadmin) are not active.
 
 ## Architecture, Design
+* [Active Admin: The admin framework for Rails](http://www.gregbell.ca/active-admin/active-admin-the-admin-framework-for-rails/) (Greg Bell, 2011)
 * [Building Web Apps with Active Admin](http://reverbhq.com/blog/2012/08/building-web-apps-with-activeadmin/) (Philippe Creux, 2012)
 * [Mastering ActiveAdmin](http://staal.io/blog/2013/02/26/mastering-activeadmin/) (Boris Staal, 2013) ([source](https://github.com/inossidabile/mastering_aa))
 * [UI Components in Rails](https://medium.com/@alessandro1997/ui-components-in-rails-7f9373f0f2f) Arbre? Cells? PORO+Docile.
