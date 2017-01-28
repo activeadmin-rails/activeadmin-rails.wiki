@@ -21,7 +21,7 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 * [ActiveAdmin Sidebar](https://github.com/activeadmin-plugins/active_admin_sidebar) Provides ability to manipulate sidebar position (Fivell).
 
 ## Themes
-Moved [here](Themes.md)
+Moved [here](Themes)
 
 ## UI Components
 ### Menus
