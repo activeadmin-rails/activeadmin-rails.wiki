@@ -5,7 +5,6 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 * [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) ([sample code](https://github.com/echessa/active_admin_example)) (2014)
 * [Getting Started with Rails... Adding ActiveAdmin and Markdown](https://reinteractive.net/posts/43-activeadmin-and-markdown-on-your-15-minute-blog-part-4) (2013)
 * [Railscasts #284](http://railscasts.com/episodes/284-active-admin) (2011)
-* [ActiveAdmin Cheat Sheet](http://engineering.coachup.com/activeadmin-cheat-sheet/)
 
 ## Documentation
 * [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md)
