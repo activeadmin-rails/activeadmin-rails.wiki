@@ -9,7 +9,7 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 * [ActiveAdmin Settings Cached](https://github.com/artofhuman/activeadmin_settings_cached) UI interface for rails-settings-cached.
 * [ActiveAdmin State Machine](https://github.com/macfanatic/active_admin-state_machine) Integrate state_machine gem.
 * [ActiveAdmin Translate](https://github.com/netzpirat/activeadmin-translate) Translate models with Globalize.
-* [ActiveAdmin Versioning](https://github.com/yhirano55/active_admin_versioning) Viewable versions using PaperTrail.
+* [ActiveAdmin Versioning](https://github.com/yhirano55/active_admin_versioning) Viewable versions using [PaperTrail](https://github.com/airblade/paper_trail) by (@yhirano55)
 
 ## Import/Export
 * [ActiveAdmin Axlsx](https://github.com/randym/activeadmin-axlsx) OOXML (xlsx) downloads for Active Admin resources.
