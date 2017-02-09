@@ -2,6 +2,7 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 
 ## Introductory Tutorials
 * [GoRails episode](https://gorails.com/episodes/using-activeadmin-to-build-an-admin-ui) (2016)
+* [ActiveAdmin: panel de administración para Ruby on Rails](http://www.lineadecodigo.es/activeadmin-panel-de-administracion-para-ruby-on-rails) (2017)
 * [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) ([sample code](https://github.com/echessa/active_admin_example)) (2014)
 * [Getting Started with Rails... Adding ActiveAdmin and Markdown](https://reinteractive.net/posts/43-activeadmin-and-markdown-on-your-15-minute-blog-part-4) (2013)
 * [Railscasts #284](http://railscasts.com/episodes/284-active-admin) (2011)
@@ -118,6 +119,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 See also [[Plugins]]
 
 ## Other Awesome Posts
+* [How To Add Active Admin to a Rails 5 API Application](http://www.carlosramireziii.com/how-to-add-active-admin-to-a-rails-5-api-application.html)
 * [8 Insanely Useful ActiveAdmin Customizations](http://viget.com/extend/8-insanely-useful-activeadmin-customizations)
 * [ActiveAdmin - Disable JSON/XML export](https://coderwall.com/p/qzlssg/activeadmin-disable-json-xml-export)
 * [Extending ActiveAdmin DSL](https://coderwall.com/p/wadeva/extending-activeadmin-dsl) macfanatic discusses acts_as_list
