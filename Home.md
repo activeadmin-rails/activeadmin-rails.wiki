@@ -140,7 +140,10 @@ See also [[Plugins]]
 
 See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
 and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
+### JavaScript
+* [Rubix](http://rubix-docs.sketchpixy.com/rails) Rails 5 API + React.
+* [Ember CLI Admin](http://ember-admin.com/) for Ember.
+
 ### Other
 * [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
-* [Ember CLI Admin](http://ember-admin.com/) for Ember.
 * [Forest](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted commercial solution.
