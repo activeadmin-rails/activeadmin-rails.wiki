@@ -1,6 +1,7 @@
 See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organization (@Fivell).
 
 ## Gem Integration
+* [ActiveAdmin AncestryView](https://github.com/Dimkarodinz/activeadmin_ancestry_view) Vizualize tree of [Ancestry](https://github.com/stefankroes/ancestry) model.
 * [ActiveAdmin Audit](https://github.com/holyketzer/activeadmin-audit) [PaperTrail](https://github.com/airblade/paper_trail) based audit for ActiveAdmin (@holyketzer)
 * [ActiveAdmin Duplicatable](https://github.com/zorab47/active_admin-duplicatable) Integrate [Amoeba](https://github.com/amoeba-rb/amoeba) to allow the copying of ActiveRecord objects and their associated children, configurable with a DSL on the model.
 * [ActiveAdmin Paranoia](https://github.com/raihan2006i/active_admin_paranoia) Integrate [Paranoia](https://github.com/rubysherpas/paranoia) for soft-deletes.
@@ -38,6 +39,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Date Range Preset](https://github.com/workgena/active_admin_date_range_preset) Preset links for date_range inputs.
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin HstoreEditor](https://github.com/wild5r/activeadmin_hstore_editor) Integrate jsoneditor.js to edit Postgresql hstore values.
+* [ActiveAdmin Refinery Authentication](https://github.com/appmospheres/activeadmin-refinery-authentication) An authentication library for Refinery, using ActiveAdmin.
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
 * [ActiveAdmin Sortable Tree](https://github.com/zorab47/active_admin-sortable_tree) Adds tree and list views to resource index, sortable via drag'n'drop (@Zorab47).
