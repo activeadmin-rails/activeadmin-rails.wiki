@@ -9,9 +9,7 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 
 ## Documentation
 * [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md)
-* [Official Documentation](https://github.com/activeadmin/activeadmin/tree/master/docs#activeadmin-documentation) (master)
-* [Unofficial Documentation](http://www.activeadmin.org/docs/documentation.html) (1.0.0.pre4)
-* [Original documentation](http://activeadmin.info/docs/documentation.html) (v0.6, out of date)
+* [Official Documentation](http://activeadmin.info/documentation.html) (master)
 * [YARD](http://www.rubydoc.info/github/activeadmin/activeadmin) (master)
 
 ## Example Apps
