@@ -80,6 +80,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [[How to display the version tag and commit hash of the currently deployed source on the dashboard]]
 
 ## Forms
+* [A Minimalist Guide to Customizing ActiveAdmin Forms](https://spin.atomicobject.com/2016/05/20/customize-activeadmin-forms/)
 * [[Form Partial Tricks]]
 * [[Nested forms with polymorphic association in Active Admin Formtastic]]
 * [[Showing an uploaded image in the form]]
