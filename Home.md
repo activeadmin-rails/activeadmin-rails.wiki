@@ -84,6 +84,8 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [[Nested forms with polymorphic association in Active Admin Formtastic]]
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
+* [Uploading Files](https://spin.atomicobject.com/2016/01/29/uploading-files-active-admin/)
+* [Uploading Files Using Paperclip](https://spin.atomicobject.com/2016/07/23/file-upload-active-admin-paperclip/)
 * [[CKEditor integration]]
 * [[Combine datetime picker with activeadmin]]
 * [[Change datepicker I18n]]
