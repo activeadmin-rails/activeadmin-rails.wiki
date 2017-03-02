@@ -27,7 +27,7 @@ However, this doesn't yet handle the edit page because the `form` method ignores
 ActiveAdmin.register Post do
   controller do
     def edit
-      @page_title = "Awesome Title"
+      @page_title = "Awesome Title for my #{resource.name}"
     end
   end
 end
