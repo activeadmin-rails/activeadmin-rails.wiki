@@ -7,6 +7,9 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 * [Getting Started with Rails... Adding ActiveAdmin and Markdown](https://reinteractive.net/posts/43-activeadmin-and-markdown-on-your-15-minute-blog-part-4) (2013)
 * [Railscasts #284](http://railscasts.com/episodes/284-active-admin) (2011)
 
+## Advanced Tutorials
+* [Rails 5 API + ActiveAdmin + Create React App](https://medium.com/superhighfives/a-top-shelf-web-stack-rails-5-api-activeadmin-create-react-app-de5481b7ec0b) (2017)
+
 ## Documentation
 * [README file](https://github.com/activeadmin/activeadmin/blob/master/README.md)
 * [Official Documentation](http://activeadmin.info/documentation.html) (master)
@@ -141,10 +144,12 @@ See also [[Plugins]]
 * [Akita on Rails](http://www.akitaonrails.com/ActiveAdmin)
 * [Criando páginas não tão estáticas no rails](http://helabs.com/blog/2013/08/12/criando-paginas-nao-tao-estaticas-no-rails/)
 
-## Alternatives
+## [Alternatives](#alternatives)
 ### Ruby on Rails
 * [RailsAdmin](https://github.com/sferik/rails_admin), see this [comparison article](http://batsov.com/articles/2011/11/20/admin-interfaces-for-rails-apps-railsadmin-vs-activeadmin/).
 * Thoughtbot's Grayson Wright [announcing Administrate](https://robots.thoughtbot.com/announcing-administrate), 'a better way'.
+
+[OSSERT](https://evilmartians.com/chronicles/open-source-software-whats-in-a-poke)'s project health stats for [ActiveAdmin](https://ossert.evilmartians.io/activeadmin), [Administrate](https://ossert.evilmartians.io/administrate), and [RailsAdmin](https://ossert.evilmartians.io/rails_admin)
 
 See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
 and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
@@ -153,5 +158,5 @@ and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
 * [Ember CLI Admin](http://ember-admin.com/) for Ember.
 
 ### Other
-* [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
+* [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](http://www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
 * [Forest](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted commercial solution.
