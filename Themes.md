@@ -16,8 +16,9 @@ Allows change of color schemes with ease.
 ## [Active Admin Flat Skin](https://github.com/ayann/active_admin_flat_skin)
 [![Beautiful themes for Rails ActiveAdmin: Active Admin Flat Skin](https://raw.githubusercontent.com/varyonic/activeadmin-themes/master/img/active_admin_flat_skin.jpg)](https://github.com/ayann/active_admin_flat_skin)
 
-## [Formaweb Formadmin](https://github.com/formaweb/formadmin)
-Modern and responsive theme.
+## [Formadmin](https://github.com/formaweb/formadmin)
+Modern and responsive theme for Active Admin used by Formaweb.
+![Formadmin](https://github.com/formaweb/formadmin/raw/master/formadmin.png)
 
 ## [ActiveAdmin LTE](https://github.com/CapSens/activeadmin-lte)
 Mentioned in #3347.
