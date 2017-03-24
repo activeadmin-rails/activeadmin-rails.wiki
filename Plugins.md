@@ -8,7 +8,7 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 * [ActiveAdmin Reform](https://github.com/bolshakov/activeadmin-reform) Integrate Trailblazer Reform form objects (@Bolshakov).
 * [ActiveAdmin Role](https://github.com/yhirano55/active_admin_role) Role based authorization with CanCanCan.
 * [ActiveAdmin Settings Cached](https://github.com/artofhuman/activeadmin_settings_cached) UI interface for rails-settings-cached.
-* [ActiveAdmin State Machine](https://github.com/macfanatic/active_admin-state_machine) Integrate state_machine gem.
+* [ActiveAdmin State Machine](https://github.com/macfanatic/active_admin-state_machine) Integrate state_machine gem, see [this article](http://blog.madebylotus.com/blog/how-to-integrate-activeadmin-state-machine).
 * [ActiveAdmin Translate](https://github.com/netzpirat/activeadmin-translate) Translate models with Globalize.
 * [ActiveAdmin Versioning](https://github.com/yhirano55/active_admin_versioning) Viewable versions using [PaperTrail](https://github.com/airblade/paper_trail) by (@yhirano55)
 
@@ -42,6 +42,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Async Panel](https://github.com/holyketzer/activeadmin-async_panel) AJAX-powered async panels.
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin HstoreEditor](https://github.com/wild5r/activeadmin_hstore_editor) Integrate jsoneditor.js to edit Postgresql hstore values.
+* [Leolay Generators](https://github.com/marcomd/Active_Leonardo) Scaffold generator for use with ActiveAdmin.
 * [ActiveAdmin Refinery Authentication](https://github.com/appmospheres/activeadmin-refinery-authentication) An authentication library for Refinery, using ActiveAdmin.
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
