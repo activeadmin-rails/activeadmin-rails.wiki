@@ -32,6 +32,7 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 
 #### Engines (Gems)
 * [Community Engine](http://communityengine.org/). A Social Networking Plugin for Ruby on Rails ([source](https://github.com/bborn/communityengine)).
+* [Lentil](https://github.com/NCSU-Libraries/lentil). Rails Engine that supports the harvesting of images from Instagram ([source](https://github.com/NCSU-Libraries/lentil)).
 * [PageFlow](http://pageflow.io/). Tool for the easy creation of multimedia reports ([source](https://github.com/codevise/pageflow)).
 
 [Search for more...](https://github.com/activeadmin/activeadmin/network/dependents)
