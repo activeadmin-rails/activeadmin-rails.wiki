@@ -43,6 +43,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin HstoreEditor](https://github.com/wild5r/activeadmin_hstore_editor) Integrate jsoneditor.js to edit Postgresql hstore values.
 * [Leolay Generators](https://github.com/marcomd/Active_Leonardo) Scaffold generator for use with ActiveAdmin.
+* [Activeadmin Poro Decorator](https://github.com/kiote/activeadmin-poro-decorator) Simple alternative to Draper, see article ['What I dislike about Draper'](https://thepugautomatic.com/2014/03/draper/).
 * [ActiveAdmin Refinery Authentication](https://github.com/appmospheres/activeadmin-refinery-authentication) An authentication library for Refinery, using ActiveAdmin.
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
