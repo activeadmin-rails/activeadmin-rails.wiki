@@ -31,13 +31,12 @@ Skin based on Google's Material Design (Viget Labs).
 ## [Responsive ActiveAdmin](https://github.com/ball-hayden/responsive_active_admin)
 Responsive design for ActiveAdmin.
 
-## [ActiveSkin](https://github.com/rstgroup/active_skin)
-Flat skin for ActiveAdmin.
-
 ## [ActiveAdmin Theme](https://github.com/activeadmin-plugins/active_admin_theme)
 Flat skin for ActiveAdmin (@Fivell).
 
 [![Beautiful themes for Rails ActiveAdmin: Active Admin Theme](https://raw.githubusercontent.com/varyonic/activeadmin-themes/master/img/active_admin_theme.png)](https://github.com/activeadmin-plugins/active_admin_theme)
 
 ## [Active Skin](https://github.com/rstgroup/active_skin)
-[![Beautiful themes for Rails ActiveAdmin: Active Skin](https://raw.githubusercontent.com/varyonic/activeadmin-themes/master/img/active_skin.png)](https://github.com/rstgroup/active_skin)
+Popular flat skin for ActiveAdmin. Released by Wojtek Krysiak of Polish consultancy RST Group in May 2014.
+
+![Demo themed with AciveSkin](images/demo-active-skin.png)
