@@ -2,7 +2,7 @@
 
 This technique will be consistent with the underlying mechanism used by Rails' built-in nested attributes for associations. 
 
-To delete an attachment. an `Author` model with an `avatar` attachment:
+This example will use an `Author` model with an existing `avatar` attachment that we want to be able to delete in ActiveAdmin:
 
 ```rb
 class Author < ApplicationRecord
