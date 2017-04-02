@@ -1,6 +1,6 @@
 # Deleting Paperclip Attachments with ActiveAdmin
 
-This technique will be consistent with how Rails' built-in nested attributes for associations work once the magic and mystery is removed. 
+This technique will be consistent with the underlying mechanism used by Rails' built-in nested attributes for associations. 
 
 To delete an attachment. an `Author` model with an `avatar` attachment:
 
