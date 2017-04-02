@@ -27,7 +27,7 @@ class Author < ApplicationRecord
 
 + def avatar_attributes=(attributes)
 +   # Marks the attachment for destruction on next save,
-#   # if the attributes hash contains a _destroy flag:
++   # if the attributes hash contains a _destroy flag:
 +   avatar.clear if has_destroy_flag?(attributes)
 + end
 end
@@ -35,7 +35,7 @@ end
 
 The method calls `Paperclip::Attachment#clear` to mark the attachment for destruction when the model is next saved.
 
-## Step 2: Setup ActiveAdmin form and strong params
+## Step 2: Setup ActiveAdmin strong params
 
 Open `app/admin/authors.rb` (use the correct file path for your app) and setup strong parameters to permit the `_destroy` flag nested attribute:
 
@@ -46,4 +46,26 @@ ActiveAdmin.register Author do
 -  permit_params :name, :bio, :avatar
 +  permit_params :name, :bio, :avatar, avatar_attributes: [:_destroy]
 
+```
+
+## Step 3: Add nested `_destroy` checkbox to ActiveAdmin form
+
+In `app/admin/authors.rb` setup the `form` block to include a `_destroy` checkbox:
+
+
+```diff
+  form do |f|
+    f.semantic_errors
+    f.inputs do
+      f.input :name
+      f.input :bio
+      f.input :avatar, as: :file
++     if f.object.avatar.present?
++       f.semantic_fields_for :avatar_attributes do |avatar_fields|
++         avatar_fields.input :_destroy, as: :boolean, label: 'Delete?'
++       end
++     end
+    end
+    f.actions
+  end
 ```
