@@ -50,8 +50,7 @@ ActiveAdmin.register Author do
 
 ## Step 3: Add nested `_destroy` checkbox to ActiveAdmin form
 
-In `app/admin/authors.rb` setup the `form` block to include a `_destroy` checkbox:
-
+In `app/admin/authors.rb` setup the `form` block to include a `_destroy` checkbox. This checkbox must be nested within `<attachment_name>_attributes` using `semantic_fields_for` (or one of the other nested attributes methods provided by formtastic).
 
 ```diff
   form do |f|
@@ -69,3 +68,5 @@ In `app/admin/authors.rb` setup the `form` block to include a `_destroy` checkbo
     f.actions
   end
 ```
+
+Your form should now show a delete checkbox when there is an attachment present. Checking this checkbox and submitting a valid form ought to delete the attachment.
