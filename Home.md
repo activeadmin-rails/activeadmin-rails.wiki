@@ -96,6 +96,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [[Nested model form image upload]]
 * [Uploading Files](https://spin.atomicobject.com/2016/01/29/uploading-files-active-admin/)
 * [Uploading Files Using Paperclip](https://spin.atomicobject.com/2016/07/23/file-upload-active-admin-paperclip/)
+* [[Deleting Paperclip Attachments with ActiveAdmin]]
 * [[CKEditor integration]]
 * [[Combine datetime picker with activeadmin]]
 * [[Change datepicker I18n]]
