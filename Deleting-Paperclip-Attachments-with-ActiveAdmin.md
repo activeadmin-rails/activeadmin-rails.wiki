@@ -28,7 +28,7 @@ class Author < ApplicationRecord
 + def avatar_attributes=(attributes)
 +   # Marks the attachment for destruction on next save,
 +   # if the attributes hash contains a _destroy flag:
-+   avatar.clear if has_destroy_flag?(attributes)
++   avatar.clear if has_destroy_flag?(attributes) && !avatar.dirty?
 + end
 end
 ```
