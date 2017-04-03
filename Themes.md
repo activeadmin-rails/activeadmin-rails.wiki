@@ -1,6 +1,7 @@
 Thanks to [Fernando Paladini](https://github.com/varyonic/activeadmin-themes) for collecting these screenshots.
 
 ## [Active Bootstrap Skin](https://github.com/vinhnglx/active_bootstrap_skin)
+Bootstrap 3 theme release by Vinh Nguyen (vinhnglx) in Malaysia in March 2016.  Relies on bootstrap-sass gem.
 [![Beautiful themes for Rails ActiveAdmin: Active Bootstrap Skin](https://raw.githubusercontent.com/varyonic/activeadmin-themes/master/img/active_bootstrap_skin.png)](https://github.com/vinhnglx/active_bootstrap_skin)
 
 ## [Face of ActiveAdmin](https://github.com/kvokka/face_of_active_admin)
