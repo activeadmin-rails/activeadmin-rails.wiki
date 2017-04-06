@@ -71,7 +71,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 See also [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activeadmin-plugins)
 * [ActiveAdmin Generator](https://github.com/unmantained-activeadmin-plugins/activeadmin-generator)
 * [ActiveAdmin Globalize](https://github.com/stefanoverna/activeadmin-globalize3) Translate resource fields.
-* [ActiveAdmin Mongoid](https://github.com/elia/activeadmin-mongoid) Mongoid support, see #2716
+* [ActiveAdmin Mongoid](https://github.com/elia/activeadmin-mongoid) Mongoid support, see #2716 and [this update](https://www.webvolta.com/blog/activeadmin-with-rails-5-and-mongoid-6) from WebVolta.
 * [ActiveAdmin Mongomapper](https://github.com/doabit/activeadmin-mongomapper)
 * [ActiveAdmin Pagination](https://github.com/activeadmin-plugins/active_admin_pagination) merged as #3748
 * [ActiveAdmin Settings](https://github.com/slate-studio/activeadmin-settings) Settings backend.
