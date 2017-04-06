@@ -45,6 +45,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 ### Other
 * [ActiveAdmin Async Panel](https://github.com/holyketzer/activeadmin-async_panel) AJAX-powered async panels.
 * [ActiveAdmin HstoreEditor](https://github.com/wild5r/activeadmin_hstore_editor) Integrate jsoneditor.js to edit Postgresql hstore values.
+* [ActiveAdmin Index as Calendar](https://github.com/bys-control/activeadmin-index_as_calendar) Adds calendar index view to ActiveAdmin resources.
 * [Leolay Generators](https://github.com/marcomd/Active_Leonardo) Scaffold generator for use with ActiveAdmin.
 * [Activeadmin Poro Decorator](https://github.com/kiote/activeadmin-poro-decorator) Simple alternative to Draper, see article ['What I dislike about Draper'](https://thepugautomatic.com/2014/03/draper/).
 * [ActiveAdmin Refinery Authentication](https://github.com/appmospheres/activeadmin-refinery-authentication) An authentication library for Refinery, using ActiveAdmin.
