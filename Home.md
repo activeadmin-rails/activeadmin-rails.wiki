@@ -76,7 +76,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Tracking user logins and displaying results in ActiveAdmin](https://labs.kollegorna.se/blog/2015/05/activeadmin-logins/)
 * [ActiveAdmin and CanCan](http://blog.genuitytech.com/2012/02/26/activeadmin-and-cancan/)
 
-## Index Pages, Filters and Scopes
+## [Index Pages, Filters and Scopes](#index-pages-filters-and-scopes)
 * [Excluding columns](https://coderwall.com/p/epu-va/shortcut-for-customizing-activeadmin-columns)
 * [Custom Filters Using Ransacker In ActiveAdmin Interfaces](http://nikhgupta.com/code/activeadmin/custom-filters-using-ransacker-in-activeadmin-interfaces/)
 * [ActiveAdmin Filters—Unlocking the Power of Ransack](http://viget.com/extend/activeadmin-filters-unlocking-the-power-of-ransack)
