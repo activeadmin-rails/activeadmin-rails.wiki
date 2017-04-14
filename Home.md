@@ -20,7 +20,7 @@ Although 1.0.0 has been 'in progress' since [October 2013](https://github.com/ac
 ## Example Apps
 * [Demo Store](https://github.com/activeadmin/demo.activeadmin.info). A store application to use in tutorials.
 * [SprintApp](https://github.com/macfanatic/SprintApp). Project management and time tracking. Unmaintained since Oct. 2014, based on fork of ActiveAdmin 0.5.
-* [Active Invoices](https://github.com/ianmurrays/active_invoices). Very simple invoicing application unmaintained since 2012.
+* [Active Invoices](https://github.com/ianmurrays/active_invoices). Very simple invoicing application unmaintained since 2012 ([blog post](https://code.tutsplus.com/tutorials/create-beautiful-administration-interfaces-with-active-admin--net-21729)).
 
 ## Projects using ActiveAdmin
 ### Open Source on GitHub
