@@ -163,4 +163,4 @@ and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
 
 ### Other
 * [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](http://www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
-* [Forest](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted commercial solution.
+* [Forest](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted commercial solution with [open source local plugin](https://github.com/ForestAdmin/forest-rails).
