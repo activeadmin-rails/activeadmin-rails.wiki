@@ -36,19 +36,17 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 
 ### Date Picker
 * [ActiveAdmin Date Range Preset](https://github.com/workgena/active_admin_date_range_preset) Preset links for date_range inputs.
+* [Active Admin Datetime Picker](https://github.com/activeadmin-plugins/active_admin_datetimepicker) Uses [XDSoft DateTimePicker](http://xdsoft.net/jqplugins/datetimepicker/) (@Fivell).
 * [Just Datetime Picker](https://github.com/mspanc/just-datetime-picker)
 
 ### WYSIWYG Editor
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
 
-### Other
+### Other Components
 * [ActiveAdmin Async Panel](https://github.com/holyketzer/activeadmin-async_panel) AJAX-powered async panels.
 * [ActiveAdmin HstoreEditor](https://github.com/wild5r/activeadmin_hstore_editor) Integrate jsoneditor.js to edit Postgresql hstore values.
 * [ActiveAdmin Index as Calendar](https://github.com/bys-control/activeadmin-index_as_calendar) Adds calendar index view to ActiveAdmin resources.
-* [Leolay Generators](https://github.com/marcomd/Active_Leonardo) Scaffold generator for use with ActiveAdmin.
-* [Activeadmin Poro Decorator](https://github.com/kiote/activeadmin-poro-decorator) Simple alternative to Draper, see article ['What I dislike about Draper'](https://thepugautomatic.com/2014/03/draper/).
-* [ActiveAdmin Refinery Authentication](https://github.com/appmospheres/activeadmin-refinery-authentication) An authentication library for Refinery, using ActiveAdmin.
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
 * [ActiveAdmin Sortable Tree](https://github.com/zorab47/active_admin-sortable_tree) Adds tree and list views to resource index, sortable via drag'n'drop (@Zorab47).
 
@@ -60,9 +58,13 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Associations](https://github.com/vigetlabs/active_admin_associations) Better editing of associations.
 * [ActiveAdmin Jcrop](https://github.com/Ricardonacif/active_admin_jcrop) Enables cropping image fields when editing.
 * [ActiveAdmin Jobs](https://github.com/platanus/activeadmin_jobs) Play nice with Active Job, providing user feedback .
+* [Leolay Generators](https://github.com/marcomd/Active_Leonardo) Scaffold generator for use with ActiveAdmin.
 * [ActiveAdmin Logins](https://github.com/kollegorna/activeadmin-logins) Logs login details after a user signs in, it stores IP address, user agent, country and city.
 * [ActiveAdmin Mail](https://github.com/joshmn/active_admin_mail) Fetch template from database, render with Liquid and send with ActionMailer.
 * [ActiveAdmin Magicfields](https://github.com/Silvaire/activeadmin-magicfields) Bring some of Wordpress' Advanced Custom Fields plugin features to ActiveAdmin (@Platanus).
+* [ActiveAdmin Polymorphic](https://github.com/hyperoslo/activeadmin_polymorphic) Bring has_many polymorphic nested forms into your ActiveAdmin.
+* [Activeadmin Poro Decorator](https://github.com/kiote/activeadmin-poro-decorator) Simple alternative to Draper, see article ['What I dislike about Draper'](https://thepugautomatic.com/2014/03/draper/).
+* [ActiveAdmin Refinery Authentication](https://github.com/appmospheres/activeadmin-refinery-authentication) An authentication library for Refinery, using ActiveAdmin.
 * [ActiveAdmin Scoped Collection Actions](https://github.com/activeadmin-plugins/active_admin_scoped_collection_actions) Provides batch Update and Delete for Filters + Scope (@Fivell).
 
 [Search GitHub for more ActiveAdmin repositories...](https://github.com/search?o=desc&q=active_admin+activeadmin&s=stars&type=Repositories)
