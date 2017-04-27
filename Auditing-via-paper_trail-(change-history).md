@@ -1,4 +1,4 @@
-paper_trail is a gem used for auditing and versioning your models. We can easily use it with active_admin to show a list of recently modified items in the admin screen.
+[paper_trail](https://github.com/airblade/paper_trail) is a gem used for auditing and versioning your models. We can easily use it with active_admin to show a list of recently modified items in the admin screen.
 
 Example:
 
