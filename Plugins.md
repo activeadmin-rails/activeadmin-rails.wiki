@@ -59,7 +59,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Jcrop](https://github.com/Ricardonacif/active_admin_jcrop) Enables cropping image fields when editing.
 * [ActiveAdmin Jobs](https://github.com/platanus/activeadmin_jobs) Play nice with Active Job, providing user feedback .
 * [Leolay Generators](https://github.com/marcomd/Active_Leonardo) Scaffold generator for use with ActiveAdmin.
-* [ActiveAdmin Logins](https://github.com/kollegorna/activeadmin-logins) Logs login details after a user signs in, it stores IP address, user agent, country and city.
+* [ActiveAdmin Logins](https://github.com/kollegorna/activeadmin-logins) Logs login details after a user signs in, it stores IP address, user agent, country and city ([blog post](https://labs.kollegorna.se/blog/2015/05/activeadmin-logins/)).
 * [ActiveAdmin Mail](https://github.com/joshmn/active_admin_mail) Fetch template from database, render with Liquid and send with ActionMailer.
 * [ActiveAdmin Magicfields](https://github.com/Silvaire/activeadmin-magicfields) Bring some of Wordpress' Advanced Custom Fields plugin features to ActiveAdmin (@Platanus).
 * [ActiveAdmin Polymorphic](https://github.com/hyperoslo/activeadmin_polymorphic) Bring has_many polymorphic nested forms into your ActiveAdmin.
