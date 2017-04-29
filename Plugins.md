@@ -2,7 +2,6 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 
 ## Gem Integration
 * [ActiveAdmin AncestryView](https://github.com/Dimkarodinz/activeadmin_ancestry_view) Vizualize tree of [Ancestry](https://github.com/stefankroes/ancestry) model.
-* [ActiveAdmin Audit](https://github.com/holyketzer/activeadmin-audit) [PaperTrail](https://github.com/airblade/paper_trail) based audit for ActiveAdmin (@holyketzer)
 * [ActiveAdmin Duplicatable](https://github.com/zorab47/active_admin-duplicatable) Integrate [Amoeba](https://github.com/amoeba-rb/amoeba) to allow the copying of ActiveRecord objects and their associated children, configurable with a DSL on the model.
 * [ActiveAdmin Paranoia](https://github.com/raihan2006i/active_admin_paranoia) Integrate [Paranoia](https://github.com/rubysherpas/paranoia) for soft-deletes.
 * [ActiveAdmin Reform](https://github.com/bolshakov/activeadmin-reform) Integrate Trailblazer Reform form objects (@Bolshakov).
@@ -10,7 +9,12 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 * [ActiveAdmin Settings Cached](https://github.com/artofhuman/activeadmin_settings_cached) UI interface for rails-settings-cached.
 * [ActiveAdmin State Machine](https://github.com/macfanatic/active_admin-state_machine) Integrate state_machine gem, see [this article](http://blog.madebylotus.com/blog/how-to-integrate-activeadmin-state-machine).
 * [ActiveAdmin Translate](https://github.com/netzpirat/activeadmin-translate) Translate models with Globalize.
+
+## Auditing
+* [ActiveAdmin Audit](https://github.com/holyketzer/activeadmin-audit) [PaperTrail](https://github.com/airblade/paper_trail) based audit for ActiveAdmin (@holyketzer)
 * [ActiveAdmin Versioning](https://github.com/yhirano55/active_admin_versioning) Viewable versions using [PaperTrail](https://github.com/airblade/paper_trail) by (@yhirano55)
+
+See also [[Auditing via paper_trail (change history)]]
 
 ## Import/Export
 * [ActiveAdmin Axlsx](https://github.com/randym/activeadmin-axlsx) OOXML (xlsx) downloads for Active Admin resources.
