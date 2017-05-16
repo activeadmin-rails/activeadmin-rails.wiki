@@ -4,7 +4,6 @@
 * [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) ([sample code](https://github.com/echessa/active_admin_example)) (2014)
 * [Getting Started with Rails... Adding ActiveAdmin and Markdown](https://reinteractive.net/posts/43-activeadmin-and-markdown-on-your-15-minute-blog-part-4) (2013)
 * [Railscasts #284](http://railscasts.com/episodes/284-active-admin) (2011)
-
 * [Rails5へのActiveAdminの導入](http://qiita.com/lulu-ulul/items/6ad2a6f04bf949af98b2)
 
 ## Advanced Tutorials
@@ -80,6 +79,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [ActiveAdmin Filters—Unlocking the Power of Ransack](http://viget.com/extend/activeadmin-filters-unlocking-the-power-of-ransack)
 * [ActiveAdminでカスタムフィルターを実装する](http://in.fablic.co.jp/entry/2017/04/12/120505) A filter that can be searched from the conditions of multiple columns.
 * [ActiveAdmin: Custom column and its filter](http://codeonhill.com/activeadmin-custom-column-and-its-filter/)
+* [How to filter IS NULL in ActiveAdmin](http://stackoverflow.com/questions/12038138/how-to-filter-is-null-in-activeadmin)
 * [Using ActiveRecord scopes with activeadmin](http://www.reinteractive.net/posts/189-using-activerecord-scopes-with-activeadmin)
 * [Presenting SQL views through ActiveAdmin](http://lorefnon.me/2014/07/13/presenting-sql-views-through-active-admin.html)
 * [Make some column quick-editable on the index list page](http://amolnpujari.wordpress.com/2013/10/23/activeadmin-cool-tweaks/)
