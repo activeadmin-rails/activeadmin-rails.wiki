@@ -44,7 +44,6 @@ render partial: 'bar_inputs', locals: { f: f }
 Create a .html.arb file at app/views/active_admin/resource/_bar_inputs.html.arb with the contents you want in the partial, e.g.
 
 ```rb
-# Note the `inputs` call has been changed to `f.inputs` on the first line:
 f.inputs 'Some fields' do
   f.input :name
   f.input :title
