@@ -37,7 +37,7 @@ Best in place is a jQuery based Ajax plug in that can help us to add in place ed
     To make checkbox field editable
     ```ruby
 	# app/admin/project.rb
-	row :name do |project|
+        row :name do |project|
           best_in_place project, :status, as: :checkbox, url: [:admin, project], collection: { false: 'False', true: 'True' }
 	end
 	```
