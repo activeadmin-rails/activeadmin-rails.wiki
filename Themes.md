@@ -41,3 +41,8 @@ Flat theme released by Igor Fedoronchuk and Alex Sikorskiy of DIDWW in December 
 Popular flat skin for ActiveAdmin. Released by Wojtek Krysiak of Polish consultancy RST Group in May 2014.
 
 ![Demo themed with AciveSkin](images/demo-active-skin.png)
+
+## [Arctic Admin](https://github.com/cle61/arctic_admin)
+Responsive design for ActiveAdmin by Clément Prod'homme
+
+![Demo themed with ArcticAdmin](https://github.com/cle61/arctic_admin/blob/master/doc/index.png)
