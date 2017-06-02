@@ -31,11 +31,12 @@ Moved [here](Themes)
 ## UI Components
 ### Menus
 * [ActiveAdmin Menu](https://github.com/yhirano55/active_admin_menu) Manageable menu with YAML.
-* [ActiveAdmin Subnav](https://github.com/zorab47/active_admin-subnav) Enhanced sub-navigation for nested resources.
+* [ActiveAdmin Subnav](https://github.com/zorab47/active_admin-subnav) Enhanced sub-navigation for nested resources (@zorab47).
 
 ### Selects
 See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Select2](https://github.com/mfairburn/activeadmin-select2) Integrate jQuery [Select2](https://select2.github.io/) replacement for select boxes.
+* [ActiveAdmin Selectize](https://github.com/blocknotes/activeadmin_selectize) Integrate jQuery [Selectize.js](http://selectize.github.io/selectize.js/) replacement for select boxes.
 * [ActiveAdmin AjaxFilter](https://github.com/holyketzer/activeadmin-ajax_filter) Filters with AJAX-powered input, uses [selectize.js](http://selectize.github.io/selectize.js/)
 
 ### Date Picker
