@@ -31,10 +31,12 @@
 
 #### Engines (Gems)
 * [Community Engine](http://communityengine.org/). A Social Networking Plugin for Ruby on Rails ([source](https://github.com/bborn/communityengine)).
+* [Goldencobra CMS](https://github.com/ikuseiGmbH/Goldencobra)
 * [Lentil](https://github.com/NCSU-Libraries/lentil). Rails Engine that supports the harvesting of images from Instagram ([source](https://github.com/NCSU-Libraries/lentil)).
 * [PageFlow](http://pageflow.io/). Tool for the easy creation of multimedia reports ([source](https://github.com/codevise/pageflow)).
 
 [Search for more...](https://github.com/activeadmin/activeadmin/network/dependents)
+[Search on libraries.io](https://libraries.io/rubygems/activeadmin/dependent_repositories)
 
 ### Other
 * See [Siftery](https://siftery.com/activeadmin) and [Stackshare](https://stackshare.io/active-admin)
