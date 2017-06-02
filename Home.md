@@ -88,6 +88,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 
 ## Resources
 * [[Set page title]]
+* [How to add has_one](https://github.com/activeadmin/activeadmin/issues/4614#issuecomment-305701650)
 * [[Define a resource inside an engine]]
 * [[How to display the version tag and commit hash of the currently deployed source on the dashboard]]
 
