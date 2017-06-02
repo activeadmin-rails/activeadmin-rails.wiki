@@ -161,6 +161,7 @@ and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
 ### JavaScript
 * [Rubix](http://rubix-docs.sketchpixy.com/rails) Rails 5 API + React.
 * [Ember CLI Admin](http://ember-admin.com/) for Ember.
+* [KeystoneJS](http://keystonejs.com/) Depends on MongoDB ([demo](http://demo.keystonejs.com/keystone))
 
 ### Other
 * [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](http://www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
