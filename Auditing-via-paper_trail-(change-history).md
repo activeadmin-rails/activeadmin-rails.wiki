@@ -78,14 +78,16 @@ in `app/admin/posts.rb`:
 
 ```ruby
 ActiveAdmin.register Post do
-  member_action :show do
+  sidebar :versionate, :partial => "layouts/version", :only => :show
+
+  controller do
+    def show
       @post = Post.includes(versions: :item).find(params[:id])
       @versions = @post.versions 
       @post = @post.versions[params[:version].to_i].reify if params[:version]
       show! #it seems to need this
+     end
   end
-
-  sidebar :versionate, :partial => "layouts/version", :only => :show
 end
 ```
 then create the partial in `app/views/layouts/_version.html.erb` with this:
