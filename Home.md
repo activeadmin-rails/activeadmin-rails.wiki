@@ -92,7 +92,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [[Define a resource inside an engine]]
 * [[How to display the version tag and commit hash of the currently deployed source on the dashboard]]
 
-## Forms
+## [Forms](#forms)
 * [A Minimalist Guide to Customizing ActiveAdmin Forms](https://spin.atomicobject.com/2016/05/20/customize-activeadmin-forms/)
 * [[Form Partial Tricks]]
 * [[Nested forms with polymorphic association in Active Admin Formtastic]]
@@ -101,6 +101,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Uploading Files](https://spin.atomicobject.com/2016/01/29/uploading-files-active-admin/)
 * [Uploading Files Using Paperclip](https://spin.atomicobject.com/2016/07/23/file-upload-active-admin-paperclip/)
 * [[Deleting Paperclip Attachments with ActiveAdmin]]
+* [How to add Attachinary input in rails active admin](https://stackoverflow.com/questions/44413120/how-to-add-attachinary-input-in-rails-active-admin) Uses [Attachinary](http://cloudinary.com/blog/attachinary_a_modern_attachments_solution_for_ruby_on_rails)
 * [[CKEditor integration]]
 * [[Combine datetime picker with activeadmin]]
 * [[Change datepicker I18n]]
