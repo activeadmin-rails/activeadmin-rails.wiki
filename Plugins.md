@@ -36,7 +36,7 @@ Moved [here](Themes)
 ### Selects
 See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Select2](https://github.com/mfairburn/activeadmin-select2) Integrate jQuery [Select2](https://select2.github.io/) replacement for select boxes.
-* [ActiveAdmin Selectize](https://github.com/blocknotes/activeadmin_selectize) Integrate jQuery [Selectize.js](http://selectize.github.io/selectize.js/) replacement for select boxes.
+* [ActiveAdmin Selectize](https://github.com/blocknotes/activeadmin_selectize) Integrate jQuery [Selectize.js](http://selectize.github.io/selectize.js/) replacement for select boxes.  Supports multi-select for many-to-many associations.
 * [ActiveAdmin AjaxFilter](https://github.com/holyketzer/activeadmin-ajax_filter) Filters with AJAX-powered input, uses [selectize.js](http://selectize.github.io/selectize.js/)
 
 ### Date Picker
