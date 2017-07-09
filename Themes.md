@@ -1,5 +1,8 @@
 Thanks to [Fernando Paladini](https://github.com/varyonic/activeadmin-themes) for collecting these screenshots.
 
+## [ArcticAdmin](https://github.com/cle61/arctic_admin)
+Simple theme. [Demo](https://arctic-admin.herokuapp.com/)
+
 ## [ActiveAdmin Blaze Theme](https://github.com/blocknotes/activeadmin_blaze_theme)
 ActiveAdmin theme which use Blaze CSS toolkit.  May 2017.
 
