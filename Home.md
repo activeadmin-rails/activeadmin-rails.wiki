@@ -85,6 +85,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Using ActiveRecord scopes with activeadmin](http://www.reinteractive.net/posts/189-using-activerecord-scopes-with-activeadmin)
 * [Presenting SQL views through ActiveAdmin](http://lorefnon.me/2014/07/13/presenting-sql-views-through-active-admin.html)
 * [Make some column quick-editable on the index list page](http://amolnpujari.wordpress.com/2013/10/23/activeadmin-cool-tweaks/)
+* [How to put sidebar / filters on top of the ActiveAdmin index list](https://stackoverflow.com/questions/45185615/how-to-put-sidebar-filters-on-top-of-the-activeadmin-index-list)
 
 ## Resources
 * [[Set page title]]
