@@ -8,7 +8,6 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 * [ActiveAdmin Role](https://github.com/yhirano55/active_admin_role) Role based authorization with CanCanCan.
 * [ActiveAdmin Settings Cached](https://github.com/artofhuman/activeadmin_settings_cached) UI interface for rails-settings-cached.
 * [ActiveAdmin State Machine](https://github.com/macfanatic/active_admin-state_machine) Integrate state_machine gem, see [this article](http://blog.madebylotus.com/blog/how-to-integrate-activeadmin-state-machine).
-* [ActiveAdmin Translate](https://github.com/netzpirat/activeadmin-translate) Translate models with Globalize.
 
 ## Auditing
 * [ActiveAdmin Audit](https://github.com/holyketzer/activeadmin-audit) [PaperTrail](https://github.com/airblade/paper_trail) based audit for ActiveAdmin (@holyketzer)
@@ -27,6 +26,10 @@ See also [[Auditing via paper_trail (change history)]]
 
 ## Themes
 Moved [here](Themes)
+
+## Translations
+* [ActiveAdmin Globalize](https://github.com/fabn/activeadmin-globalize) Translate resource fields.  Forked from [original by Stefano Verna](https://github.com/stefanoverna/activeadmin-globalize3).
+* [ActiveAdmin Translate](https://github.com/netzpirat/activeadmin-translate) Translate models with Globalize.
 
 ## UI Components
 ### Menus
@@ -77,7 +80,6 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 ## Unmaintained
 See also [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activeadmin-plugins)
 * [ActiveAdmin Generator](https://github.com/unmantained-activeadmin-plugins/activeadmin-generator)
-* [ActiveAdmin Globalize](https://github.com/stefanoverna/activeadmin-globalize3) Translate resource fields.
 * [ActiveAdmin Mongoid](https://github.com/elia/activeadmin-mongoid) Mongoid support, see #2716 and [this update](https://www.webvolta.com/blog/activeadmin-with-rails-5-and-mongoid-6) from WebVolta.
 * [ActiveAdmin Mongomapper](https://github.com/doabit/activeadmin-mongomapper)
 * [ActiveAdmin Pagination](https://github.com/activeadmin-plugins/active_admin_pagination) merged as #3748
