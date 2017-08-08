@@ -83,6 +83,6 @@ See also [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activ
 * [ActiveAdmin Generator](https://github.com/unmantained-activeadmin-plugins/activeadmin-generator)
 * [ActiveAdmin Mongomapper](https://github.com/doabit/activeadmin-mongomapper)
 * [ActiveAdmin Pagination](https://github.com/activeadmin-plugins/active_admin_pagination) merged as #3748
-* [ActiveAdmin Settings](https://github.com/slate-studio/activeadmin-settings) Settings backend.
+* [ActiveAdmin Settings](https://github.com/slate-studio/activeadmin-settings) Settings backend, replaced by Settings Cached.
 * [ActiveAdmin Sortable](https://github.com/jcuervo/activeadmin-sortable)
 * [ActiveTrail](https://github.com/fernandes/activetrail) TrailBlazer integration.
