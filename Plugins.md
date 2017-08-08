@@ -3,6 +3,7 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 ## Gem Integration
 * [ActiveAdmin AncestryView](https://github.com/Dimkarodinz/activeadmin_ancestry_view) Vizualize tree of [Ancestry](https://github.com/stefankroes/ancestry) model.
 * [ActiveAdmin Duplicatable](https://github.com/zorab47/active_admin-duplicatable) Integrate [Amoeba](https://github.com/amoeba-rb/amoeba) to allow the copying of ActiveRecord objects and their associated children, configurable with a DSL on the model.
+* [ActiveAdmin Mongoid](https://github.com/activeadmin/activeadmin-mongoid) Mongoid support, see #2716 and [this update](https://www.webvolta.com/blog/activeadmin-with-rails-5-and-mongoid-6) from WebVolta.
 * [ActiveAdmin Paranoia](https://github.com/raihan2006i/active_admin_paranoia) Integrate [Paranoia](https://github.com/rubysherpas/paranoia) for soft-deletes.
 * [ActiveAdmin Reform](https://github.com/bolshakov/activeadmin-reform) Integrate Trailblazer Reform form objects (@Bolshakov).
 * [ActiveAdmin Role](https://github.com/yhirano55/active_admin_role) Role based authorization with CanCanCan.
@@ -80,7 +81,6 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 ## Unmaintained
 See also [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activeadmin-plugins)
 * [ActiveAdmin Generator](https://github.com/unmantained-activeadmin-plugins/activeadmin-generator)
-* [ActiveAdmin Mongoid](https://github.com/elia/activeadmin-mongoid) Mongoid support, see #2716 and [this update](https://www.webvolta.com/blog/activeadmin-with-rails-5-and-mongoid-6) from WebVolta.
 * [ActiveAdmin Mongomapper](https://github.com/doabit/activeadmin-mongomapper)
 * [ActiveAdmin Pagination](https://github.com/activeadmin-plugins/active_admin_pagination) merged as #3748
 * [ActiveAdmin Settings](https://github.com/slate-studio/activeadmin-settings) Settings backend.
