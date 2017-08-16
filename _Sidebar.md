@@ -2,4 +2,4 @@
 * [[Plugins]]
 * [[Themes]]
 * [[Upgrading ActiveAdmin]]
-* [[Who uses ActiveAdmin]]
+* [[Who uses Active Admin]]
