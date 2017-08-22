@@ -113,7 +113,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [ActiveAdmin Tables](http://codequizzes.wordpress.com/2013/05/22/activeadmin-tables/)
 * [ActiveAdmin simple_table](http://rubyglasses.blogspot.com.br/2015/02/activeadmin-simpletable.html) A simple HTML table component in Arbre.
 * [Pagination on table_for inside sections and panels](https://github.com/activeadmin/activeadmin/issues/1116)
-* [Duplicate row]
+* [[Duplicate row]]
 
 ## Charts
 * [Adding Google Charts to your Active Admin Application](https://spin.atomicobject.com/2016/11/23/adding-google-charts-active-admin-application/) uses Chartkick
