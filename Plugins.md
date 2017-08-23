@@ -50,6 +50,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 
 ### WYSIWYG Editor
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
+* [ActiveAdmin Medium Editor](https://github.com/blocknotes/activeadmin_medium_editor) plugin to use [medium-editor](https://yabwe.github.io/medium-editor/), a compact and clean WYSIWYG editor.
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
 
 ### Other Components
