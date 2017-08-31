@@ -13,3 +13,8 @@
 * [South Beach Skin Care](https://lifecellskin.com) - Cosmetics marketing business in Miami.
 * [VersaPay](https://versapay.com) - Canadian payments processing company where this project was started.
 
+## Consultancies
+### North America
+* HashRocket
+* Lotus
+* Viget

@@ -77,6 +77,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 
 ## [Index Pages, Filters and Scopes](#index-pages-filters-and-scopes)
 * [Excluding columns](https://coderwall.com/p/epu-va/shortcut-for-customizing-activeadmin-columns)
+* [Customize ActiveAdmin Index Filters](https://hashrocket.com/blog/posts/customize-activeadmin-index-filters)
 * [Custom Filters Using Ransacker In ActiveAdmin Interfaces](http://nikhgupta.com/code/activeadmin/custom-filters-using-ransacker-in-activeadmin-interfaces/)
 * [ActiveAdmin Filters—Unlocking the Power of Ransack](http://viget.com/extend/activeadmin-filters-unlocking-the-power-of-ransack)
 * [ActiveAdminでカスタムフィルターを実装する](http://in.fablic.co.jp/entry/2017/04/12/120505) A filter that can be searched from the conditions of multiple columns.
