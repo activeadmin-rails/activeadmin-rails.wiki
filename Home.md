@@ -160,6 +160,8 @@ See also [[Plugins]]
 
 [OSSERT](https://evilmartians.com/chronicles/open-source-software-whats-in-a-poke)'s project health stats for [ActiveAdmin](https://ossert.evilmartians.io/activeadmin), [Administrate](https://ossert.evilmartians.io/administrate), and [RailsAdmin](https://ossert.evilmartians.io/rails_admin)
 
+[GitTrends](http://gittrends.io/#/about) stats for [ActiveAdmin](http://gittrends.io/#/repos/activeadmin/activeadmin), [Administrate](http://gittrends.io/#/repos/thoughtbot/administrate), and [RailsAdmin](http://gittrends.io/#/repos/sferik/rails_admin)
+
 See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
 and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
 ### JavaScript
