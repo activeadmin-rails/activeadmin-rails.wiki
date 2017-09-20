@@ -42,6 +42,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Select2](https://github.com/mfairburn/activeadmin-select2) Integrate jQuery [Select2](https://select2.github.io/) replacement for select boxes.
 * [ActiveAdmin Selectize](https://github.com/blocknotes/activeadmin_selectize) Integrate jQuery [Selectize.js](http://selectize.github.io/selectize.js/) replacement for select boxes.  Supports multi-select for many-to-many associations.
 * [ActiveAdmin AjaxFilter](https://github.com/holyketzer/activeadmin-ajax_filter) Filters with AJAX-powered input, uses [selectize.js](http://selectize.github.io/selectize.js/)
+* [ActiveAdmin Select Many](https://github.com/blocknotes/activeadmin_select_many) improves one-to-many and many-to-many associations selection
 
 ### Date Picker
 * [ActiveAdmin Date Range Preset](https://github.com/workgena/active_admin_date_range_preset) Preset links for date_range inputs.
