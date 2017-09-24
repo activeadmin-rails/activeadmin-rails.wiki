@@ -56,7 +56,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 
 ### Other Components
 * [ActiveAdmin Async Panel](https://github.com/holyketzer/activeadmin-async_panel) AJAX-powered async panels.
-* [ActiveAdmin Dynamic Fields](https://github.com/blocknotes/activeadmin_dynamic_fields) Add dynamic behavior to fields (ex. check a checkbox -> hides a text field, etc.)
+* [ActiveAdmin Dynamic Fields](https://github.com/blocknotes/activeadmin_dynamic_fields) Add dynamic behavior to fields (ex. check a checkbox -> hides a text field, etc.), inline field editing in index view, load dynamic content in dialogs
 * [ActiveAdmin HstoreEditor](https://github.com/wild5r/activeadmin_hstore_editor) Integrate jsoneditor.js to edit Postgresql hstore values.
 * [ActiveAdmin Index as Calendar](https://github.com/bys-control/activeadmin-index_as_calendar) Adds calendar index view to ActiveAdmin resources.
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
