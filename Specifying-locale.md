@@ -6,7 +6,12 @@ Add the following line to `config/initializers/active_admin.rb`:
 #config/initializers/active_admin.rb
 config.before_filter :set_admin_locale
 ```
+or if you are using Rails 5.1+:
 
+```ruby
+#config/initializers/active_admin.rb
+config.before_action :set_admin_locale
+```
 and define the following method in your ```application_controller.rb```:
 
 ```ruby
