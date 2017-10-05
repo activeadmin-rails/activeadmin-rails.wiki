@@ -61,6 +61,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Index as Calendar](https://github.com/bys-control/activeadmin-index_as_calendar) Adds calendar index view to ActiveAdmin resources.
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
 * [ActiveAdmin Sortable Tree](https://github.com/zorab47/active_admin-sortable_tree) Adds tree and list views to resource index, sortable via drag'n'drop (@Zorab47).
+* [ActiveAdminLatLng](https://github.com/forsaken1/activeadmin-latlng) Plugin for setting up latitude and longitude on map.
 
 ### Combinations
 * [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).  Includes range filter, Select2, Paperclip integration, AASM integration, Enum integration, boolean values, number formatting, list, color picker and date time picker.
