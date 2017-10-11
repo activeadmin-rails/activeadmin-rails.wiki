@@ -124,7 +124,7 @@ then create the partial in `app/views/layouts/_version.html.erb` with this:
 <% end %>
 ```
 
-###Adding a history page.
+### Adding a history page.
 you can add it by including a member action. like this
 in 
 `admin/posts.rb`
