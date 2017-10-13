@@ -75,6 +75,9 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Tracking user logins and displaying results in ActiveAdmin](https://labs.kollegorna.se/blog/2015/05/activeadmin-logins/)
 * [ActiveAdmin and CanCan](http://blog.genuitytech.com/2012/02/26/activeadmin-and-cancan/)
 
+## Layout
+* https://stackoverflow.com/questions/7452418/how-can-i-customize-the-active-admin-layout
+
 ## [Index Pages, Filters and Scopes](#index-pages-filters-and-scopes)
 * [Excluding columns](https://coderwall.com/p/epu-va/shortcut-for-customizing-activeadmin-columns)
 * [Customize ActiveAdmin Index Filters](https://hashrocket.com/blog/posts/customize-activeadmin-index-filters)
