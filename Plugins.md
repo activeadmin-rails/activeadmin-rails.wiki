@@ -9,6 +9,9 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 * [ActiveAdmin Role](https://github.com/yhirano55/active_admin_role) Role based authorization with CanCanCan.
 * [ActiveAdmin Settings Cached](https://github.com/artofhuman/activeadmin_settings_cached) UI interface for rails-settings-cached.
 * [ActiveAdmin State Machine](https://github.com/macfanatic/active_admin-state_machine) Integrate state_machine gem, see [this article](http://blog.madebylotus.com/blog/how-to-integrate-activeadmin-state-machine).
+* [ActiveAdmin CEP Auto Complete](https://github.com/dhyegofernando/active_admin-cep_auto_complete) Auto complete your addresses fields 
+ (for Brazilian CEP only) with [postmon-ruby](https://github.com/PostmonAPI/postmon-ruby) gem integration.
+* [ActiveAdmin Humanized Enum](https://github.com/dhyegofernando/active_admin-humanized_enum) Easily translate ActiveRecord's enums with [active_record-humanized_enum](https://github.com/dhyegofernando/active_record-humanized_enum) gem integration.
 
 ## Auditing
 * [ActiveAdmin Audit](https://github.com/holyketzer/activeadmin-audit) [PaperTrail](https://github.com/airblade/paper_trail) based audit for ActiveAdmin (@holyketzer)
@@ -62,6 +65,9 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
 * [ActiveAdmin Sortable Tree](https://github.com/zorab47/active_admin-sortable_tree) Adds tree and list views to resource index, sortable via drag'n'drop (@Zorab47).
 * [ActiveAdminLatLng](https://github.com/forsaken1/activeadmin-latlng) Plugin for setting up latitude and longitude on map.
+* [ActiveAdmin Form Errors](https://github.com/dhyegofernando/active_admin-form_errors) Pretty form errors by default.
+* [ActiveAdmin jQuery Inputmask](https://github.com/dhyegofernando/active_admin-jquery_inputmask) Easily add jquery inputmask.
+* [ActiveAdmin Advanced Create Another](https://github.com/dhyegofernando/active_admin-advanced_create_another) Create another resource with strength by default in your forms.
 
 ### Combinations
 * [ActiveAdmin Addons](https://github.com/platanus/activeadmin_addons) Set of addons to improve the UI (@Platanus).  Includes range filter, Select2, Paperclip integration, AASM integration, Enum integration, boolean values, number formatting, list, color picker and date time picker.
