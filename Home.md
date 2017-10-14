@@ -1,4 +1,4 @@
-## Introductory Tutorials
+## [Introductory Tutorials](#tutorials)
 * [GoRails episode](https://gorails.com/episodes/using-activeadmin-to-build-an-admin-ui) (2016)
 * [ActiveAdmin: panel de administración para Ruby on Rails](http://www.lineadecodigo.es/activeadmin-panel-de-administracion-para-ruby-on-rails) (2017)
 * [Easy Admin Interfaces with Active Admin in Rails](https://www.sitepoint.com/easy-admin-interfaces-active-admin-rails/) ([sample code](https://github.com/echessa/active_admin_example)) (2014)
@@ -14,7 +14,7 @@
 * [Official Documentation](http://activeadmin.info/documentation.html) (master)
 * [YARD](http://www.rubydoc.info/github/activeadmin/activeadmin) (master)
 
-## Example Apps
+## [Example Apps](#eample-apps)
 * [Demo Store](https://github.com/activeadmin/demo.activeadmin.info). A store application to use in tutorials.
 * [SprintApp](https://github.com/macfanatic/SprintApp). Project management and time tracking. Unmaintained since Oct. 2014, based on fork of ActiveAdmin 0.5.
 * [Active Invoices](https://github.com/ianmurrays/active_invoices). Very simple invoicing application unmaintained since 2012 ([blog post](https://code.tutsplus.com/tutorials/create-beautiful-administration-interfaces-with-active-admin--net-21729)).
@@ -159,23 +159,4 @@ See also [[Plugins]]
 * [Criando páginas não tão estáticas no rails](http://helabs.com/blog/2013/08/12/criando-paginas-nao-tao-estaticas-no-rails/)
 
 ## [Alternatives](#alternatives)
-### Ruby on Rails
-* [RailsAdmin](https://github.com/sferik/rails_admin), see this [comparison article](http://batsov.com/articles/2011/11/20/admin-interfaces-for-rails-apps-railsadmin-vs-activeadmin/).
-* Thoughtbot's Grayson Wright [announcing Administrate](https://robots.thoughtbot.com/announcing-administrate), 'a better way'.
-
-[OSSERT](https://evilmartians.com/chronicles/open-source-software-whats-in-a-poke)'s project health stats for [ActiveAdmin](https://ossert.evilmartians.io/activeadmin), [Administrate](https://ossert.evilmartians.io/administrate), and [RailsAdmin](https://ossert.evilmartians.io/rails_admin)
-
-[GitTrends](http://gittrends.io/#/about) stats for [ActiveAdmin](http://gittrends.io/#/repos/activeadmin/activeadmin), [Administrate](http://gittrends.io/#/repos/thoughtbot/administrate), and [RailsAdmin](http://gittrends.io/#/repos/sferik/rails_admin)
-
-See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
-and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
-### JavaScript
-* [Rubix](http://rubix-docs.sketchpixy.com/rails) Rails 5 API + React.
-* [Ember CLI Admin](http://ember-admin.com/) for Ember.
-* [KeystoneJS](http://keystonejs.com/) Depends on MongoDB ([demo](http://demo.keystonejs.com/keystone))
-
-### Other
-* [AdminArchitect](https://medium.com/@endi1982/adminarchitect-activeadmin-for-laravel-a0602a80369), ActiveAdmin for Laravel.
-* [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](http://www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
-* [Forest](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted commercial solution with [open source local plugin](https://github.com/ForestAdmin/forest-rails).
-* [QOR](https://getqor.com/en) for Go.
+[[Alternatives]]
