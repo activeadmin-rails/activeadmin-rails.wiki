@@ -76,7 +76,8 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [ActiveAdmin and CanCan](http://blog.genuitytech.com/2012/02/26/activeadmin-and-cancan/)
 
 ## Layout
-* https://stackoverflow.com/questions/7452418/how-can-i-customize-the-active-admin-layout
+* [How can I customize the active admin layout?](https://stackoverflow.com/questions/7452418/how-can-i-customize-the-active-admin-layout) Most active QA on StackOverflow.
+* [How to put sidebar / filters on top of the ActiveAdmin index list](https://stackoverflow.com/questions/45185615/how-to-put-sidebar-filters-on-top-of-the-activeadmin-index-list) A simple CSS hack.
 
 ## [Index Pages, Filters and Scopes](#index-pages-filters-and-scopes)
 * [Excluding columns](https://coderwall.com/p/epu-va/shortcut-for-customizing-activeadmin-columns)
@@ -90,7 +91,6 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Presenting SQL views through ActiveAdmin](http://lorefnon.me/2014/07/13/presenting-sql-views-through-active-admin.html)
 * [[How to Add In Page Editing Using Gem best_in_place]]
 * [Make some column quick-editable on the index list page](http://amolnpujari.wordpress.com/2013/10/23/activeadmin-cool-tweaks/)
-* [How to put sidebar / filters on top of the ActiveAdmin index list](https://stackoverflow.com/questions/45185615/how-to-put-sidebar-filters-on-top-of-the-activeadmin-index-list)
 
 ## Resources
 * [[Set page title]]
