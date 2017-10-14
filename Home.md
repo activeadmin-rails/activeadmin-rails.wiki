@@ -91,6 +91,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Presenting SQL views through ActiveAdmin](http://lorefnon.me/2014/07/13/presenting-sql-views-through-active-admin.html)
 * [[How to Add In Page Editing Using Gem best_in_place]]
 * [Make some column quick-editable on the index list page](http://amolnpujari.wordpress.com/2013/10/23/activeadmin-cool-tweaks/)
+* [Quick add and quick edit on ActiveAdmin](http://helabs.com/blog/2014/05/28/quick-add-and-quick-edit-on-active-admin/) Using Fancybox to popup 'add' and 'edit' jQuery dialogs.
 
 ## Resources
 * [[Set page title]]
@@ -148,7 +149,6 @@ See also [[Plugins]]
 * [Extending ActiveAdmin DSL](https://coderwall.com/p/wadeva/extending-activeadmin-dsl) macfanatic discusses acts_as_list
 * [How to Hide Your ActiveAdmin Path](https://coderwall.com/p/2luxig/how-to-hide-your-activeadmin-path) Random folder path for ActiveAdmin.
 * [Sharing code between ActiveAdmin resources](http://tmichel.github.io/2015/02/22/sharing-code-between-activeadmin-resources/)
-* [Quick add and quick edit on ActiveAdmin](http://helabs.com/blog/2014/05/28/quick-add-and-quick-edit-on-active-admin/)
 * [Autocomplete Using ActiveAdmin and Rails 3, Including Has Many Associations and Polymorphic Models](http://www.metaltoad.com/blog/activeadmin-autocomplete-rails3)
 * [a quick javascript lightbox](http://amolnpujari.wordpress.com/2013/12/19/a-quick-javascript-lightbox/)
 * [Add custom style for active admin boolean fileds](http://salayhin.wordpress.com/2014/04/24/add-custom-style-for-active-admin-boolean-fileds/)
