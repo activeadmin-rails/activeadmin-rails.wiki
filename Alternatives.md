@@ -9,6 +9,7 @@
 See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
 and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
 ### JavaScript
+* [admin-on-rest](https://marmelab.com/admin-on-rest/) [source](https://github.com/marmelab/admin-on-rest)
 * [Rubix](http://rubix-docs.sketchpixy.com/rails) Rails 5 API + React.
 * [Ember CLI Admin](http://ember-admin.com/) for Ember.
 * [KeystoneJS](http://keystonejs.com/) Depends on MongoDB ([demo](http://demo.keystonejs.com/keystone))
