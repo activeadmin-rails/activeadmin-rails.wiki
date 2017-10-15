@@ -56,6 +56,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin Froala Editor](https://github.com/blocknotes/activeadmin_froala_editor) plugin to use [Froala WYSIWYG editor](https://github.com/froala/wysiwyg-editor).
 * [ActiveAdmin Medium Editor](https://github.com/blocknotes/activeadmin_medium_editor) plugin to use [medium-editor](https://yabwe.github.io/medium-editor/), a compact and clean WYSIWYG editor.
+* [ActiveAdmin Quill Editor](https://github.com/blocknotes/activeadmin_quill_editor) plugin to use Quill Rich Text Editor.
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
 
 ### Other Components
