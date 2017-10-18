@@ -9,7 +9,7 @@ Responsive design for ActiveAdmin by Clément Prod'homme
 
 ## [ActiveAdmin Blaze Theme](https://github.com/blocknotes/activeadmin_blaze_theme)
 ActiveAdmin theme which use Blaze CSS toolkit.  May 2017.
-[![Compact and clean BlazeCSS theme](https://raw.githubusercontent.com/blocknotes/activeadmin_blaze_theme/master/screenshot1.jpg)](https://github.com/blocknotes/activeadmin_blaze_theme)
+[![Compact and clean BlazeCSS theme](https://raw.githubusercontent.com/blocknotes/activeadmin_blaze_theme/master/extra/screenshot1.jpg)](https://github.com/blocknotes/activeadmin_blaze_theme)
 
 ## [Active Bootstrap Skin](https://github.com/vinhnglx/active_bootstrap_skin)
 Bootstrap 3 theme release by Vinh Nguyen (vinhnglx) in Malaysia in March 2016.  Relies on bootstrap-sass gem.
