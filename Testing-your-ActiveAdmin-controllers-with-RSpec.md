@@ -33,7 +33,7 @@ end
 
 ### Combustion
 
-As we are testing a gem that uses Rails, we used Pat's [Combustion](github.com/pat/combustion) gem to create a dummy Rails application inside our gem so we can make controllers and requests tests, check the gem page and our commit how to set it up.
+As we are testing a gem that uses Rails, we used Pat's [Combustion](https://github.com/pat/combustion) gem to create a dummy Rails application inside our gem so we can make controllers and requests tests, check the gem page and our commit how to set it up.
 
 1. Setup Combustion
 2. Add a `spec/internal/config/initializers/activeadmin.rb` file
