@@ -144,7 +144,7 @@ See also [[Plugins]]
 
 ## Other Awesome Posts
 * [How To Add Active Admin to a Rails 5 API Application](http://www.carlosramireziii.com/how-to-add-active-admin-to-a-rails-5-api-application.html)
-* [8 Insanely Useful ActiveAdmin Customizations](http://viget.com/extend/8-insanely-useful-activeadmin-customizations)
+* [8 Insanely Useful ActiveAdmin Customizations](https://www.viget.com/articles/8-insanely-useful-activeadmin-customizations)
 * [ActiveAdmin - Disable JSON/XML export](https://coderwall.com/p/qzlssg/activeadmin-disable-json-xml-export)
 * [Extending ActiveAdmin DSL](https://coderwall.com/p/wadeva/extending-activeadmin-dsl) macfanatic discusses acts_as_list
 * [How to Hide Your ActiveAdmin Path](https://coderwall.com/p/2luxig/how-to-hide-your-activeadmin-path) Random folder path for ActiveAdmin.
