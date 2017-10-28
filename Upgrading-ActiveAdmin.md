@@ -48,4 +48,4 @@ default_actions changed to actions
 
 Supports Rails 4.2
 
-form_buffers removed
+form_buffers removed.  ERB form partials may stop rendering correctly, see [stackoverflow](https://stackoverflow.com/questions/46570284/forms-on-partial-doesnt-render-properly/46585964)
