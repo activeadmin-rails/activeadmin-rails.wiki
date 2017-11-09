@@ -80,6 +80,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [How to put sidebar / filters on top of the ActiveAdmin index list](https://stackoverflow.com/questions/45185615/how-to-put-sidebar-filters-on-top-of-the-activeadmin-index-list) A simple CSS hack.
 
 ## [Index Pages, Filters and Scopes](#index-pages-filters-and-scopes)
+* [4 steps to add auto complete in ActiveAdmin](https://github.com/activeadmin/activeadmin/issues/1754)
 * [Excluding columns](https://coderwall.com/p/epu-va/shortcut-for-customizing-activeadmin-columns)
 * [Customize ActiveAdmin Index Filters](https://hashrocket.com/blog/posts/customize-activeadmin-index-filters)
 * [Custom Filters Using Ransacker In ActiveAdmin Interfaces](http://nikhgupta.com/code/activeadmin/custom-filters-using-ransacker-in-activeadmin-interfaces/)
