@@ -54,7 +54,6 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [Just Datetime Picker](https://github.com/mspanc/just-datetime-picker)
 
 ### WYSIWYG Editor
-* [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin Froala Editor](https://github.com/blocknotes/activeadmin_froala_editor) plugin to use [Froala WYSIWYG editor](https://github.com/froala/wysiwyg-editor).
 * [ActiveAdmin Medium Editor](https://github.com/blocknotes/activeadmin_medium_editor) plugin to use [medium-editor](https://yabwe.github.io/medium-editor/), a compact and clean WYSIWYG editor.
 * [ActiveAdmin Quill Editor](https://github.com/blocknotes/activeadmin_quill_editor) plugin to use [Quill Rich Text Editor](https://github.com/quilljs/quill).
@@ -93,6 +92,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 
 ## Unmaintained
 See also [Unmaintained ActiveAdmin Plugins](https://github.com/unmantained-activeadmin-plugins)
+* [ActiveAdmin Editor](https://github.com/ejholmes/active_admin_editor) WYSIWYG HTML editor for the Active Admin interface using wysihtml5 (wysihtml?).
 * [ActiveAdmin Generator](https://github.com/unmantained-activeadmin-plugins/activeadmin-generator)
 * [ActiveAdmin Mongomapper](https://github.com/doabit/activeadmin-mongomapper)
 * [ActiveAdmin Pagination](https://github.com/activeadmin-plugins/active_admin_pagination) merged as #3748
