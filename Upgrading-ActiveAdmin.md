@@ -48,4 +48,5 @@ default_actions changed to actions
 
 Supports Rails 4.2
 
-form_buffers removed.  ERB form partials may stop rendering correctly, see [stackoverflow](https://stackoverflow.com/questions/46570284/forms-on-partial-doesnt-render-properly/46585964)
+form_buffers removed.  ERB form partials may stop rendering correctly, see [stackoverflow](https://stackoverflow.com/questions/46570284/forms-on-partial-doesnt-render-properly/46585964).
+See also [Undefined method safe\_append= for nil](https://github.com/activeadmin/activeadmin/issues/3916).
