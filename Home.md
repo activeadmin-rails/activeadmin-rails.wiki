@@ -95,6 +95,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Quick add and quick edit on ActiveAdmin](http://helabs.com/blog/2014/05/28/quick-add-and-quick-edit-on-active-admin/) Using Fancybox to popup 'add' and 'edit' jQuery dialogs.
 
 ## Resources
+* [ActiveAdmin list of registered pages and resources](https://stackoverflow.com/questions/19549627/activeadmin-list-of-registered-pages-and-resources)
 * [[Set page title]]
 * [How to Handle Singletons in ActiveAdmin](https://www.viget.com/articles/how-to-handle-singletons-in-activeadmin)
 * [How to add has_one](https://github.com/activeadmin/activeadmin/issues/4614#issuecomment-305701650)
