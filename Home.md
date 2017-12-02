@@ -27,6 +27,7 @@
 * [Lale.Help](http://lale.help/features). Online platform for organizing volunteers in refugee aid ([source](https://github.com/lale-help/lale-help)).
 * [Podemos](https://participa.podemos.info/es). Spanish political volunteer organization.
 * [SumOfUs Campaigns](https://www.sumofus.org/campaigns/). Online Campaign Platform ([source](https://github.com/SumOfUs/Champaign)).
+* [Super-IMAP](https://github.com/rustyio/super-imap) alternative to Context.io. Helps you build email-driven applications ([source](https://github.com/rustyio/super-imap)).
 * [TimeOverflow](https://www.timeoverflow.org/pages/about). Time Bank, a form of alternative economics ([source](https://github.com/coopdevs/timeoverflow)).
 
 #### Engines (Gems)
