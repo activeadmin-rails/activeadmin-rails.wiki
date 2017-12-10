@@ -43,6 +43,8 @@ Skin based on Google's Material Design (Viget Labs).
 ## [Responsive ActiveAdmin](https://github.com/ball-hayden/responsive_active_admin)
 Responsive design for ActiveAdmin.
 
+![demo](https://github.com/ball-hayden/responsive_active_admin/raw/master/screenshots/menu.png)
+
 ## [Active Admin Theme](https://github.com/activeadmin-plugins/active_admin_theme)
 Flat theme released by Igor Fedoronchuk and Alex Sikorskiy of DIDWW in December 2014.
 
