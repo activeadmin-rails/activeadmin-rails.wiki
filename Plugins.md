@@ -80,6 +80,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Associations](https://github.com/vigetlabs/active_admin_associations) Better editing of associations.
 * [ActiveAdmin Jcrop](https://github.com/Ricardonacif/active_admin_jcrop) Enables cropping image fields when editing.
 * [ActiveAdmin Jobs](https://github.com/platanus/activeadmin_jobs) Play nice with Active Job, providing user feedback .
+* [ActiveAdmin SidekiqStats](https://github.com/BilalBudhani/activeadmin_sidekiq_stats) View Sidekiq stats in ActiveAdmin dashboard.
 * [Leolay Generators](https://github.com/marcomd/Active_Leonardo) Scaffold generator for use with ActiveAdmin.
 * [ActiveAdmin Logins](https://github.com/kollegorna/activeadmin-logins) Logs login details after a user signs in, it stores IP address, user agent, country and city ([blog post](https://labs.kollegorna.se/blog/2015/05/activeadmin-logins/)).
 * [ActiveAdmin Magicfields](https://github.com/Silvaire/activeadmin-magicfields) Bring some of Wordpress' Advanced Custom Fields plugin features to ActiveAdmin (@Platanus).
