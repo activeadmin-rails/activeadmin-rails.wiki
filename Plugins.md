@@ -88,6 +88,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [Activeadmin Poro Decorator](https://github.com/kiote/activeadmin-poro-decorator) Simple alternative to Draper, see article ['What I dislike about Draper'](https://thepugautomatic.com/2014/03/draper/).
 * [ActiveAdmin Refinery Authentication](https://github.com/appmospheres/activeadmin-refinery-authentication) An authentication library for Refinery, using ActiveAdmin.
 * [ActiveAdmin Scoped Collection Actions](https://github.com/activeadmin-plugins/active_admin_scoped_collection_actions) Provides batch Update and Delete for Filters + Scope (@Fivell).
+* [Krant](https://github.com/codevise/krant) Display broadcast messages and app news.
 
 [Search GitHub for more ActiveAdmin repositories...](https://github.com/search?o=desc&q=active_admin+activeadmin&s=stars&type=Repositories)
 
