@@ -56,3 +56,26 @@ Best in place is a jQuery based Ajax plug in that can help us to add in place ed
     row "Planned Start Date" do |project|
 	  best_in_place project, :planned_start_date , as: :date , url: [:admin,project],  :display_with => lambda { |v| v.try(:strftime,'%b %d, %Y') }
 	end
+
+4. Using the `display_with` option.
+
+    If you use the `display_with` option, you will need to modify your Controllers accordingly using the `respond_with_bip` responder, otherwise saved changes will not be decorated until the page is completely refreshed again.
+    Luckily, this is really easy to address inside a `controller` block.
+    ```ruby
+    controller do
+      def update
+        update! do |success, failure|
+          success.json { respond_with_bip(resource) }
+        end
+      end
+    end
+    ```
+
+   Example: Decorating the Contact Index's Phone Number attribute with `number_to_phone`
+   ```ruby
+   index do
+     column do |contact|
+       best_in_place contact, :phone_number, url: [:admins, contact], display_with: :number_to_phone
+     end
+   end
+   ```
