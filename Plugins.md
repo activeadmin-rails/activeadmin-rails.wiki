@@ -53,7 +53,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [Active Admin Datetime Picker](https://github.com/activeadmin-plugins/active_admin_datetimepicker) Uses [XDSoft DateTimePicker](http://xdsoft.net/jqplugins/datetimepicker/) (@Fivell).
 * [Just Datetime Picker](https://github.com/mspanc/just-datetime-picker)
 
-### WYSIWYG Editor
+### [WYSIWYG Editor](#wysiwig-editor)
 * [ActiveAdmin Froala Editor](https://github.com/blocknotes/activeadmin_froala_editor) plugin to use [Froala WYSIWYG editor](https://github.com/froala/wysiwyg-editor).
 * [ActiveAdmin Medium Editor](https://github.com/blocknotes/activeadmin_medium_editor) plugin to use [medium-editor](https://yabwe.github.io/medium-editor/), a compact and clean WYSIWYG editor.
 * [ActiveAdmin Quill Editor](https://github.com/blocknotes/activeadmin_quill_editor) plugin to use [Quill Rich Text Editor](https://github.com/quilljs/quill).
