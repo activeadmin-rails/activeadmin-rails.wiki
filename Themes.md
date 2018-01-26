@@ -41,7 +41,7 @@ Skin based on Google's Material Design (Viget Labs).
 [![Beautiful themes for Rails ActiveAdmin: ActiveMaterial, based on Google's Material design](https://raw.githubusercontent.com/varyonic/activeadmin-themes/master/img/active_material.png)](https://github.com/vigetlabs/active_material)
 
 ## [Responsive ActiveAdmin](https://github.com/ball-hayden/responsive_active_admin)
-Responsive design for ActiveAdmin.
+Responsive design for ActiveAdmin, see [#3163](https://github.com/activeadmin/activeadmin/pull/3163).
 
 ![demo](https://github.com/ball-hayden/responsive_active_admin/raw/master/screenshots/menu.png)
 
