@@ -5,6 +5,7 @@
 * [Common](https://common.com) - Co-living startup in New York.
 * [FiveStreet](https://www.fivestreet.com/) - Automatic lead response for real estate.
 * [Jackpocket](https://jackpocket.com/) - Lottery app.
+* [Liefery](https://www.liefery.com/) - Last mile shipment delivery in 50 german cities.
 
 ## Businesses
 * [Adtena](http://adtena.com/) - Wifi ad management, Kiev.
