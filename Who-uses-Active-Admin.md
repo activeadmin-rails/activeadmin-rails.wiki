@@ -16,6 +16,7 @@
 * [ORM Technologies](https://www.orm-tech.com/) - Sales & marketing analytics, Dallas.
 * [South Beach Skin Care](https://lifecellskin.com) - Cosmetics marketing business in Miami.
 * [VersaPay](https://versapay.com) - Canadian payments processing company where this project was started.
+* [Schallware](https://www.schallware.de/) - Ultrasound simulator construction, rental and training. Berlin
 
 ## Consultancies
 ### North America
