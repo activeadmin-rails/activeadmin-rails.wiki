@@ -1,4 +1,4 @@
-This page used to be called "_Testing your ActiveAdmin controllers with RSpec_"
+This page used to be called "[Testing your ActiveAdmin controllers with RSpec](https://github.com/activeadmin/activeadmin/wiki/Testing-your-ActiveAdmin-controllers-with-RSpec)"
 
 ## The problem
 
