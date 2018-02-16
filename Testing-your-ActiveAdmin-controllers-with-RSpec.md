@@ -1,53 +1,268 @@
-## The problem
+The old content of this page was moved to [Testing ActiveAdmin within another gem using RSpec and Combustion](https://github.com/activeadmin/activeadmin/wiki/Testing-ActiveAdmin-within-another-gem-using-RSpec-and-Combustion)
 
-During the creation of the gem [ActiveTrail](github.com/fernandes/activetrail) integrating ActiveAdmin with Trailblazer the controller was customized, something like this:
+## The model
+
+`app/models/person.rb`
 
 ```ruby
-ActiveAdmin.register Book do
-  # everything happens here :D
-  controller do
-    include ActiveTrail::Controller
-  end
+class Person < ApplicationRecord
+  validates :first_name, presence: true
 end
 ```
 
-And how to test the controller and make some requests? The routes created dynamically by AA wasn't available when running the test suite, so I inspected AA test suite to see how its done, and here is how the problem was solved:
+## The admin
 
-## The solution
-
-This solution can be checked on this [commit](https://github.com/fernandes/activetrail/commit/064729d533a17263d69503186e987040ae02ecba)
-
-Supposing that we want to make a simple test like this:
+`app/admin/persons.rb`
 
 ```ruby
-RSpec.describe Admin::BooksController, :type => :controller do 
-  describe "GET index" do
-    it "assigns books" do
-      book = Book.create
-      get :index
-      expect(assigns(:books)).to eq([book])
+ActiveAdmin.register Person do
+
+  filter :first_name_or_last_name_cont, label: 'Name'
+  filter :email
+
+  index do
+    selectable_column
+    column :first_name
+    column :last_name
+    column :email
+    actions
+  end
+
+  show do
+    attributes_table do
+      row :first_name
+      row :last_name
+      row :email
     end
   end
+
+  permit_params :first_name,
+                :last_name,
+                :email
+
+  form do |f|
+    f.semantic_errors *f.object.errors.keys
+    f.inputs do
+      f.input :first_name
+      f.input :last_name
+      f.input :email
+    end
+    f.actions
+  end
+
 end
 ```
 
-### Combustion
+### The Controller Tests
 
-As we are testing a gem that uses Rails, we used Pat's [Combustion](https://github.com/pat/combustion) gem to create a dummy Rails application inside our gem so we can make controllers and requests tests, check the gem page and our commit how to set it up.
+Assuming you use the following gems:
 
-1. Setup Combustion
-2. Add a `spec/internal/config/initializers/activeadmin.rb` file
-3. Create resource and comments table on `spec/internal/db/schema.rb`
-4. Edit rspec `spec/spec_helper.rb` and `spec/support/integration_example_group.rb`
+* rspec
+* capybara
+* shoulda-matchers
+* fabrication
 
-### Spec Helper
+`spec/controllers/admin/persons_controller_spec.rb`
 
-I copied spec helper and integration example group from AA repo, so we have [load_default!](https://github.com/fernandes/activetrail/commit/064729d533a17263d69503186e987040ae02ecba#diff-93830fa29d616f7c87903d08b5b1b29aR29) and [reload_routes!](https://github.com/fernandes/activetrail/commit/064729d533a17263d69503186e987040ae02ecba#diff-93830fa29d616f7c87903d08b5b1b29aR43) methods available.
+```ruby
+require 'rails_helper'
 
-Then in our [rspec config](https://github.com/fernandes/activetrail/commit/064729d533a17263d69503186e987040ae02ecba#diff-93830fa29d616f7c87903d08b5b1b29aR117) we can load AA stuff [before](https://github.com/fernandes/activetrail/commit/064729d533a17263d69503186e987040ae02ecba#diff-93830fa29d616f7c87903d08b5b1b29aR119) any test and all routes and resources will be available.
+RSpec.describe Admin::PersonsController, type: :controller do
 
-In activetrail case it was added on rspec config because we just have AA tests, but if you have more, just run this before(:each) on the specific tests.
+  # this lets us inspect the rendered results
+  render_views
 
-Check the full [spec_helper.rb](https://github.com/fernandes/activetrail/blob/064729d533a17263d69503186e987040ae02ecba/spec/spec_helper.rb) and [integration_example_group.rb](https://github.com/fernandes/activetrail/blob/064729d533a17263d69503186e987040ae02ecba/spec/support/integration_example_group.rb) for a complete example.
+  let(:page) { Capybara::Node::Simple.new(response.body) } 
+  let(:user) { Fabricate :user } 
+  before { sign_in user }
 
-ps: After you got controllers tests working, requests will be ok too.
+  let!(:person) { Fabricate :person, beratungsstelle: user.beratungsstelle }
+
+  let(:valid_attributes) do
+    Fabricate.attributes_for :person
+  end
+
+  let(:invalid_attributes) do
+    { first_name: '' }
+  end
+
+  describe "GET index" do
+    it 'returns http success' do
+      get :index
+      expect(response).to have_http_status(:success)
+    end
+    it 'assigns the person' do
+      get :index
+      expect(assigns(:persons)).to include(person)
+    end
+    it "should render the expected columns" do
+      get :index
+      expect(page).to have_content(person.first_name)
+      expect(page).to have_content(person.last_name)
+      expect(page).to have_content(person.email)
+    end
+    let(:filters_sidebar) { page.find('#filters_sidebar_section') }
+    it "filter Name exists" do
+      get :index
+      expect(filters_sidebar).to have_css('label[for="q_first_name_or_last_name_cont"]', text: 'Name')
+      expect(filters_sidebar).to have_css('input[name="q[first_name_or_last_name_cont]"]')
+    end
+    it "filter Name works" do
+      matching_person = Fabricate :person, first_name: 'ABCDEFG'
+      non_matching_person = Fabricate :person, first_name: 'HIJKLMN'
+
+      get :index, params: { q: { first_name_or_last_name_cont: 'BCDEF' } }
+
+      expect(assigns(:persons)).to include(matching_person)
+      expect(assigns(:persons)).not_to include(non_matching_person)
+    end
+  end
+
+  describe "GET new" do
+    it 'returns http success' do
+      get :new
+      expect(response).to have_http_status(:success)
+    end
+    it 'assigns the person' do
+      get :new
+      expect(assigns(:person)).to be_a_new(Person)
+    end
+    it "should render the form elements" do
+      get :new
+      expect(page).to have_field('First name')
+      expect(page).to have_field('Last name')
+      expect(page).to have_field('Email')
+    end
+  end
+
+  describe "POST create" do
+    context "with valid params" do
+      it "creates a new Person" do
+        expect {
+          post :create, params: { person: valid_attributes }
+        }.to change(Person, :count).by(1)
+      end
+
+      it "assigns a newly created person as @person" do
+        post :create, params: { person: valid_attributes }
+        expect(assigns(:person)).to be_a(Person)
+        expect(assigns(:person)).to be_persisted
+      end
+
+      it "redirects to the created person" do
+        post :create, params: { person: valid_attributes }
+        expect(response).to have_http_status(:redirect)
+        expect(response).to redirect_to(admin_person_path(Person.last))
+      end
+
+      it 'should create the person' do
+        post :create, params: { person: valid_attributes }
+        person = Person.last
+
+        expect(person.last_name).to  eq(valid_attributes[:last_name])
+        expect(person.first_name).to eq(valid_attributes[:first_name])
+        expect(person.email).to      eq(valid_attributes[:email])
+      end
+    end
+
+    context "with invalid params" do
+      it 'invalid_attributes return http success' do
+        post :create, params: { person: invalid_attributes }
+        expect(response).to have_http_status(:success)
+      end
+
+      it "assigns a newly created but unsaved person as @person" do
+        post :create, params: { person: invalid_attributes }
+        expect(assigns(:person)).to be_a_new(Person)
+      end
+
+      it 'invalid_attributes do not create a Person' do
+        expect do
+          post :create, params: { person: invalid_attributes }
+        end.not_to change(Person, :count)
+      end
+    end
+  end
+
+  describe "GET edit" do
+    before do
+      get :edit, params: { id: person.id }
+    end
+    it 'returns http success' do
+      expect(response).to have_http_status(:success)
+    end
+    it 'assigns the person' do
+      expect(assigns(:person)).to eq(person)
+    end
+    it "should render the form elements" do
+      expect(page).to have_field('First name', with: person.last_name)
+      expect(page).to have_field('Last name', with: person.first_name)
+      expect(page).to have_field('Email', with: person.email)
+    end
+  end
+
+  describe "PUT update" do
+    context 'with valid params' do
+      before do
+        put :update, params: { id: person.id, person: valid_attributes }
+      end
+      it 'assigns the person' do
+        expect(assigns(:person)).to eq(person)
+      end
+      it 'returns http redirect' do
+        expect(response).to have_http_status(:redirect)
+        expect(response).to redirect_to(admin_person_path(person))
+      end
+      it "should update the person" do
+        person.reload
+
+        expect(person.last_name).to  eq(valid_attributes[:last_name])
+        expect(person.first_name).to eq(valid_attributes[:first_name])
+        expect(person.email).to      eq(valid_attributes[:email])
+      end
+    end
+    context 'with invalid params' do
+      it 'returns http success' do
+        put :update, params: { id: person.id, person: invalid_attributes }
+        expect(response).to have_http_status(:success)
+      end
+      it 'does not change person' do
+        expect do
+          put :update, params: { id: person.id, person: invalid_attributes }
+        end.not_to change { person.reload.first_name }
+      end
+    end
+  end
+
+  describe "GET show" do
+    before do
+      get :show, params: { id: person.id }
+    end
+    it 'returns http success' do
+      expect(response).to have_http_status(:success)
+    end
+    it 'assigns the person' do
+      expect(assigns(:person)).to eq(person)
+    end
+    it "should render the form elements" do
+      expect(page).to have_content(person.last_name)
+      expect(page).to have_content(person.first_name)
+      expect(page).to have_content(person.email)
+    end
+  end
+
+  describe "DELETE #destroy" do
+    it "destroys the requested select_option" do
+      expect {
+        delete :destroy, params: { id: person.id }
+      }.to change(Person, :count).by(-1)
+    end
+
+    it "redirects to the field" do
+      delete :destroy, params: { id: person.id }
+      expect(response).to redirect_to(admin_persons_path)
+    end
+  end
+
+end
+```
