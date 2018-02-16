@@ -76,7 +76,7 @@ RSpec.describe Admin::PersonsController, type: :controller do
   let(:user) { Fabricate :user } 
   before { sign_in user }
 
-  let!(:person) { Fabricate :person, beratungsstelle: user.beratungsstelle }
+  let!(:person) { Fabricate :person }
 
   let(:valid_attributes) do
     Fabricate.attributes_for :person
