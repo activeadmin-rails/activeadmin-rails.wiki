@@ -1,6 +1,7 @@
 See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organization (@Fivell).
 
 ## Gem Integration
+* [ActiveAdmin Active Resource](https://github.com/blocknotes/activeadmin_active_resource/) Integrate Active Resource to use a REST API in place of a local database as data source
 * [ActiveAdmin AncestryView](https://github.com/Dimkarodinz/activeadmin_ancestry_view) Vizualize tree of [Ancestry](https://github.com/stefankroes/ancestry) model.
 * [ActiveAdmin Duplicatable](https://github.com/zorab47/active_admin-duplicatable) Integrate [Amoeba](https://github.com/amoeba-rb/amoeba) to allow the copying of ActiveRecord objects and their associated children, configurable with a DSL on the model.
 * [ActiveAdmin Mongoid](https://github.com/activeadmin/activeadmin-mongoid) Mongoid support, see #2716 and [this update](https://www.webvolta.com/blog/activeadmin-with-rails-5-and-mongoid-6) from WebVolta.
