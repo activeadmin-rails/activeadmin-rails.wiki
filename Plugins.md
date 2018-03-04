@@ -9,6 +9,7 @@ See also [ActiveAdmin Plugins](https://github.com/activeadmin-plugins) organizat
 * [ActiveAdmin Reform](https://github.com/bolshakov/activeadmin-reform) Integrate Trailblazer Reform form objects (@Bolshakov).
 * [ActiveAdmin Role](https://github.com/yhirano55/active_admin_role) Role based authorization with CanCanCan.
 * [ActiveAdmin Settings Cached](https://github.com/artofhuman/activeadmin_settings_cached) UI interface for rails-settings-cached.
+* [ActiveAdmin Simple Form](https://github.com/blocknotes/activeadmin_simple_form) to use Simple Form in place of Formtastic in edit views.
 * [ActiveAdmin State Machine](https://github.com/macfanatic/active_admin-state_machine) Integrate state_machine gem, see [this article](http://blog.madebylotus.com/blog/how-to-integrate-activeadmin-state-machine).
 * [ActiveAdmin CEP Auto Complete](https://github.com/dhyegofernando/active_admin-cep_auto_complete) Auto complete your addresses fields 
  (for Brazilian CEP only) with [postmon-ruby](https://github.com/PostmonAPI/postmon-ruby) gem integration.
