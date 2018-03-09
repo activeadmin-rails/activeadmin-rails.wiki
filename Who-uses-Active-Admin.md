@@ -20,6 +20,7 @@
 
 ## Consultancies
 ### North America
+* [BigBinary](https://bigbinary.com/) - San Francisco
 * [HashRocket](https://hashrocket.com/)
 * [Lotus Apps](http://www.madebylotus.com/)
 * [Mondo Robot](http://www.mondorobot.com/) - Boulder
