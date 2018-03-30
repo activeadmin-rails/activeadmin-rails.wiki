@@ -38,7 +38,7 @@ Or, for all pages at once do this (from [#2891](https://github.com/gregbell/acti
 ```ruby
 ActiveAdmin.register Post do
   controller do
-    before_filter { @page_title = "#{current_user} Posts" }
+    before_action { @page_title = "#{current_user} Posts" }
   end
 end
 ```
