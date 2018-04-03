@@ -32,7 +32,7 @@ resource.should be_include_in_menu
 ### Verifying page details
 ```ruby
 subject { get :index }
-it { subject.should be_success }
+it { is_expected.to be_success }
 let(:partial) { "admin/Your Resource/_index" }
-it { subject.should render_template(:partial => partial) }
+it { is_expected.to render_template(:partial => partial) }
 ```
