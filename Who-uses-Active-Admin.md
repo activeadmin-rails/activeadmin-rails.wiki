@@ -33,6 +33,7 @@
 ### Europe
 * [Codevise](https://codevise.de/) - Cologne
 * [RST Group](https://rst-it.com/en)
+* [RotorMatch](https://www.rotormatch.com/) - Drone race management solution
 
 ### South America
 * [Platanus](https://platan.us/)
