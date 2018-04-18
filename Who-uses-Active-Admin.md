@@ -17,6 +17,7 @@
 * [South Beach Skin Care](https://lifecellskin.com) - Cosmetics marketing business in Miami.
 * [VersaPay](https://versapay.com) - Canadian payments processing company where this project was started.
 * [Schallware](https://www.schallware.de/) - Ultrasound simulator construction, rental and training. Berlin
+* [G2 Crowd](https://www.g2crowd.com/) - Business Software and Services Reviews. Chicago
 
 ## Consultancies
 ### North America
