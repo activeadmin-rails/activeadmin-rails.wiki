@@ -108,6 +108,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [A Minimalist Guide to Customizing ActiveAdmin Forms](https://spin.atomicobject.com/2016/05/20/customize-activeadmin-forms/)
 * [[Form Partial Tricks]]
 * [[Nested forms with polymorphic association in Active Admin Formtastic]]
+* [Adding forms to ActiveAdmin custom pages](https://asafdav2.github.io/2016/adding-forms-to-activeadmin-custom-pages/)
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
 * [Uploading Files](https://spin.atomicobject.com/2016/01/29/uploading-files-active-admin/)
