@@ -95,6 +95,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [[How to Add In Page Editing Using Gem best_in_place]]
 * [Make some column quick-editable on the index list page](http://amolnpujari.wordpress.com/2013/10/23/activeadmin-cool-tweaks/)
 * [Quick add and quick edit on ActiveAdmin](http://helabs.com/blog/2014/05/28/quick-add-and-quick-edit-on-active-admin/) Using Fancybox to popup 'add' and 'edit' jQuery dialogs.
+* [Edit a collection of resources at once with Handsontable](https://medium.com/@mekdigital/activeadmin-edit-a-collection-of-resources-at-once-747a1b625fb6)
 
 ## Resources
 * [ActiveAdmin list of registered pages and resources](https://stackoverflow.com/questions/19549627/activeadmin-list-of-registered-pages-and-resources)
