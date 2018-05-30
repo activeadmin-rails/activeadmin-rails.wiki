@@ -159,8 +159,8 @@ RSpec.describe Admin::PersonsController, type: :controller do
         post :create, params: { person: valid_attributes }
         person = Person.last
 
-        expect(person.last_name).to  eq(valid_attributes[:last_name])
         expect(person.first_name).to eq(valid_attributes[:first_name])
+        expect(person.last_name).to  eq(valid_attributes[:last_name])
         expect(person.email).to      eq(valid_attributes[:email])
       end
     end
@@ -195,8 +195,8 @@ RSpec.describe Admin::PersonsController, type: :controller do
       expect(assigns(:person)).to eq(person)
     end
     it "should render the form elements" do
-      expect(page).to have_field('First name', with: person.last_name)
-      expect(page).to have_field('Last name', with: person.first_name)
+      expect(page).to have_field('First name', with: person.first_name)
+      expect(page).to have_field('Last name', with: person.last_name)
       expect(page).to have_field('Email', with: person.email)
     end
   end
