@@ -87,7 +87,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [Customize ActiveAdmin Index Filters](https://hashrocket.com/blog/posts/customize-activeadmin-index-filters)
 * [Custom Filters Using Ransacker In ActiveAdmin Interfaces](http://nikhgupta.com/code/activeadmin/custom-filters-using-ransacker-in-activeadmin-interfaces/)
 * [ActiveAdmin Filters—Unlocking the Power of Ransack](http://viget.com/extend/activeadmin-filters-unlocking-the-power-of-ransack)
-* [ActiveAdminでカスタムフィルターを実装する](http://in.fablic.co.jp/entry/2017/04/12/120505) A filter that can be searched from the conditions of multiple columns.
+* [ActiveAdminでカスタムフィルターを実装する](http://masacandy.hatenablog.com/entry/2018/07/02/144740) A filter that can be searched from the conditions of multiple columns.
 * [ActiveAdmin: Custom column and its filter](http://codeonhill.com/activeadmin-custom-column-and-its-filter/)
 * [How to filter IS NULL in ActiveAdmin](http://stackoverflow.com/questions/12038138/how-to-filter-is-null-in-activeadmin)
 * [Using ActiveRecord scopes with activeadmin](http://www.reinteractive.net/posts/189-using-activerecord-scopes-with-activeadmin)
