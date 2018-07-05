@@ -122,6 +122,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [[Change datepicker I18n]]
 * [Rails 3 Nested Models in one form using Formtastic and Cocoon gems](http://maxivak.com/rails-3-nested-models-in-one-form-using-formtastic-and-cocoon-gems/)
 * [ActiveAdmin vs Nested Models vs Formtastic vs Acts as Relation](https://coderwall.com/p/cms9ma/) Using ActiveAdmin with multi-table inheritance (MTI)
+* [ActiveAdmin + dry-validation](https://medium.com/@N.I/activeadmin-dry-validation-2cc51e8787f9)
 
 ## Tables
 * [ActiveAdmin Tables](http://codequizzes.wordpress.com/2013/05/22/activeadmin-tables/)
