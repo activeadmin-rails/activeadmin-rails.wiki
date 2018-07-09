@@ -64,11 +64,11 @@ end
 
 To link the `item` column to your model in active_admin use:
 
-```
+```ruby
 column ("Item") do |v| 
-    if v.item
-        link_to v.item, [:admin, v.item]
-    end
+  if v.item
+    link_to v.item, [:admin, v.item]
+  end
 end
 ```
 
