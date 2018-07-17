@@ -66,6 +66,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [[How to invite users in active admin with devise invitable]]
 * [Create an ActiveAdmin account by Cloning a Devise User account](https://coderwall.com/p/k4bbnq/create-an-activeadmin-account-by-cloning-a-devise-user-account)
 * [Implementing Devise Single Sign On with ActiveAdmin](https://coderwall.com/p/xalqmq/rails-4-extranet-and-e-commerce-application-implementing-devise-single-sign-on-with-active-admin-comfy-mexican-sofa-and-spree-commerce)
+* [Adding Two-Factor Authentication in ActiveAdmin](https://medium.com/@acesubido/adding-two-factor-authentication-in-activeadmin-2ed134b60042) using devise-two-factor gem.
 
 ### OAuth
 * [[Log in through OAuth providers]]
