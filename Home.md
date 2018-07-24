@@ -112,6 +112,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [[Form Partial Tricks]]
 * [[Nested forms with polymorphic association in Active Admin Formtastic]]
 * [Adding forms to ActiveAdmin custom pages](https://asafdav2.github.io/2016/adding-forms-to-activeadmin-custom-pages/)
+* [Formtastic without ActiveRecord](http://dondoh-blog.tumblr.com/post/4142258573/formtastic-without-activerecord)
 * [[Showing an uploaded image in the form]]
 * [[Nested model form image upload]]
 * [Uploading Files](https://spin.atomicobject.com/2016/01/29/uploading-files-active-admin/)
