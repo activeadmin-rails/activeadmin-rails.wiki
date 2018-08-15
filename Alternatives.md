@@ -9,12 +9,15 @@
 See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
 and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
 ### JavaScript
-* [admin-on-rest](https://marmelab.com/admin-on-rest/) [source](https://github.com/marmelab/admin-on-rest)
+* [react-admin](https://marmelab.com/react-admin/) ([source](https://github.com/marmelab/react-admin)) 4,900 GitHub stars as of July 2018.
+* [AllcountJS](https://allcountjs.com/) ([source](https://github.com/allcount/allcountjs/)) Angular. Unmaintained.
 * [Rubix](http://rubix-docs.sketchpixy.com/rails) Rails 5 API + React.
 * [Ember CLI Admin](http://ember-admin.com/) for Ember.
 * [KeystoneJS](http://keystonejs.com/) Depends on MongoDB ([demo](http://demo.keystonejs.com/keystone))
 
 ### Other
+* [CUBA.platform](https://www.cuba-platform.com/) ([source](https://github.com/cuba-platform/cuba)) Java.
+* [openxava](http://www.openxava.org/) ([source](https://sourceforge.net/projects/openxava/)) AJAX/Java.
 * [AdminArchitect](https://medium.com/@endi1982/adminarchitect-activeadmin-for-laravel-a0602a80369), ActiveAdmin for Laravel.
 * [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](http://www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
 * [Forest](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted commercial solution with [open source local plugin](https://github.com/ForestAdmin/forest-rails).
