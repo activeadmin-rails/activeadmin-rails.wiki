@@ -13,6 +13,7 @@ and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
 * [AllcountJS](https://allcountjs.com/) ([source](https://github.com/allcount/allcountjs/)) Angular. Unmaintained.
 * [Rubix](http://rubix-docs.sketchpixy.com/rails) Rails 5 API + React.
 * [Ember CLI Admin](http://ember-admin.com/) for Ember.
+* [Retool](https://tryretool.com/) lets you build admin UIs quickly via drag and drop, and connects to databases and APIs. Commercial solution, but also self-hostable.
 * [KeystoneJS](http://keystonejs.com/) Depends on MongoDB ([demo](http://demo.keystonejs.com/keystone))
 
 ### Other
