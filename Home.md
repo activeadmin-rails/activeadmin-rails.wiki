@@ -14,7 +14,7 @@
 * [Official Documentation](http://activeadmin.info/documentation.html) (master)
 * [YARD](http://www.rubydoc.info/github/activeadmin/activeadmin) (master)
 
-## [Example Apps](#eample-apps)
+## [Example Apps](#example-apps)
 * [Demo Store](https://github.com/activeadmin/demo.activeadmin.info). A store application to use in tutorials.
 * [SprintApp](https://github.com/macfanatic/SprintApp). Project management and time tracking. Unmaintained since Oct. 2014, based on fork of ActiveAdmin 0.5.
 * [Active Invoices](https://github.com/ianmurrays/active_invoices). Very simple invoicing application unmaintained since 2012 ([blog post](https://code.tutsplus.com/tutorials/create-beautiful-administration-interfaces-with-active-admin--net-21729)).
