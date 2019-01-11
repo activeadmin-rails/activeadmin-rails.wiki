@@ -1,4 +1,6 @@
 ### Ruby on Rails
+See [Ruby Toolbox Rails Admin Interfaces](https://www.ruby-toolbox.com/categories/rails_admin_interfaces).
+
 * [RailsAdmin](https://github.com/sferik/rails_admin), see this [comparison article](http://batsov.com/articles/2011/11/20/admin-interfaces-for-rails-apps-railsadmin-vs-activeadmin/).
 * Thoughtbot's Grayson Wright [announcing Administrate](https://robots.thoughtbot.com/announcing-administrate), 'a better way'.
 
@@ -7,7 +9,7 @@
 [GitTrends](http://gittrends.io/#/about) stats for [ActiveAdmin](http://gittrends.io/#/repos/activeadmin/activeadmin), [Administrate](http://gittrends.io/#/repos/thoughtbot/administrate), and [RailsAdmin](http://gittrends.io/#/repos/sferik/rails_admin)
 
 See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
-and [Awesome-Ruby.com](http://awesome-ruby.com/#awesome-ruby-admin-interface).
+and [Awesome-Ruby.com](https://awesome-ruby.com/#-admin-interface).
 ### JavaScript
 * [react-admin](https://marmelab.com/react-admin/) ([source](https://github.com/marmelab/react-admin)) 4,900 GitHub stars as of July 2018.
 * [AllcountJS](https://allcountjs.com/) ([source](https://github.com/allcount/allcountjs/)) Angular. Unmaintained.
