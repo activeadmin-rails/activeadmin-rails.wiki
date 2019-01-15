@@ -19,6 +19,7 @@
 * [Schallware](https://www.schallware.de/) - Ultrasound simulator construction, rental and training. Berlin
 * [G2 Crowd](https://www.g2crowd.com/) - Business Software and Services Reviews. Chicago
 * [PharmWare](https://www.pharmware.net/) - Cannnbis LIMS Software. USA
+* [Prevent A Lemon](https://www.preventalemon.com) - On-Demand Vehicle Inspection Service. USA
 
 ## Consultancies
 ### North America
