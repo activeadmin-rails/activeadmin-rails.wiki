@@ -1,4 +1,4 @@
-Thanks to [Fernando Paladini](https://github.com/varyonic/activeadmin-themes) for collecting these screenshots.
+Thanks to [Fernando Paladini](https://github.com/paladini/activeadmin-themes) for collecting these screenshots.
 
 ## [ArcticAdmin](https://github.com/cle61/arctic_admin)
 Responsive design for ActiveAdmin by Clément Prod'homme
