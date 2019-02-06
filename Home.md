@@ -127,6 +127,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 * [ActiveAdmin vs Nested Models vs Formtastic vs Acts as Relation](https://coderwall.com/p/cms9ma/) Using ActiveAdmin with multi-table inheritance (MTI)
 * [ActiveAdmin + dry-validation](https://medium.com/@N.I/activeadmin-dry-validation-2cc51e8787f9)
 * [Using Fake inputs in Formtastic forms](https://blog.klimenko.site/ruby/2018/09/08/formtastic-fake-input.html)
+* [JSONB columns](https://github.com/udacity/activeadmin_json_editor)
 
 ## Tables
 * [ActiveAdmin Tables](http://codequizzes.wordpress.com/2013/05/22/activeadmin-tables/)
