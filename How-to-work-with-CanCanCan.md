@@ -1,1 +1,0 @@
-Please [follow the documentation](https://activeadmin.info/13-authorization-adapter.html#using-the-cancan-adapter) to see how to use ActiveAdmin together with CanCanCan.
