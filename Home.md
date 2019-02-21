@@ -76,7 +76,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 ### Other
 * [[How to add User Accounts for users to administer their personal accounts]]
 * [Tracking user logins and displaying results in ActiveAdmin](https://labs.kollegorna.se/blog/2015/05/activeadmin-logins/)
-* [ActiveAdmin and CanCanCan](https://activeadmin.info/13-authorization-adapter.html#using-the-cancan-adapter)
+* [Authorizing resources with CanCanCan](https://activeadmin.info/13-authorization-adapter.html#using-the-cancan-adapter)
 
 ## Layout
 * [How can I customize the active admin layout?](https://stackoverflow.com/questions/7452418/how-can-i-customize-the-active-admin-layout) Most active QA on StackOverflow.
