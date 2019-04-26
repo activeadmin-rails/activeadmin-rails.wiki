@@ -84,3 +84,6 @@ There are some css hack in app/assets/stylesheets/jquery-ui-timepicker-addon.css
     .ui-timepicker-div dl dd { margin: 0 10px 10px 65px; }
     .ui-timepicker-div td { font-size: 90%; }
     .ui-tpicker-grid-label { background: none; border: none; margin: 0; padding: 0; }
+
+
+If the above CSS does not workout and seems to be breaking, refer this customizable CSS [here](https://github.com/Deepak1711/active-admin-patches/blob/master/jquery-ui-timepicker-addon.css).
