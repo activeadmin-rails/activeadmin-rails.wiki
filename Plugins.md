@@ -71,6 +71,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin JFU Upload](https://github.com/blocknotes/activeadmin_jfu_upload) To use jQuery-File-Upload in form uploads (it supports chunked file uploads for large files)
 * [ActiveAdmin Sortable Table](https://github.com/bolshakov/activeadmin_sortable_table) Drag and drop sort interface for tables (@Bolshakov).
 * [ActiveAdmin Sortable Tree](https://github.com/zorab47/active_admin-sortable_tree) Adds tree and list views to resource index, sortable via drag'n'drop (@Zorab47).
+* [ActiveAdmin Reorderable](https://github.com/vigetlabs/activeadmin_reorderable) Drag and drop to reorder your ActiveAdmin tables. 
 * [ActiveAdminLatLng](https://github.com/forsaken1/activeadmin-latlng) Plugin for setting up latitude and longitude on map.
 * [ActiveAdmin Form Errors](https://github.com/dhyegofernando/active_admin-form_errors) Pretty form errors by default.
 * [ActiveAdmin jQuery Inputmask](https://github.com/dhyegofernando/active_admin-jquery_inputmask) Easily add jquery inputmask.
