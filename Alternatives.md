@@ -23,5 +23,5 @@ and [Awesome-Ruby.com](https://awesome-ruby.com/#-admin-interface).
 * [openxava](http://www.openxava.org/) ([source](https://sourceforge.net/projects/openxava/)) AJAX/Java.
 * [AdminArchitect](https://medium.com/@endi1982/adminarchitect-activeadmin-for-laravel-a0602a80369), ActiveAdmin for Laravel.
 * [ExAdmin](https://github.com/smpallen99/ex_admin) for Phoenix Elixir, see [comparison](http://www.akitaonrails.com/2016/12/06/coherence-and-exadmin-devise-and-activeadmin-for-phoenix).
-* [Forest Admin](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted solution with no access to the app's data [open source local plugin](https://github.com/ForestAdmin/forest-rails).
+* [Forest Admin](http://www.forestadmin.com/compare/forest-vs-activeadmin) Hosted solution with no access to the app's data thanks to the [open source local plugin](https://github.com/ForestAdmin/forest-rails).
 * [QOR](https://getqor.com/en) for Go.
