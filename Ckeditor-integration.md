@@ -17,6 +17,11 @@ $(document).ready(function(){
 });
 ```
 
+or disable label : 
+```
+  input :body, as: :ckeditor, label: false
+```
+
 You can also add `margin-left: 20%` to the replacement tag `#cke_ckeditor` and get close to the default active_admin layout.
 
 These are all hacks, and there are better ways to do this.
