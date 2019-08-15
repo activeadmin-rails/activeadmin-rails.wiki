@@ -62,6 +62,7 @@ See [#2692](https://github.com/activeadmin/activeadmin/issues/2692)
 * [ActiveAdmin Quill Editor](https://github.com/blocknotes/activeadmin_quill_editor) plugin to use [Quill Rich Text Editor](https://github.com/quilljs/quill).
 * [ActiveAdmin TinyMCE](https://github.com/KernelCorp/active_admin_tinymce) Integrate [TinyMCE WYSIWYG editor](https://www.tinymce.com/) control.
 * [ActiveAdmin Trumbowyg](https://github.com/blocknotes/activeadmin_trumbowyg) plugin to use [Trumbowyg Editor](https://alex-d.github.io/Trumbowyg/).
+* [ActvieAdmin Ace Editor](https://gitlab.com/thed000d/activeadmin_ace_editor) plugin to use [Ace Editor](https://ace.c9.io/)
 
 ### Other Components
 * [ActiveAdmin Async Panel](https://github.com/holyketzer/activeadmin-async_panel) AJAX-powered async panels.
