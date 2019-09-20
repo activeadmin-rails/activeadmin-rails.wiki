@@ -2,7 +2,7 @@ If your use case is to be able to switch locale with language links and persist 
 
 You set a default locale in a before filter by adding the following lines to ```application_controller.rb```:
 ```ruby
-  before_filter :set_locale
+  before_action :set_locale
 
   def set_locale
     I18n.locale = params[:locale] || I18n.default_locale
