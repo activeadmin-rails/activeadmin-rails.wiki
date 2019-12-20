@@ -21,7 +21,6 @@
 
 ## Projects using ActiveAdmin
 ### Open Source on GitHub
-* [C2](https://cap.18f.gov/) Approval process automation tool ([source](https://github.com/18F/C2))
 * [FeedBunch](https://www.feedbunch.com/). A simple and elegant feed reader ([source](https://github.com/amatriain/feedbunch)).
 * [Followr](http://followr.club). Twitter follow & unfollow bot ([source](https://github.com/kevinchandler/followr)).
 * [Lale.Help](http://lale.help/features). Online platform for organizing volunteers in refugee aid ([source](https://github.com/lale-help/lale-help)).
