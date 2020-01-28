@@ -50,7 +50,7 @@ end
 ```ruby
 # app/admin/dashboard.rb
 section "Recently updated content" do
-  table_for PaperTrail::Version.order('id desc').limit(20) do # Use PaperTrail::Version if this throws an error
+  table_for PaperTrail::Version.order(id: :desc).limit(20) do # Use PaperTrail::Version if this throws an error
     column ("Item") { |v| v.item }
     # column ("Item") { |v| link_to v.item, [:admin, v.item] } # Uncomment to display as link
     column ("Type") { |v| v.item_type.underscore.humanize }
