@@ -170,7 +170,6 @@ See also [[Plugins]]
 * [Sortable lists with acts_as_list and ActiveAdmin](http://www.mossity.com/2011/07/08/sortable-lists-with-actsaslist-and-activeadmin/)
 * [jQuery Datatables + Active Admin](https://gist.github.com/EtienneDepaulis/4070962)
 * [Akita on Rails](http://www.akitaonrails.com/ActiveAdmin)
-* [Criando páginas não tão estáticas no rails](http://helabs.com/blog/2013/08/12/criando-paginas-nao-tao-estaticas-no-rails/)
 * [Customize default CSV export](http://kiprosh.com/blog/active-admin-customize-default-csv-export)
 
 ## [Alternatives](#alternatives)
