@@ -140,7 +140,7 @@ add
 ...
 ```
 Then create the file
-`app/views/layouts/history.html.arb`
+`app/views/layouts/history.html.erb`
 with
 ```ruby
 panel "History" do
