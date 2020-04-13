@@ -55,6 +55,12 @@ end
 
 ### The Controller Tests
 
+You can find your controller classname by running this method call in a console (replacing `:admin` with the namespace you're using):
+
+```ruby
+ActiveAdmin.application.namespaces[:admin].resources.map(&:c‌​ontroller)
+```
+
 Assuming you use the following gems:
 
 * rspec
