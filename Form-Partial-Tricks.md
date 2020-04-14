@@ -1,17 +1,19 @@
 ## Submit & Cancel Buttons
 
-In order to have Active Admin-style submit & cancel buttons, a hacky approach is unfortunately necessary because the usual ```f.actions``` is a special function defined in Active Admin, and is not accessible from your partial.
+In order to have Active Admin-style submit & cancel buttons, a specific approach is neccessary because the usual `f.actions` is a special function defined in Active Admin Arbre component, hence, is not accessible outside `form` block or `active_admin_form_for` block.
 
-However there is hope! If you want to have a consistent look on your forms, you can easily trick the browser into using Active Admin's styling rules:
+Outside Arbre, if you want to have a consistent look on your forms, you can easily append the cancel link to the Formtastics actions using `#cancel_link` provided by `ActiveAdmin::FormBuilder`:
 ```erb
-<%= a.actions do %>
-  <%= a.action :submit %>
-  <li class="cancel"><%= link_to "Cancel", post %></li>
+<%= semantic_form_for resource, builder: ActiveAdmin::FormBuilder do |f| %>
+  <%= f.actions do %>
+    <%= f.action :submit %>
+    <%= f.cancel_link # Default to index page %>
+    <%= f.cancel_link action: :show # Link to resource show page %>
+    <%= f.cancel_link other_route_path %>
+    <%= f.cancel_link '/other/path' %>
+  <% end %>
 <% end %>
 ```
-
-**Note -** you can change the 'cancel' link to go anywhere you want. In the above, it redirects to the Post index page. Be sure to change ```post``` to the name of your model!
-
 
 ## Datepicker
 If, for some reason or another, you had to use a form partial, and you want to add a datepicker, you have to go about it a little differently, as :as => :datepicker won't work. Instead, do this ([HAML](http://haml-lang.com/) style):
