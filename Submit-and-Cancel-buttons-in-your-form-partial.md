@@ -1,0 +1,1 @@
+### > 1. ![](https://github.com/activeadmin/activeadmin/wiki/Submit-and-Cancel-buttons-in-your-form-partial)
