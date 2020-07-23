@@ -80,7 +80,7 @@ RSpec.describe Admin::PersonsController, type: :controller do
 
   let(:page) { Capybara::Node::Simple.new(response.body) } 
   let(:user) { Fabricate :user } 
-  before { sign_in user }
+  before { sign_in user } # if `sign_in` method not exists, please check this document https://github.com/heartcombo/devise#controller-tests.
 
   let!(:person) { Fabricate :person }
 
