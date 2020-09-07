@@ -8,8 +8,12 @@ Responsive design for ActiveAdmin by Clément Prod'homme
 ![Demo themed with ArcticAdmin](https://github.com/cle61/arctic_admin/blob/master/doc/index.png)
 
 ## [ActiveAdmin Blaze Theme](https://github.com/blocknotes/activeadmin_blaze_theme)
-ActiveAdmin theme which use Blaze CSS toolkit.  May 2017.
+Based on Blaze CSS toolkit. May 2017.
 [![Compact and clean BlazeCSS theme](https://raw.githubusercontent.com/blocknotes/activeadmin_blaze_theme/master/extra/screenshot1.jpg)](https://github.com/blocknotes/activeadmin_blaze_theme)
+
+## [ActiveAdmin Materialize Theme](https://github.com/blocknotes/activeadmin_materialize_theme)
+Based on Materialize framework. Sep 2020.
+[![Material Design Theme](https://raw.githubusercontent.com/blocknotes/activeadmin_materialize_theme/master/extra/screenshot.png)](https://github.com/blocknotes/activeadmin_materialize_theme)
 
 ## [Active Bootstrap Skin](https://github.com/vinhnglx/active_bootstrap_skin)
 Bootstrap 3 theme release by Vinh Nguyen (vinhnglx) in Malaysia in March 2016.  Relies on bootstrap-sass gem.
