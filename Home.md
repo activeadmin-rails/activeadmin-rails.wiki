@@ -140,6 +140,7 @@ IRC [#activeadmin](https://webchat.freenode.net/?channels=activeadmin) and
 
 ## Other
 * [[Switching locale]]
+* [[Specifying locale]]
 * [[Include javascript before the rest of the active_admin javascripts]]
 * [[Monkey patching ActiveAdmin internals to display images by default in tables, forms, and shows]]
 * [[Testing your ActiveAdmin controllers with RSpec]]
