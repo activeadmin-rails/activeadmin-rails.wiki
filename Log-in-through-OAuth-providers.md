@@ -31,6 +31,8 @@ end
 
 ```ruby
 class User < ActiveRecord::Base
+  devise :omniauthable, omniauth_providers: %i[google_oauth2]
+
   # Devise override to ignore the password requirement if the user is authenticated with Google
   def password_required?
     provider.present? ? false : super
