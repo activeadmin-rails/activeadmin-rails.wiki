@@ -21,7 +21,7 @@ ActiveAdmin.register Post do
 end
 ```
 
-However, this doesn't yet handle the edit page because the `form` method ignores the `:title`. For edit pages, do this instead:
+However, this doesn't yet handle the edit page because the `form` method ignores the `:title`(except for the new page). For edit pages, do this instead:
 
 ```ruby
 ActiveAdmin.register Post do
