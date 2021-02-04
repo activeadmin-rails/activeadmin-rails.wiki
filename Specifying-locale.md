@@ -1,10 +1,10 @@
-You just need to set I18n.locale in a `before_filter`.
+You just need to set I18n.locale in a `before_action`.
 
 Add the following line to `config/initializers/active_admin.rb`:
 
 ```ruby
 #config/initializers/active_admin.rb
-config.before_filter :set_admin_locale
+config.before_action :set_admin_locale
 ```
 or if you are using Rails 5.1+:
 
