@@ -140,10 +140,8 @@ Here’s the complete code:
 
     ...
 
-    attr_accessible :itemizable_identifier
-
     def itemizable_identifier
-      "#{itemizable.class.to_s}-#{itemizable.id}"
+      "#{itemizable_type}-#{itemizable_id}" if itemizable_type.present? && itemizable_id.present?
     end
 
     def itemizable_identifier=(itemizable_data)
