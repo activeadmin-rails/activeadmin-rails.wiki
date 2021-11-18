@@ -2,6 +2,7 @@
 See [Ruby Toolbox Rails Admin Interfaces](https://www.ruby-toolbox.com/categories/rails_admin_interfaces).
 
 * [RailsAdmin](https://github.com/sferik/rails_admin), see this [comparison article](http://batsov.com/articles/2011/11/20/admin-interfaces-for-rails-apps-railsadmin-vs-activeadmin/).
+* [Motor Admin](https://github.com/motor-admin/motor-admin-rails), a low-code admin panel and business intelligence Rails engine. No DSL - configurable from the UI.
 * Thoughtbot's Grayson Wright [announcing Administrate](https://robots.thoughtbot.com/announcing-administrate), 'a better way'.
 
 [OSSERT](https://evilmartians.com/chronicles/open-source-software-whats-in-a-poke)'s project health stats for [ActiveAdmin](https://ossert.evilmartians.io/activeadmin), [Administrate](https://ossert.evilmartians.io/administrate), and [RailsAdmin](https://ossert.evilmartians.io/rails_admin)
