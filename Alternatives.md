@@ -2,7 +2,6 @@
 See [Ruby Toolbox Rails Admin Interfaces](https://www.ruby-toolbox.com/categories/rails_admin_interfaces).
 
 * [RailsAdmin](https://github.com/sferik/rails_admin), see this [comparison article](http://batsov.com/articles/2011/11/20/admin-interfaces-for-rails-apps-railsadmin-vs-activeadmin/).
-* [Motor Admin](https://github.com/motor-admin/motor-admin-rails), a low-code admin panel and business intelligence Rails engine. No DSL - configurable from the UI.
 * Thoughtbot's Grayson Wright [announcing Administrate](https://robots.thoughtbot.com/announcing-administrate), 'a better way'.
 
 [OSSERT](https://evilmartians.com/chronicles/open-source-software-whats-in-a-poke)'s project health stats for [ActiveAdmin](https://ossert.evilmartians.io/activeadmin), [Administrate](https://ossert.evilmartians.io/administrate), and [RailsAdmin](https://ossert.evilmartians.io/rails_admin)
@@ -11,8 +10,10 @@ See [Ruby Toolbox Rails Admin Interfaces](https://www.ruby-toolbox.com/categorie
 
 See also lists on [LibHunt Awesome Ruby](https://ruby.libhunt.com/categories/22-admin-interface)
 and [Awesome-Ruby.com](https://awesome-ruby.com/#-admin-interface).
+
 ### JavaScript
 * [react-admin](https://marmelab.com/react-admin/) ([source](https://github.com/marmelab/react-admin)) 4,900 GitHub stars as of July 2018.
+* [Motor Admin](https://getmotoradmin.com/) ([source](https://github.com/motor-admin/motor-admin-rails)), a no-code (Vue + Rails API) admin panel with forms and reports. Open core with Pro extensions. ~1k GitHub stars end 2021.
 * [AllcountJS](https://allcountjs.com/) ([source](https://github.com/allcount/allcountjs/)) Angular. Unmaintained.
 * [Rubix](http://rubix-docs.sketchpixy.com/rails) Rails 5 API + React.
 * [Ember CLI Admin](http://ember-admin.com/) for Ember.
