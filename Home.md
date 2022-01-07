@@ -5,6 +5,7 @@
 * [Getting Started with Rails... Adding ActiveAdmin and Markdown](https://reinteractive.net/posts/43-activeadmin-and-markdown-on-your-15-minute-blog-part-4) (2013)
 * [Railscasts #284](http://railscasts.com/episodes/284-active-admin) (2011)
 * [Rails5へのActiveAdminの導入](http://qiita.com/lulu-ulul/items/6ad2a6f04bf949af98b2) (2016)
+* [An Unofficial Active Admin Guide](https://skryukov.github.io/rails/activeadmin/2020/09/29/an-unofficial-active-admin-guide.html) (2020)
 
 ## Advanced Tutorials
 * [Rails 5 API + ActiveAdmin + Create React App](https://medium.com/superhighfives/a-top-shelf-web-stack-rails-5-api-activeadmin-create-react-app-de5481b7ec0b) (2017)
