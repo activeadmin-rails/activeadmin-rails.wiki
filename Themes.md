@@ -9,7 +9,7 @@ Responsive design for ActiveAdmin by Clément Prod'homme
 
 ## [ActiveAdmin Blaze Theme](https://github.com/blocknotes/activeadmin_blaze_theme)
 Based on Blaze CSS toolkit. May 2017.
-[![Compact and clean BlazeCSS theme](https://raw.githubusercontent.com/blocknotes/activeadmin_blaze_theme/master/extra/screenshot1.jpg)](https://github.com/blocknotes/activeadmin_blaze_theme)
+[![Compact and clean BlazeCSS theme](https://raw.githubusercontent.com/blocknotes/activeadmin_blaze_theme/master/extra/index.png)](https://github.com/blocknotes/activeadmin_blaze_theme)
 
 ## [ActiveAdmin Materialize Theme](https://github.com/blocknotes/activeadmin_materialize_theme)
 Based on Materialize framework. Sep 2020.
